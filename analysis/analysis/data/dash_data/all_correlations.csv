@@ -1,0 +1,13 @@
+factor,factor_label,outcome,outcome_label,r,p,r_squared,n,significant,significance_level
+median_income,Median Household Income ($),suspension_rate,Suspension Rate (2022),-0.5494157175768666,9.278866246367838e-05,0.30185763072050337,45,True,***
+median_income,Median Household Income ($),grade3_performance,Grade 3 Performance,0.6952198081070686,1.1610308185870549e-07,0.48333058158442915,45,True,***
+median_income,Median Household Income ($),graduation_rate,High School Graduation Rate,0.339077179254766,0.024347662290140633,0.11497333349136875,44,True,*
+children_poverty,Children Living in Poverty (%),suspension_rate,Suspension Rate (2022),0.42974185659266395,0.0032178180786909534,0.18467806330770967,45,True,**
+children_poverty,Children Living in Poverty (%),grade3_performance,Grade 3 Performance,-0.41201343808465446,0.004920426451694039,0.16975507316233726,45,True,**
+children_poverty,Children Living in Poverty (%),graduation_rate,High School Graduation Rate,-0.18712233066612874,0.22388045072796123,0.03501476663392403,44,False,
+domestic_violence,Domestic Violence Reports,suspension_rate,Suspension Rate (2022),0.5204358436590315,0.0013510219537751203,0.27085346736508814,35,True,**
+domestic_violence,Domestic Violence Reports,grade3_performance,Grade 3 Performance,-0.23747523066080645,0.16955268827789233,0.05639448517740328,35,False,
+domestic_violence,Domestic Violence Reports,graduation_rate,High School Graduation Rate,-0.24206990113136437,0.16779717210484535,0.05859783703374849,34,False,
+per_student_spending,Per Student Spending ($),suspension_rate,Suspension Rate (2022),-0.1668265040914464,0.2733799098932108,0.027831082467373397,45,False,
+per_student_spending,Per Student Spending ($),grade3_performance,Grade 3 Performance,0.06479161098343142,0.6724051223766117,0.004197952853828304,45,False,
+per_student_spending,Per Student Spending ($),graduation_rate,High School Graduation Rate,-0.17346897492989574,0.26012300070464545,0.030091485263228825,44,False,

@@ -1,0 +1,52 @@
+school_district,OBJECTID,Municipal,Asian,Black_or_African_American,Hispanic_or_Latino,White,graduation_rate_avg
+New York State,,,0.93,0.81,0.81,0.91,0.865
+Westchester County,,,0.97,0.83,0.85,0.96,0.9025
+Ardsley Union Free School District,16.0,Ardsley,0.97,1.0,0.94,0.99,0.975
+Bedford Central School District,1.0,Bedford,0.93,0.91,0.68,0.96,0.87
+Bedford Central School District,22.0,Bedford,0.93,0.91,0.68,0.96,0.87
+Bedford Central School District,25.0,Bedford,0.93,0.91,0.68,0.96,0.87
+Blind Brook-Rye Union Free School District,11.0,Rye Brook,1.0,,1.0,0.99,0.9967
+Briarcliff Manor Union Free School District,5.0,Briarcliff Manor,0.95,0.86,1.0,1.0,0.9525
+Briarcliff Manor Union Free School District,7.0,Briarcliff Manor,0.95,0.86,1.0,1.0,0.9525
+Bronxville Union Free School District,36.0,Bronxville,1.0,,1.0,0.98,0.9933
+Byram Hills Central School District,2.0,North Castle,1.0,,0.8,0.99,0.93
+Chappaqua Central School District,23.0,New Castle,1.0,1.0,1.0,0.97,0.9925
+Croton-Harmon Union Free School District,31.0,Croton-on-Hudson,1.0,0.92,0.86,0.94,0.93
+Dobbs Ferry Union Free School District,15.0,Dobbs Ferry,1.0,1.0,0.97,0.97,0.985
+Eastchester Union Free School District,33.0,Eastchester,0.96,0.83,0.89,0.94,0.905
+Edgemont Union Free School District,17.0,Scarsdale,0.98,1.0,0.82,1.0,0.95
+Elmsford Union Free School District,12.0,Elmsford,1.0,0.85,0.91,1.0,0.94
+Greenburgh Central School District,43.0,Greenburgh,1.0,0.91,0.91,0.71,0.8825
+Harrison Central School District,10.0,Harrison,1.0,1.0,0.99,0.99,0.995
+Hastings-on-Hudson Union Free School District,18.0,Hastings-on-Hudson,1.0,1.0,1.0,0.99,0.9975
+Hendrick Hudson Central School District,28.0,Cortlandt,1.0,0.82,0.83,0.97,0.905
+Hendrick Hudson Central School District,30.0,Cortlandt,1.0,0.82,0.83,0.97,0.905
+Irvington Union Free School District,13.0,Irvington,0.86,0.67,0.91,0.91,0.8375
+Katonah-Lewisboro Union Free School District,24.0,Lewisboro,0.86,1.0,0.74,0.96,0.89
+Lakeland Central School District,28.0,Cortlandt,0.95,0.94,0.88,0.96,0.9325
+Mamaroneck Union Free School District,45.0,Mamaroneck,0.82,0.82,0.87,0.98,0.8725
+Mamaroneck Union Free School District,37.0,Mamaroneck,0.82,0.82,0.87,0.98,0.8725
+Mount Pleasant Central School District,4.0,Mount Pleasant,1.0,,0.81,0.96,0.9233
+Mount Vernon City School District,38.0,Mount Vernon,0.83,0.74,0.76,0.75,0.77
+New Rochelle City School District,41.0,New Rochelle,0.91,0.85,0.79,0.87,0.855
+North Salem Central School District,21.0,North Salem,0.6,,0.87,0.96,0.81
+Ossining Union Free School District,32.0,Ossining,1.0,0.79,0.76,0.9,0.8625
+Ossining Union Free School District,3.0,Ossining,1.0,0.79,0.76,0.9,0.8625
+Peekskill City School District,29.0,Peekskill,1.0,0.85,0.74,0.88,0.8675
+Pelham Union Free School District,39.0,Pelham,0.92,1.0,1.0,1.0,0.98
+Pelham Union Free School District,42.0,Pelham,0.92,1.0,1.0,1.0,0.98
+Pleasantville Union Free School District,6.0,Pleasantville,1.0,1.0,0.92,0.98,0.975
+Pocantico Hills Central School District,8.0,Sleepy Hollow,,,,,
+Port Chester-Rye Union Free School District,14.0,Port Chester,1.0,1.0,0.8,0.89,0.9225
+Rye City School District,19.0,Rye City,1.0,1.0,1.0,0.99,0.9975
+Rye Neck Union Free School District,19.0,Rye City,1.0,1.0,0.88,0.98,0.965
+Rye Neck Union Free School District,34.0,Rye City,1.0,1.0,0.88,0.98,0.965
+Rye Neck Union Free School District,44.0,Rye City,1.0,1.0,0.88,0.98,0.965
+Scarsdale Union Free School District,17.0,Scarsdale,0.98,1.0,0.96,0.99,0.9825
+Somers Central School District,26.0,Somers,0.92,1.0,0.82,0.97,0.9275
+The Tarrytowns Union Free School District,9.0,Tarrytown,1.0,0.88,0.89,0.96,0.9325
+Tuckahoe Union Free School District,35.0,Tuckahoe,1.0,0.86,0.9,0.95,0.9275
+Valhalla Union Free School District,4.0,Mount Pleasant,1.0,1.0,0.96,1.0,0.99
+White Plains City School District,40.0,White Plains,1.0,0.83,0.89,0.94,0.915
+Yonkers City School District,20.0,Yonkers,0.98,0.88,0.9,0.89,0.9125
+Yorktown Central School District,27.0,Yorktown,0.87,0.83,1.0,0.98,0.92

@@ -1,0 +1,135 @@
+municipality,factor_key,factor_label,factor_value,outcome_key,outcome_label,outcome_value
+Mount Kisco,per_student_spending,Per Student Spending ($),39976.0,suspension_rate,Suspension Rate (2022),0.02
+North Castle,per_student_spending,Per Student Spending ($),42167.0,suspension_rate,Suspension Rate (2022),0.01
+Ossining Village,per_student_spending,Per Student Spending ($),31307.0,suspension_rate,Suspension Rate (2022),0.04
+Mount Pleasant,per_student_spending,Per Student Spending ($),37377.5,suspension_rate,Suspension Rate (2022),0.025
+Briarcliff Manor,per_student_spending,Per Student Spending ($),39094.0,suspension_rate,Suspension Rate (2022),0.0
+Pleasantville,per_student_spending,Per Student Spending ($),32931.0,suspension_rate,Suspension Rate (2022),0.0
+Briarcliff Manor,per_student_spending,Per Student Spending ($),39094.0,suspension_rate,Suspension Rate (2022),0.0
+Sleepy Hollow,per_student_spending,Per Student Spending ($),59577.0,suspension_rate,Suspension Rate (2022),0.01
+Tarrytown,per_student_spending,Per Student Spending ($),31604.0,suspension_rate,Suspension Rate (2022),0.01
+Harrison,per_student_spending,Per Student Spending ($),34713.0,suspension_rate,Suspension Rate (2022),0.02
+Rye Brook,per_student_spending,Per Student Spending ($),38314.0,suspension_rate,Suspension Rate (2022),0.01
+Elmsford,per_student_spending,Per Student Spending ($),33812.0,suspension_rate,Suspension Rate (2022),0.02
+Irvington,per_student_spending,Per Student Spending ($),36906.0,suspension_rate,Suspension Rate (2022),0.01
+Port Chester,per_student_spending,Per Student Spending ($),26766.0,suspension_rate,Suspension Rate (2022),0.03
+Dobbs Ferry,per_student_spending,Per Student Spending ($),33190.0,suspension_rate,Suspension Rate (2022),0.01
+Ardsley,per_student_spending,Per Student Spending ($),31665.0,suspension_rate,Suspension Rate (2022),0.02
+Scarsdale,per_student_spending,Per Student Spending ($),33858.5,suspension_rate,Suspension Rate (2022),0.01
+Hastings-on-Hudson,per_student_spending,Per Student Spending ($),33376.0,suspension_rate,Suspension Rate (2022),0.01
+Rye City,per_student_spending,Per Student Spending ($),32409.5,suspension_rate,Suspension Rate (2022),0.01
+Yonkers,per_student_spending,Per Student Spending ($),27398.0,suspension_rate,Suspension Rate (2022),0.04
+North Salem,per_student_spending,Per Student Spending ($),46043.0,suspension_rate,Suspension Rate (2022),0.01
+Pound Ridge,per_student_spending,Per Student Spending ($),39976.0,suspension_rate,Suspension Rate (2022),0.02
+New Castle,per_student_spending,Per Student Spending ($),36872.0,suspension_rate,Suspension Rate (2022),0.01
+Lewisboro,per_student_spending,Per Student Spending ($),38940.0,suspension_rate,Suspension Rate (2022),0.01
+Bedford,per_student_spending,Per Student Spending ($),39976.0,suspension_rate,Suspension Rate (2022),0.02
+Somers,per_student_spending,Per Student Spending ($),34816.0,suspension_rate,Suspension Rate (2022),0.02
+Yorktown,per_student_spending,Per Student Spending ($),31488.0,suspension_rate,Suspension Rate (2022),0.02
+Cortlandt,per_student_spending,Per Student Spending ($),34223.0,suspension_rate,Suspension Rate (2022),0.025
+Peekskill,per_student_spending,Per Student Spending ($),28789.0,suspension_rate,Suspension Rate (2022),0.05
+Buchanan,per_student_spending,Per Student Spending ($),37823.0,suspension_rate,Suspension Rate (2022),0.03
+Croton-on-Hudson,per_student_spending,Per Student Spending ($),31279.0,suspension_rate,Suspension Rate (2022),0.01
+Ossining Town,per_student_spending,Per Student Spending ($),31307.0,suspension_rate,Suspension Rate (2022),0.04
+Eastchester,per_student_spending,Per Student Spending ($),30024.0,suspension_rate,Suspension Rate (2022),0.02
+Mamaroneck Village,per_student_spending,Per Student Spending ($),31231.0,suspension_rate,Suspension Rate (2022),0.01
+Tuckahoe,per_student_spending,Per Student Spending ($),31544.0,suspension_rate,Suspension Rate (2022),0.01
+Bronxville,per_student_spending,Per Student Spending ($),32766.0,suspension_rate,Suspension Rate (2022),0.01
+Larchmont,per_student_spending,Per Student Spending ($),26881.0,suspension_rate,Suspension Rate (2022),0.01
+Mount Vernon,per_student_spending,Per Student Spending ($),34589.0,suspension_rate,Suspension Rate (2022),0.06
+Pelham,per_student_spending,Per Student Spending ($),28399.0,suspension_rate,Suspension Rate (2022),0.01
+White Plains,per_student_spending,Per Student Spending ($),33597.0,suspension_rate,Suspension Rate (2022),0.03
+New Rochelle,per_student_spending,Per Student Spending ($),30146.0,suspension_rate,Suspension Rate (2022),0.02
+Pelham Manor,per_student_spending,Per Student Spending ($),28399.0,suspension_rate,Suspension Rate (2022),0.01
+Greenburgh,per_student_spending,Per Student Spending ($),46198.0,suspension_rate,Suspension Rate (2022),0.03
+Mamaroneck Village,per_student_spending,Per Student Spending ($),31231.0,suspension_rate,Suspension Rate (2022),0.01
+Mamaroneck Town,per_student_spending,Per Student Spending ($),26881.0,suspension_rate,Suspension Rate (2022),0.01
+Mount Kisco,per_student_spending,Per Student Spending ($),39976.0,grade3_performance,Grade 3 Performance,0.5825
+North Castle,per_student_spending,Per Student Spending ($),42167.0,grade3_performance,Grade 3 Performance,0.7567
+Ossining Village,per_student_spending,Per Student Spending ($),31307.0,grade3_performance,Grade 3 Performance,0.3775
+Mount Pleasant,per_student_spending,Per Student Spending ($),37377.5,grade3_performance,Grade 3 Performance,0.47585
+Briarcliff Manor,per_student_spending,Per Student Spending ($),39094.0,grade3_performance,Grade 3 Performance,0.8033
+Pleasantville,per_student_spending,Per Student Spending ($),32931.0,grade3_performance,Grade 3 Performance,0.7867
+Briarcliff Manor,per_student_spending,Per Student Spending ($),39094.0,grade3_performance,Grade 3 Performance,0.8033
+Sleepy Hollow,per_student_spending,Per Student Spending ($),59577.0,grade3_performance,Grade 3 Performance,0.56
+Tarrytown,per_student_spending,Per Student Spending ($),31604.0,grade3_performance,Grade 3 Performance,0.5875
+Harrison,per_student_spending,Per Student Spending ($),34713.0,grade3_performance,Grade 3 Performance,0.5733
+Rye Brook,per_student_spending,Per Student Spending ($),38314.0,grade3_performance,Grade 3 Performance,0.71
+Elmsford,per_student_spending,Per Student Spending ($),33812.0,grade3_performance,Grade 3 Performance,0.435
+Irvington,per_student_spending,Per Student Spending ($),36906.0,grade3_performance,Grade 3 Performance,0.7133
+Port Chester,per_student_spending,Per Student Spending ($),26766.0,grade3_performance,Grade 3 Performance,0.3825
+Dobbs Ferry,per_student_spending,Per Student Spending ($),33190.0,grade3_performance,Grade 3 Performance,0.6375
+Ardsley,per_student_spending,Per Student Spending ($),31665.0,grade3_performance,Grade 3 Performance,0.6525
+Scarsdale,per_student_spending,Per Student Spending ($),33858.5,grade3_performance,Grade 3 Performance,0.8425
+Hastings-on-Hudson,per_student_spending,Per Student Spending ($),33376.0,grade3_performance,Grade 3 Performance,0.7233
+Rye City,per_student_spending,Per Student Spending ($),32409.5,grade3_performance,Grade 3 Performance,0.6904
+Yonkers,per_student_spending,Per Student Spending ($),27398.0,grade3_performance,Grade 3 Performance,0.46
+North Salem,per_student_spending,Per Student Spending ($),46043.0,grade3_performance,Grade 3 Performance,0.435
+Pound Ridge,per_student_spending,Per Student Spending ($),39976.0,grade3_performance,Grade 3 Performance,0.5825
+New Castle,per_student_spending,Per Student Spending ($),36872.0,grade3_performance,Grade 3 Performance,0.7967
+Lewisboro,per_student_spending,Per Student Spending ($),38940.0,grade3_performance,Grade 3 Performance,0.73
+Bedford,per_student_spending,Per Student Spending ($),39976.0,grade3_performance,Grade 3 Performance,0.5825
+Somers,per_student_spending,Per Student Spending ($),34816.0,grade3_performance,Grade 3 Performance,0.5933
+Yorktown,per_student_spending,Per Student Spending ($),31488.0,grade3_performance,Grade 3 Performance,0.7025
+Cortlandt,per_student_spending,Per Student Spending ($),34223.0,grade3_performance,Grade 3 Performance,0.57
+Peekskill,per_student_spending,Per Student Spending ($),28789.0,grade3_performance,Grade 3 Performance,0.4133
+Buchanan,per_student_spending,Per Student Spending ($),37823.0,grade3_performance,Grade 3 Performance,0.61
+Croton-on-Hudson,per_student_spending,Per Student Spending ($),31279.0,grade3_performance,Grade 3 Performance,0.5433
+Ossining Town,per_student_spending,Per Student Spending ($),31307.0,grade3_performance,Grade 3 Performance,0.3775
+Eastchester,per_student_spending,Per Student Spending ($),30024.0,grade3_performance,Grade 3 Performance,0.61
+Mamaroneck Village,per_student_spending,Per Student Spending ($),31231.0,grade3_performance,Grade 3 Performance,0.6833
+Tuckahoe,per_student_spending,Per Student Spending ($),31544.0,grade3_performance,Grade 3 Performance,0.5175
+Bronxville,per_student_spending,Per Student Spending ($),32766.0,grade3_performance,Grade 3 Performance,0.9
+Larchmont,per_student_spending,Per Student Spending ($),26881.0,grade3_performance,Grade 3 Performance,0.57
+Mount Vernon,per_student_spending,Per Student Spending ($),34589.0,grade3_performance,Grade 3 Performance,0.385
+Pelham,per_student_spending,Per Student Spending ($),28399.0,grade3_performance,Grade 3 Performance,0.7475
+White Plains,per_student_spending,Per Student Spending ($),33597.0,grade3_performance,Grade 3 Performance,0.4425
+New Rochelle,per_student_spending,Per Student Spending ($),30146.0,grade3_performance,Grade 3 Performance,0.4625
+Pelham Manor,per_student_spending,Per Student Spending ($),28399.0,grade3_performance,Grade 3 Performance,0.7475
+Greenburgh,per_student_spending,Per Student Spending ($),46198.0,grade3_performance,Grade 3 Performance,0.4675
+Mamaroneck Village,per_student_spending,Per Student Spending ($),31231.0,grade3_performance,Grade 3 Performance,0.6833
+Mamaroneck Town,per_student_spending,Per Student Spending ($),26881.0,grade3_performance,Grade 3 Performance,0.57
+Mount Kisco,per_student_spending,Per Student Spending ($),39976.0,graduation_rate,High School Graduation Rate,0.87
+North Castle,per_student_spending,Per Student Spending ($),42167.0,graduation_rate,High School Graduation Rate,0.93
+Ossining Village,per_student_spending,Per Student Spending ($),31307.0,graduation_rate,High School Graduation Rate,0.8625
+Mount Pleasant,per_student_spending,Per Student Spending ($),37377.5,graduation_rate,High School Graduation Rate,0.95665
+Briarcliff Manor,per_student_spending,Per Student Spending ($),39094.0,graduation_rate,High School Graduation Rate,0.9525
+Pleasantville,per_student_spending,Per Student Spending ($),32931.0,graduation_rate,High School Graduation Rate,0.975
+Briarcliff Manor,per_student_spending,Per Student Spending ($),39094.0,graduation_rate,High School Graduation Rate,0.9525
+Tarrytown,per_student_spending,Per Student Spending ($),31604.0,graduation_rate,High School Graduation Rate,0.9325
+Harrison,per_student_spending,Per Student Spending ($),34713.0,graduation_rate,High School Graduation Rate,0.995
+Rye Brook,per_student_spending,Per Student Spending ($),38314.0,graduation_rate,High School Graduation Rate,0.9967
+Elmsford,per_student_spending,Per Student Spending ($),33812.0,graduation_rate,High School Graduation Rate,0.94
+Irvington,per_student_spending,Per Student Spending ($),36906.0,graduation_rate,High School Graduation Rate,0.8375
+Port Chester,per_student_spending,Per Student Spending ($),26766.0,graduation_rate,High School Graduation Rate,0.9225
+Dobbs Ferry,per_student_spending,Per Student Spending ($),33190.0,graduation_rate,High School Graduation Rate,0.985
+Ardsley,per_student_spending,Per Student Spending ($),31665.0,graduation_rate,High School Graduation Rate,0.975
+Scarsdale,per_student_spending,Per Student Spending ($),33858.5,graduation_rate,High School Graduation Rate,0.96625
+Hastings-on-Hudson,per_student_spending,Per Student Spending ($),33376.0,graduation_rate,High School Graduation Rate,0.9975
+Rye City,per_student_spending,Per Student Spending ($),32409.5,graduation_rate,High School Graduation Rate,0.98125
+Yonkers,per_student_spending,Per Student Spending ($),27398.0,graduation_rate,High School Graduation Rate,0.9125
+North Salem,per_student_spending,Per Student Spending ($),46043.0,graduation_rate,High School Graduation Rate,0.81
+Pound Ridge,per_student_spending,Per Student Spending ($),39976.0,graduation_rate,High School Graduation Rate,0.87
+New Castle,per_student_spending,Per Student Spending ($),36872.0,graduation_rate,High School Graduation Rate,0.9925
+Lewisboro,per_student_spending,Per Student Spending ($),38940.0,graduation_rate,High School Graduation Rate,0.89
+Bedford,per_student_spending,Per Student Spending ($),39976.0,graduation_rate,High School Graduation Rate,0.87
+Somers,per_student_spending,Per Student Spending ($),34816.0,graduation_rate,High School Graduation Rate,0.9275
+Yorktown,per_student_spending,Per Student Spending ($),31488.0,graduation_rate,High School Graduation Rate,0.92
+Cortlandt,per_student_spending,Per Student Spending ($),34223.0,graduation_rate,High School Graduation Rate,0.91875
+Peekskill,per_student_spending,Per Student Spending ($),28789.0,graduation_rate,High School Graduation Rate,0.8675
+Buchanan,per_student_spending,Per Student Spending ($),37823.0,graduation_rate,High School Graduation Rate,0.905
+Croton-on-Hudson,per_student_spending,Per Student Spending ($),31279.0,graduation_rate,High School Graduation Rate,0.93
+Ossining Town,per_student_spending,Per Student Spending ($),31307.0,graduation_rate,High School Graduation Rate,0.8625
+Eastchester,per_student_spending,Per Student Spending ($),30024.0,graduation_rate,High School Graduation Rate,0.905
+Mamaroneck Village,per_student_spending,Per Student Spending ($),31231.0,graduation_rate,High School Graduation Rate,0.965
+Tuckahoe,per_student_spending,Per Student Spending ($),31544.0,graduation_rate,High School Graduation Rate,0.9275
+Bronxville,per_student_spending,Per Student Spending ($),32766.0,graduation_rate,High School Graduation Rate,0.9933
+Larchmont,per_student_spending,Per Student Spending ($),26881.0,graduation_rate,High School Graduation Rate,0.8725
+Mount Vernon,per_student_spending,Per Student Spending ($),34589.0,graduation_rate,High School Graduation Rate,0.77
+Pelham,per_student_spending,Per Student Spending ($),28399.0,graduation_rate,High School Graduation Rate,0.98
+White Plains,per_student_spending,Per Student Spending ($),33597.0,graduation_rate,High School Graduation Rate,0.915
+New Rochelle,per_student_spending,Per Student Spending ($),30146.0,graduation_rate,High School Graduation Rate,0.855
+Pelham Manor,per_student_spending,Per Student Spending ($),28399.0,graduation_rate,High School Graduation Rate,0.98
+Greenburgh,per_student_spending,Per Student Spending ($),46198.0,graduation_rate,High School Graduation Rate,0.8825
+Mamaroneck Village,per_student_spending,Per Student Spending ($),31231.0,graduation_rate,High School Graduation Rate,0.965
+Mamaroneck Town,per_student_spending,Per Student Spending ($),26881.0,graduation_rate,High School Graduation Rate,0.8725

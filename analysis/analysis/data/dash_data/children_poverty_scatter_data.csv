@@ -1,0 +1,135 @@
+municipality,factor_key,factor_label,factor_value,outcome_key,outcome_label,outcome_value
+Mount Kisco,children_poverty,Children Living in Poverty (%),0.0575,suspension_rate,Suspension Rate (2022),0.02
+North Castle,children_poverty,Children Living in Poverty (%),0.035,suspension_rate,Suspension Rate (2022),0.01
+Ossining Village,children_poverty,Children Living in Poverty (%),0.0975,suspension_rate,Suspension Rate (2022),0.04
+Mount Pleasant,children_poverty,Children Living in Poverty (%),0.0325,suspension_rate,Suspension Rate (2022),0.025
+Briarcliff Manor,children_poverty,Children Living in Poverty (%),0.1333,suspension_rate,Suspension Rate (2022),0.0
+Pleasantville,children_poverty,Children Living in Poverty (%),0.045,suspension_rate,Suspension Rate (2022),0.0
+Briarcliff Manor,children_poverty,Children Living in Poverty (%),0.1333,suspension_rate,Suspension Rate (2022),0.0
+Sleepy Hollow,children_poverty,Children Living in Poverty (%),0.0325,suspension_rate,Suspension Rate (2022),0.01
+Tarrytown,children_poverty,Children Living in Poverty (%),0.0,suspension_rate,Suspension Rate (2022),0.01
+Harrison,children_poverty,Children Living in Poverty (%),0.165,suspension_rate,Suspension Rate (2022),0.02
+Rye Brook,children_poverty,Children Living in Poverty (%),0.045,suspension_rate,Suspension Rate (2022),0.01
+Elmsford,children_poverty,Children Living in Poverty (%),0.14,suspension_rate,Suspension Rate (2022),0.02
+Irvington,children_poverty,Children Living in Poverty (%),0.0,suspension_rate,Suspension Rate (2022),0.01
+Port Chester,children_poverty,Children Living in Poverty (%),0.3725,suspension_rate,Suspension Rate (2022),0.03
+Dobbs Ferry,children_poverty,Children Living in Poverty (%),0.0275,suspension_rate,Suspension Rate (2022),0.01
+Ardsley,children_poverty,Children Living in Poverty (%),0.0,suspension_rate,Suspension Rate (2022),0.02
+Scarsdale,children_poverty,Children Living in Poverty (%),0.03,suspension_rate,Suspension Rate (2022),0.01
+Hastings-on-Hudson,children_poverty,Children Living in Poverty (%),0.0633,suspension_rate,Suspension Rate (2022),0.01
+Rye City,children_poverty,Children Living in Poverty (%),0.0025,suspension_rate,Suspension Rate (2022),0.01
+Yonkers,children_poverty,Children Living in Poverty (%),0.1475,suspension_rate,Suspension Rate (2022),0.04
+North Salem,children_poverty,Children Living in Poverty (%),0.0067,suspension_rate,Suspension Rate (2022),0.01
+Pound Ridge,children_poverty,Children Living in Poverty (%),0.0,suspension_rate,Suspension Rate (2022),0.02
+New Castle,children_poverty,Children Living in Poverty (%),0.0325,suspension_rate,Suspension Rate (2022),0.01
+Lewisboro,children_poverty,Children Living in Poverty (%),0.0125,suspension_rate,Suspension Rate (2022),0.01
+Bedford,children_poverty,Children Living in Poverty (%),0.1825,suspension_rate,Suspension Rate (2022),0.02
+Somers,children_poverty,Children Living in Poverty (%),0.0075,suspension_rate,Suspension Rate (2022),0.02
+Yorktown,children_poverty,Children Living in Poverty (%),0.0625,suspension_rate,Suspension Rate (2022),0.02
+Cortlandt,children_poverty,Children Living in Poverty (%),0.025,suspension_rate,Suspension Rate (2022),0.025
+Peekskill,children_poverty,Children Living in Poverty (%),0.0575,suspension_rate,Suspension Rate (2022),0.05
+Buchanan,children_poverty,Children Living in Poverty (%),0.0225,suspension_rate,Suspension Rate (2022),0.03
+Croton-on-Hudson,children_poverty,Children Living in Poverty (%),0.0025,suspension_rate,Suspension Rate (2022),0.01
+Ossining Town,children_poverty,Children Living in Poverty (%),0.0975,suspension_rate,Suspension Rate (2022),0.04
+Eastchester,children_poverty,Children Living in Poverty (%),0.0375,suspension_rate,Suspension Rate (2022),0.02
+Mamaroneck Village,children_poverty,Children Living in Poverty (%),0.1725,suspension_rate,Suspension Rate (2022),0.01
+Tuckahoe,children_poverty,Children Living in Poverty (%),0.0675,suspension_rate,Suspension Rate (2022),0.01
+Bronxville,children_poverty,Children Living in Poverty (%),0.01,suspension_rate,Suspension Rate (2022),0.01
+Larchmont,children_poverty,Children Living in Poverty (%),0.0067,suspension_rate,Suspension Rate (2022),0.01
+Mount Vernon,children_poverty,Children Living in Poverty (%),0.275,suspension_rate,Suspension Rate (2022),0.06
+Pelham,children_poverty,Children Living in Poverty (%),0.0625,suspension_rate,Suspension Rate (2022),0.01
+White Plains,children_poverty,Children Living in Poverty (%),0.16,suspension_rate,Suspension Rate (2022),0.03
+New Rochelle,children_poverty,Children Living in Poverty (%),0.1675,suspension_rate,Suspension Rate (2022),0.02
+Pelham Manor,children_poverty,Children Living in Poverty (%),0.0,suspension_rate,Suspension Rate (2022),0.01
+Greenburgh,children_poverty,Children Living in Poverty (%),0.0625,suspension_rate,Suspension Rate (2022),0.03
+Mamaroneck Village,children_poverty,Children Living in Poverty (%),0.065,suspension_rate,Suspension Rate (2022),0.01
+Mamaroneck Town,children_poverty,Children Living in Poverty (%),0.0225,suspension_rate,Suspension Rate (2022),0.01
+Mount Kisco,children_poverty,Children Living in Poverty (%),0.0575,grade3_performance,Grade 3 Performance,0.5825
+North Castle,children_poverty,Children Living in Poverty (%),0.035,grade3_performance,Grade 3 Performance,0.7567
+Ossining Village,children_poverty,Children Living in Poverty (%),0.0975,grade3_performance,Grade 3 Performance,0.3775
+Mount Pleasant,children_poverty,Children Living in Poverty (%),0.0325,grade3_performance,Grade 3 Performance,0.47585
+Briarcliff Manor,children_poverty,Children Living in Poverty (%),0.1333,grade3_performance,Grade 3 Performance,0.8033
+Pleasantville,children_poverty,Children Living in Poverty (%),0.045,grade3_performance,Grade 3 Performance,0.7867
+Briarcliff Manor,children_poverty,Children Living in Poverty (%),0.1333,grade3_performance,Grade 3 Performance,0.8033
+Sleepy Hollow,children_poverty,Children Living in Poverty (%),0.0325,grade3_performance,Grade 3 Performance,0.56
+Tarrytown,children_poverty,Children Living in Poverty (%),0.0,grade3_performance,Grade 3 Performance,0.5875
+Harrison,children_poverty,Children Living in Poverty (%),0.165,grade3_performance,Grade 3 Performance,0.5733
+Rye Brook,children_poverty,Children Living in Poverty (%),0.045,grade3_performance,Grade 3 Performance,0.71
+Elmsford,children_poverty,Children Living in Poverty (%),0.14,grade3_performance,Grade 3 Performance,0.435
+Irvington,children_poverty,Children Living in Poverty (%),0.0,grade3_performance,Grade 3 Performance,0.7133
+Port Chester,children_poverty,Children Living in Poverty (%),0.3725,grade3_performance,Grade 3 Performance,0.3825
+Dobbs Ferry,children_poverty,Children Living in Poverty (%),0.0275,grade3_performance,Grade 3 Performance,0.6375
+Ardsley,children_poverty,Children Living in Poverty (%),0.0,grade3_performance,Grade 3 Performance,0.6525
+Scarsdale,children_poverty,Children Living in Poverty (%),0.03,grade3_performance,Grade 3 Performance,0.8425
+Hastings-on-Hudson,children_poverty,Children Living in Poverty (%),0.0633,grade3_performance,Grade 3 Performance,0.7233
+Rye City,children_poverty,Children Living in Poverty (%),0.0025,grade3_performance,Grade 3 Performance,0.6904
+Yonkers,children_poverty,Children Living in Poverty (%),0.1475,grade3_performance,Grade 3 Performance,0.46
+North Salem,children_poverty,Children Living in Poverty (%),0.0067,grade3_performance,Grade 3 Performance,0.435
+Pound Ridge,children_poverty,Children Living in Poverty (%),0.0,grade3_performance,Grade 3 Performance,0.5825
+New Castle,children_poverty,Children Living in Poverty (%),0.0325,grade3_performance,Grade 3 Performance,0.7967
+Lewisboro,children_poverty,Children Living in Poverty (%),0.0125,grade3_performance,Grade 3 Performance,0.73
+Bedford,children_poverty,Children Living in Poverty (%),0.1825,grade3_performance,Grade 3 Performance,0.5825
+Somers,children_poverty,Children Living in Poverty (%),0.0075,grade3_performance,Grade 3 Performance,0.5933
+Yorktown,children_poverty,Children Living in Poverty (%),0.0625,grade3_performance,Grade 3 Performance,0.7025
+Cortlandt,children_poverty,Children Living in Poverty (%),0.025,grade3_performance,Grade 3 Performance,0.57
+Peekskill,children_poverty,Children Living in Poverty (%),0.0575,grade3_performance,Grade 3 Performance,0.4133
+Buchanan,children_poverty,Children Living in Poverty (%),0.0225,grade3_performance,Grade 3 Performance,0.61
+Croton-on-Hudson,children_poverty,Children Living in Poverty (%),0.0025,grade3_performance,Grade 3 Performance,0.5433
+Ossining Town,children_poverty,Children Living in Poverty (%),0.0975,grade3_performance,Grade 3 Performance,0.3775
+Eastchester,children_poverty,Children Living in Poverty (%),0.0375,grade3_performance,Grade 3 Performance,0.61
+Mamaroneck Village,children_poverty,Children Living in Poverty (%),0.1725,grade3_performance,Grade 3 Performance,0.6833
+Tuckahoe,children_poverty,Children Living in Poverty (%),0.0675,grade3_performance,Grade 3 Performance,0.5175
+Bronxville,children_poverty,Children Living in Poverty (%),0.01,grade3_performance,Grade 3 Performance,0.9
+Larchmont,children_poverty,Children Living in Poverty (%),0.0067,grade3_performance,Grade 3 Performance,0.57
+Mount Vernon,children_poverty,Children Living in Poverty (%),0.275,grade3_performance,Grade 3 Performance,0.385
+Pelham,children_poverty,Children Living in Poverty (%),0.0625,grade3_performance,Grade 3 Performance,0.7475
+White Plains,children_poverty,Children Living in Poverty (%),0.16,grade3_performance,Grade 3 Performance,0.4425
+New Rochelle,children_poverty,Children Living in Poverty (%),0.1675,grade3_performance,Grade 3 Performance,0.4625
+Pelham Manor,children_poverty,Children Living in Poverty (%),0.0,grade3_performance,Grade 3 Performance,0.7475
+Greenburgh,children_poverty,Children Living in Poverty (%),0.0625,grade3_performance,Grade 3 Performance,0.4675
+Mamaroneck Village,children_poverty,Children Living in Poverty (%),0.065,grade3_performance,Grade 3 Performance,0.6833
+Mamaroneck Town,children_poverty,Children Living in Poverty (%),0.0225,grade3_performance,Grade 3 Performance,0.57
+Mount Kisco,children_poverty,Children Living in Poverty (%),0.0575,graduation_rate,High School Graduation Rate,0.87
+North Castle,children_poverty,Children Living in Poverty (%),0.035,graduation_rate,High School Graduation Rate,0.93
+Ossining Village,children_poverty,Children Living in Poverty (%),0.0975,graduation_rate,High School Graduation Rate,0.8625
+Mount Pleasant,children_poverty,Children Living in Poverty (%),0.0325,graduation_rate,High School Graduation Rate,0.95665
+Briarcliff Manor,children_poverty,Children Living in Poverty (%),0.1333,graduation_rate,High School Graduation Rate,0.9525
+Pleasantville,children_poverty,Children Living in Poverty (%),0.045,graduation_rate,High School Graduation Rate,0.975
+Briarcliff Manor,children_poverty,Children Living in Poverty (%),0.1333,graduation_rate,High School Graduation Rate,0.9525
+Tarrytown,children_poverty,Children Living in Poverty (%),0.0,graduation_rate,High School Graduation Rate,0.9325
+Harrison,children_poverty,Children Living in Poverty (%),0.165,graduation_rate,High School Graduation Rate,0.995
+Rye Brook,children_poverty,Children Living in Poverty (%),0.045,graduation_rate,High School Graduation Rate,0.9967
+Elmsford,children_poverty,Children Living in Poverty (%),0.14,graduation_rate,High School Graduation Rate,0.94
+Irvington,children_poverty,Children Living in Poverty (%),0.0,graduation_rate,High School Graduation Rate,0.8375
+Port Chester,children_poverty,Children Living in Poverty (%),0.3725,graduation_rate,High School Graduation Rate,0.9225
+Dobbs Ferry,children_poverty,Children Living in Poverty (%),0.0275,graduation_rate,High School Graduation Rate,0.985
+Ardsley,children_poverty,Children Living in Poverty (%),0.0,graduation_rate,High School Graduation Rate,0.975
+Scarsdale,children_poverty,Children Living in Poverty (%),0.03,graduation_rate,High School Graduation Rate,0.96625
+Hastings-on-Hudson,children_poverty,Children Living in Poverty (%),0.0633,graduation_rate,High School Graduation Rate,0.9975
+Rye City,children_poverty,Children Living in Poverty (%),0.0025,graduation_rate,High School Graduation Rate,0.98125
+Yonkers,children_poverty,Children Living in Poverty (%),0.1475,graduation_rate,High School Graduation Rate,0.9125
+North Salem,children_poverty,Children Living in Poverty (%),0.0067,graduation_rate,High School Graduation Rate,0.81
+Pound Ridge,children_poverty,Children Living in Poverty (%),0.0,graduation_rate,High School Graduation Rate,0.87
+New Castle,children_poverty,Children Living in Poverty (%),0.0325,graduation_rate,High School Graduation Rate,0.9925
+Lewisboro,children_poverty,Children Living in Poverty (%),0.0125,graduation_rate,High School Graduation Rate,0.89
+Bedford,children_poverty,Children Living in Poverty (%),0.1825,graduation_rate,High School Graduation Rate,0.87
+Somers,children_poverty,Children Living in Poverty (%),0.0075,graduation_rate,High School Graduation Rate,0.9275
+Yorktown,children_poverty,Children Living in Poverty (%),0.0625,graduation_rate,High School Graduation Rate,0.92
+Cortlandt,children_poverty,Children Living in Poverty (%),0.025,graduation_rate,High School Graduation Rate,0.91875
+Peekskill,children_poverty,Children Living in Poverty (%),0.0575,graduation_rate,High School Graduation Rate,0.8675
+Buchanan,children_poverty,Children Living in Poverty (%),0.0225,graduation_rate,High School Graduation Rate,0.905
+Croton-on-Hudson,children_poverty,Children Living in Poverty (%),0.0025,graduation_rate,High School Graduation Rate,0.93
+Ossining Town,children_poverty,Children Living in Poverty (%),0.0975,graduation_rate,High School Graduation Rate,0.8625
+Eastchester,children_poverty,Children Living in Poverty (%),0.0375,graduation_rate,High School Graduation Rate,0.905
+Mamaroneck Village,children_poverty,Children Living in Poverty (%),0.1725,graduation_rate,High School Graduation Rate,0.965
+Tuckahoe,children_poverty,Children Living in Poverty (%),0.0675,graduation_rate,High School Graduation Rate,0.9275
+Bronxville,children_poverty,Children Living in Poverty (%),0.01,graduation_rate,High School Graduation Rate,0.9933
+Larchmont,children_poverty,Children Living in Poverty (%),0.0067,graduation_rate,High School Graduation Rate,0.8725
+Mount Vernon,children_poverty,Children Living in Poverty (%),0.275,graduation_rate,High School Graduation Rate,0.77
+Pelham,children_poverty,Children Living in Poverty (%),0.0625,graduation_rate,High School Graduation Rate,0.98
+White Plains,children_poverty,Children Living in Poverty (%),0.16,graduation_rate,High School Graduation Rate,0.915
+New Rochelle,children_poverty,Children Living in Poverty (%),0.1675,graduation_rate,High School Graduation Rate,0.855
+Pelham Manor,children_poverty,Children Living in Poverty (%),0.0,graduation_rate,High School Graduation Rate,0.98
+Greenburgh,children_poverty,Children Living in Poverty (%),0.0625,graduation_rate,High School Graduation Rate,0.8825
+Mamaroneck Village,children_poverty,Children Living in Poverty (%),0.065,graduation_rate,High School Graduation Rate,0.965
+Mamaroneck Town,children_poverty,Children Living in Poverty (%),0.0225,graduation_rate,High School Graduation Rate,0.8725

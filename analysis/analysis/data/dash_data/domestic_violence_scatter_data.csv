@@ -1,0 +1,105 @@
+municipality,factor_key,factor_label,factor_value,outcome_key,outcome_label,outcome_value
+North Castle,domestic_violence,Domestic Violence Reports,5.0,suspension_rate,Suspension Rate (2022),0.01
+Ossining Village,domestic_violence,Domestic Violence Reports,19.0,suspension_rate,Suspension Rate (2022),0.04
+Mount Pleasant,domestic_violence,Domestic Violence Reports,2.0,suspension_rate,Suspension Rate (2022),0.025
+Briarcliff Manor,domestic_violence,Domestic Violence Reports,12.0,suspension_rate,Suspension Rate (2022),0.0
+Pleasantville,domestic_violence,Domestic Violence Reports,31.0,suspension_rate,Suspension Rate (2022),0.0
+Briarcliff Manor,domestic_violence,Domestic Violence Reports,12.0,suspension_rate,Suspension Rate (2022),0.0
+Sleepy Hollow,domestic_violence,Domestic Violence Reports,8.0,suspension_rate,Suspension Rate (2022),0.01
+Tarrytown,domestic_violence,Domestic Violence Reports,12.0,suspension_rate,Suspension Rate (2022),0.01
+Harrison,domestic_violence,Domestic Violence Reports,3.0,suspension_rate,Suspension Rate (2022),0.02
+Rye Brook,domestic_violence,Domestic Violence Reports,6.0,suspension_rate,Suspension Rate (2022),0.01
+Elmsford,domestic_violence,Domestic Violence Reports,14.0,suspension_rate,Suspension Rate (2022),0.02
+Irvington,domestic_violence,Domestic Violence Reports,3.0,suspension_rate,Suspension Rate (2022),0.01
+Port Chester,domestic_violence,Domestic Violence Reports,8.0,suspension_rate,Suspension Rate (2022),0.03
+Dobbs Ferry,domestic_violence,Domestic Violence Reports,9.0,suspension_rate,Suspension Rate (2022),0.01
+Ardsley,domestic_violence,Domestic Violence Reports,47.0,suspension_rate,Suspension Rate (2022),0.02
+Hastings-on-Hudson,domestic_violence,Domestic Violence Reports,1.0,suspension_rate,Suspension Rate (2022),0.01
+Rye City,domestic_violence,Domestic Violence Reports,2.0,suspension_rate,Suspension Rate (2022),0.01
+Yonkers,domestic_violence,Domestic Violence Reports,30.0,suspension_rate,Suspension Rate (2022),0.04
+Pound Ridge,domestic_violence,Domestic Violence Reports,10.0,suspension_rate,Suspension Rate (2022),0.02
+New Castle,domestic_violence,Domestic Violence Reports,7.0,suspension_rate,Suspension Rate (2022),0.01
+Lewisboro,domestic_violence,Domestic Violence Reports,1.0,suspension_rate,Suspension Rate (2022),0.01
+Bedford,domestic_violence,Domestic Violence Reports,2.0,suspension_rate,Suspension Rate (2022),0.02
+Yorktown,domestic_violence,Domestic Violence Reports,16.0,suspension_rate,Suspension Rate (2022),0.02
+Peekskill,domestic_violence,Domestic Violence Reports,31.0,suspension_rate,Suspension Rate (2022),0.05
+Buchanan,domestic_violence,Domestic Violence Reports,4.0,suspension_rate,Suspension Rate (2022),0.03
+Croton-on-Hudson,domestic_violence,Domestic Violence Reports,9.0,suspension_rate,Suspension Rate (2022),0.01
+Eastchester,domestic_violence,Domestic Violence Reports,1.0,suspension_rate,Suspension Rate (2022),0.02
+Larchmont,domestic_violence,Domestic Violence Reports,8.0,suspension_rate,Suspension Rate (2022),0.01
+Mount Vernon,domestic_violence,Domestic Violence Reports,69.0,suspension_rate,Suspension Rate (2022),0.06
+White Plains,domestic_violence,Domestic Violence Reports,16.0,suspension_rate,Suspension Rate (2022),0.03
+New Rochelle,domestic_violence,Domestic Violence Reports,1.0,suspension_rate,Suspension Rate (2022),0.02
+Pelham Manor,domestic_violence,Domestic Violence Reports,14.0,suspension_rate,Suspension Rate (2022),0.01
+Greenburgh,domestic_violence,Domestic Violence Reports,3.0,suspension_rate,Suspension Rate (2022),0.03
+Mamaroneck Village,domestic_violence,Domestic Violence Reports,23.0,suspension_rate,Suspension Rate (2022),0.01
+Mamaroneck Town,domestic_violence,Domestic Violence Reports,0.0,suspension_rate,Suspension Rate (2022),0.01
+North Castle,domestic_violence,Domestic Violence Reports,5.0,grade3_performance,Grade 3 Performance,0.7567
+Ossining Village,domestic_violence,Domestic Violence Reports,19.0,grade3_performance,Grade 3 Performance,0.3775
+Mount Pleasant,domestic_violence,Domestic Violence Reports,2.0,grade3_performance,Grade 3 Performance,0.47585
+Briarcliff Manor,domestic_violence,Domestic Violence Reports,12.0,grade3_performance,Grade 3 Performance,0.8033
+Pleasantville,domestic_violence,Domestic Violence Reports,31.0,grade3_performance,Grade 3 Performance,0.7867
+Briarcliff Manor,domestic_violence,Domestic Violence Reports,12.0,grade3_performance,Grade 3 Performance,0.8033
+Sleepy Hollow,domestic_violence,Domestic Violence Reports,8.0,grade3_performance,Grade 3 Performance,0.56
+Tarrytown,domestic_violence,Domestic Violence Reports,12.0,grade3_performance,Grade 3 Performance,0.5875
+Harrison,domestic_violence,Domestic Violence Reports,3.0,grade3_performance,Grade 3 Performance,0.5733
+Rye Brook,domestic_violence,Domestic Violence Reports,6.0,grade3_performance,Grade 3 Performance,0.71
+Elmsford,domestic_violence,Domestic Violence Reports,14.0,grade3_performance,Grade 3 Performance,0.435
+Irvington,domestic_violence,Domestic Violence Reports,3.0,grade3_performance,Grade 3 Performance,0.7133
+Port Chester,domestic_violence,Domestic Violence Reports,8.0,grade3_performance,Grade 3 Performance,0.3825
+Dobbs Ferry,domestic_violence,Domestic Violence Reports,9.0,grade3_performance,Grade 3 Performance,0.6375
+Ardsley,domestic_violence,Domestic Violence Reports,47.0,grade3_performance,Grade 3 Performance,0.6525
+Hastings-on-Hudson,domestic_violence,Domestic Violence Reports,1.0,grade3_performance,Grade 3 Performance,0.7233
+Rye City,domestic_violence,Domestic Violence Reports,2.0,grade3_performance,Grade 3 Performance,0.6904
+Yonkers,domestic_violence,Domestic Violence Reports,30.0,grade3_performance,Grade 3 Performance,0.46
+Pound Ridge,domestic_violence,Domestic Violence Reports,10.0,grade3_performance,Grade 3 Performance,0.5825
+New Castle,domestic_violence,Domestic Violence Reports,7.0,grade3_performance,Grade 3 Performance,0.7967
+Lewisboro,domestic_violence,Domestic Violence Reports,1.0,grade3_performance,Grade 3 Performance,0.73
+Bedford,domestic_violence,Domestic Violence Reports,2.0,grade3_performance,Grade 3 Performance,0.5825
+Yorktown,domestic_violence,Domestic Violence Reports,16.0,grade3_performance,Grade 3 Performance,0.7025
+Peekskill,domestic_violence,Domestic Violence Reports,31.0,grade3_performance,Grade 3 Performance,0.4133
+Buchanan,domestic_violence,Domestic Violence Reports,4.0,grade3_performance,Grade 3 Performance,0.61
+Croton-on-Hudson,domestic_violence,Domestic Violence Reports,9.0,grade3_performance,Grade 3 Performance,0.5433
+Eastchester,domestic_violence,Domestic Violence Reports,1.0,grade3_performance,Grade 3 Performance,0.61
+Larchmont,domestic_violence,Domestic Violence Reports,8.0,grade3_performance,Grade 3 Performance,0.57
+Mount Vernon,domestic_violence,Domestic Violence Reports,69.0,grade3_performance,Grade 3 Performance,0.385
+White Plains,domestic_violence,Domestic Violence Reports,16.0,grade3_performance,Grade 3 Performance,0.4425
+New Rochelle,domestic_violence,Domestic Violence Reports,1.0,grade3_performance,Grade 3 Performance,0.4625
+Pelham Manor,domestic_violence,Domestic Violence Reports,14.0,grade3_performance,Grade 3 Performance,0.7475
+Greenburgh,domestic_violence,Domestic Violence Reports,3.0,grade3_performance,Grade 3 Performance,0.4675
+Mamaroneck Village,domestic_violence,Domestic Violence Reports,23.0,grade3_performance,Grade 3 Performance,0.6833
+Mamaroneck Town,domestic_violence,Domestic Violence Reports,0.0,grade3_performance,Grade 3 Performance,0.57
+North Castle,domestic_violence,Domestic Violence Reports,5.0,graduation_rate,High School Graduation Rate,0.93
+Ossining Village,domestic_violence,Domestic Violence Reports,19.0,graduation_rate,High School Graduation Rate,0.8625
+Mount Pleasant,domestic_violence,Domestic Violence Reports,2.0,graduation_rate,High School Graduation Rate,0.95665
+Briarcliff Manor,domestic_violence,Domestic Violence Reports,12.0,graduation_rate,High School Graduation Rate,0.9525
+Pleasantville,domestic_violence,Domestic Violence Reports,31.0,graduation_rate,High School Graduation Rate,0.975
+Briarcliff Manor,domestic_violence,Domestic Violence Reports,12.0,graduation_rate,High School Graduation Rate,0.9525
+Tarrytown,domestic_violence,Domestic Violence Reports,12.0,graduation_rate,High School Graduation Rate,0.9325
+Harrison,domestic_violence,Domestic Violence Reports,3.0,graduation_rate,High School Graduation Rate,0.995
+Rye Brook,domestic_violence,Domestic Violence Reports,6.0,graduation_rate,High School Graduation Rate,0.9967
+Elmsford,domestic_violence,Domestic Violence Reports,14.0,graduation_rate,High School Graduation Rate,0.94
+Irvington,domestic_violence,Domestic Violence Reports,3.0,graduation_rate,High School Graduation Rate,0.8375
+Port Chester,domestic_violence,Domestic Violence Reports,8.0,graduation_rate,High School Graduation Rate,0.9225
+Dobbs Ferry,domestic_violence,Domestic Violence Reports,9.0,graduation_rate,High School Graduation Rate,0.985
+Ardsley,domestic_violence,Domestic Violence Reports,47.0,graduation_rate,High School Graduation Rate,0.975
+Hastings-on-Hudson,domestic_violence,Domestic Violence Reports,1.0,graduation_rate,High School Graduation Rate,0.9975
+Rye City,domestic_violence,Domestic Violence Reports,2.0,graduation_rate,High School Graduation Rate,0.98125
+Yonkers,domestic_violence,Domestic Violence Reports,30.0,graduation_rate,High School Graduation Rate,0.9125
+Pound Ridge,domestic_violence,Domestic Violence Reports,10.0,graduation_rate,High School Graduation Rate,0.87
+New Castle,domestic_violence,Domestic Violence Reports,7.0,graduation_rate,High School Graduation Rate,0.9925
+Lewisboro,domestic_violence,Domestic Violence Reports,1.0,graduation_rate,High School Graduation Rate,0.89
+Bedford,domestic_violence,Domestic Violence Reports,2.0,graduation_rate,High School Graduation Rate,0.87
+Yorktown,domestic_violence,Domestic Violence Reports,16.0,graduation_rate,High School Graduation Rate,0.92
+Peekskill,domestic_violence,Domestic Violence Reports,31.0,graduation_rate,High School Graduation Rate,0.8675
+Buchanan,domestic_violence,Domestic Violence Reports,4.0,graduation_rate,High School Graduation Rate,0.905
+Croton-on-Hudson,domestic_violence,Domestic Violence Reports,9.0,graduation_rate,High School Graduation Rate,0.93
+Eastchester,domestic_violence,Domestic Violence Reports,1.0,graduation_rate,High School Graduation Rate,0.905
+Larchmont,domestic_violence,Domestic Violence Reports,8.0,graduation_rate,High School Graduation Rate,0.8725
+Mount Vernon,domestic_violence,Domestic Violence Reports,69.0,graduation_rate,High School Graduation Rate,0.77
+White Plains,domestic_violence,Domestic Violence Reports,16.0,graduation_rate,High School Graduation Rate,0.915
+New Rochelle,domestic_violence,Domestic Violence Reports,1.0,graduation_rate,High School Graduation Rate,0.855
+Pelham Manor,domestic_violence,Domestic Violence Reports,14.0,graduation_rate,High School Graduation Rate,0.98
+Greenburgh,domestic_violence,Domestic Violence Reports,3.0,graduation_rate,High School Graduation Rate,0.8825
+Mamaroneck Village,domestic_violence,Domestic Violence Reports,23.0,graduation_rate,High School Graduation Rate,0.965
+Mamaroneck Town,domestic_violence,Domestic Violence Reports,0.0,graduation_rate,High School Graduation Rate,0.8725

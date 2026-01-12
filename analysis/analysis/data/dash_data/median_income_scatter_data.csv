@@ -1,0 +1,135 @@
+municipality,factor_key,factor_label,factor_value,outcome_key,outcome_label,outcome_value
+Mount Kisco,median_income,Median Household Income ($),103206.25,suspension_rate,Suspension Rate (2022),0.02
+North Castle,median_income,Median Household Income ($),173214.5,suspension_rate,Suspension Rate (2022),0.01
+Ossining Village,median_income,Median Household Income ($),114033.25,suspension_rate,Suspension Rate (2022),0.04
+Mount Pleasant,median_income,Median Household Income ($),123929.75,suspension_rate,Suspension Rate (2022),0.025
+Briarcliff Manor,median_income,Median Household Income ($),235486.67,suspension_rate,Suspension Rate (2022),0.0
+Pleasantville,median_income,Median Household Income ($),182981.0,suspension_rate,Suspension Rate (2022),0.0
+Briarcliff Manor,median_income,Median Household Income ($),235486.67,suspension_rate,Suspension Rate (2022),0.0
+Sleepy Hollow,median_income,Median Household Income ($),109606.0,suspension_rate,Suspension Rate (2022),0.01
+Tarrytown,median_income,Median Household Income ($),110457.0,suspension_rate,Suspension Rate (2022),0.01
+Harrison,median_income,Median Household Income ($),147905.25,suspension_rate,Suspension Rate (2022),0.02
+Rye Brook,median_income,Median Household Income ($),175783.0,suspension_rate,Suspension Rate (2022),0.01
+Elmsford,median_income,Median Household Income ($),122690.25,suspension_rate,Suspension Rate (2022),0.02
+Irvington,median_income,Median Household Income ($),162419.67,suspension_rate,Suspension Rate (2022),0.01
+Port Chester,median_income,Median Household Income ($),99111.33,suspension_rate,Suspension Rate (2022),0.03
+Dobbs Ferry,median_income,Median Household Income ($),113890.5,suspension_rate,Suspension Rate (2022),0.01
+Ardsley,median_income,Median Household Income ($),232999.0,suspension_rate,Suspension Rate (2022),0.02
+Scarsdale,median_income,Median Household Income ($),241846.0,suspension_rate,Suspension Rate (2022),0.01
+Hastings-on-Hudson,median_income,Median Household Income ($),187872.33,suspension_rate,Suspension Rate (2022),0.01
+Rye City,median_income,Median Household Income ($),179440.75,suspension_rate,Suspension Rate (2022),0.01
+Yonkers,median_income,Median Household Income ($),88879.0,suspension_rate,Suspension Rate (2022),0.04
+North Salem,median_income,Median Household Income ($),170866.33,suspension_rate,Suspension Rate (2022),0.01
+Pound Ridge,median_income,Median Household Income ($),229761.5,suspension_rate,Suspension Rate (2022),0.02
+New Castle,median_income,Median Household Income ($),236946.25,suspension_rate,Suspension Rate (2022),0.01
+Lewisboro,median_income,Median Household Income ($),197345.0,suspension_rate,Suspension Rate (2022),0.01
+Bedford,median_income,Median Household Income ($),156828.33,suspension_rate,Suspension Rate (2022),0.02
+Somers,median_income,Median Household Income ($),185163.25,suspension_rate,Suspension Rate (2022),0.02
+Yorktown,median_income,Median Household Income ($),159044.0,suspension_rate,Suspension Rate (2022),0.02
+Cortlandt,median_income,Median Household Income ($),138970.25,suspension_rate,Suspension Rate (2022),0.025
+Peekskill,median_income,Median Household Income ($),89420.25,suspension_rate,Suspension Rate (2022),0.05
+Buchanan,median_income,Median Household Income ($),142288.0,suspension_rate,Suspension Rate (2022),0.03
+Croton-on-Hudson,median_income,Median Household Income ($),165007.67,suspension_rate,Suspension Rate (2022),0.01
+Ossining Town,median_income,Median Household Income ($),118508.5,suspension_rate,Suspension Rate (2022),0.04
+Eastchester,median_income,Median Household Income ($),112639.0,suspension_rate,Suspension Rate (2022),0.02
+Mamaroneck Village,median_income,Median Household Income ($),116209.25,suspension_rate,Suspension Rate (2022),0.01
+Tuckahoe,median_income,Median Household Income ($),93670.5,suspension_rate,Suspension Rate (2022),0.01
+Bronxville,median_income,Median Household Income ($),180454.5,suspension_rate,Suspension Rate (2022),0.01
+Larchmont,median_income,Median Household Income ($),183591.67,suspension_rate,Suspension Rate (2022),0.01
+Mount Vernon,median_income,Median Household Income ($),105241.25,suspension_rate,Suspension Rate (2022),0.06
+Pelham,median_income,Median Household Income ($),192574.75,suspension_rate,Suspension Rate (2022),0.01
+White Plains,median_income,Median Household Income ($),101877.75,suspension_rate,Suspension Rate (2022),0.03
+New Rochelle,median_income,Median Household Income ($),111306.0,suspension_rate,Suspension Rate (2022),0.02
+Pelham Manor,median_income,Median Household Income ($),206135.25,suspension_rate,Suspension Rate (2022),0.01
+Greenburgh,median_income,Median Household Income ($),135898.5,suspension_rate,Suspension Rate (2022),0.03
+Mamaroneck Village,median_income,Median Household Income ($),95405.25,suspension_rate,Suspension Rate (2022),0.01
+Mamaroneck Town,median_income,Median Household Income ($),173296.33,suspension_rate,Suspension Rate (2022),0.01
+Mount Kisco,median_income,Median Household Income ($),103206.25,grade3_performance,Grade 3 Performance,0.5825
+North Castle,median_income,Median Household Income ($),173214.5,grade3_performance,Grade 3 Performance,0.7567
+Ossining Village,median_income,Median Household Income ($),114033.25,grade3_performance,Grade 3 Performance,0.3775
+Mount Pleasant,median_income,Median Household Income ($),123929.75,grade3_performance,Grade 3 Performance,0.47585
+Briarcliff Manor,median_income,Median Household Income ($),235486.67,grade3_performance,Grade 3 Performance,0.8033
+Pleasantville,median_income,Median Household Income ($),182981.0,grade3_performance,Grade 3 Performance,0.7867
+Briarcliff Manor,median_income,Median Household Income ($),235486.67,grade3_performance,Grade 3 Performance,0.8033
+Sleepy Hollow,median_income,Median Household Income ($),109606.0,grade3_performance,Grade 3 Performance,0.56
+Tarrytown,median_income,Median Household Income ($),110457.0,grade3_performance,Grade 3 Performance,0.5875
+Harrison,median_income,Median Household Income ($),147905.25,grade3_performance,Grade 3 Performance,0.5733
+Rye Brook,median_income,Median Household Income ($),175783.0,grade3_performance,Grade 3 Performance,0.71
+Elmsford,median_income,Median Household Income ($),122690.25,grade3_performance,Grade 3 Performance,0.435
+Irvington,median_income,Median Household Income ($),162419.67,grade3_performance,Grade 3 Performance,0.7133
+Port Chester,median_income,Median Household Income ($),99111.33,grade3_performance,Grade 3 Performance,0.3825
+Dobbs Ferry,median_income,Median Household Income ($),113890.5,grade3_performance,Grade 3 Performance,0.6375
+Ardsley,median_income,Median Household Income ($),232999.0,grade3_performance,Grade 3 Performance,0.6525
+Scarsdale,median_income,Median Household Income ($),241846.0,grade3_performance,Grade 3 Performance,0.8425
+Hastings-on-Hudson,median_income,Median Household Income ($),187872.33,grade3_performance,Grade 3 Performance,0.7233
+Rye City,median_income,Median Household Income ($),179440.75,grade3_performance,Grade 3 Performance,0.6904
+Yonkers,median_income,Median Household Income ($),88879.0,grade3_performance,Grade 3 Performance,0.46
+North Salem,median_income,Median Household Income ($),170866.33,grade3_performance,Grade 3 Performance,0.435
+Pound Ridge,median_income,Median Household Income ($),229761.5,grade3_performance,Grade 3 Performance,0.5825
+New Castle,median_income,Median Household Income ($),236946.25,grade3_performance,Grade 3 Performance,0.7967
+Lewisboro,median_income,Median Household Income ($),197345.0,grade3_performance,Grade 3 Performance,0.73
+Bedford,median_income,Median Household Income ($),156828.33,grade3_performance,Grade 3 Performance,0.5825
+Somers,median_income,Median Household Income ($),185163.25,grade3_performance,Grade 3 Performance,0.5933
+Yorktown,median_income,Median Household Income ($),159044.0,grade3_performance,Grade 3 Performance,0.7025
+Cortlandt,median_income,Median Household Income ($),138970.25,grade3_performance,Grade 3 Performance,0.57
+Peekskill,median_income,Median Household Income ($),89420.25,grade3_performance,Grade 3 Performance,0.4133
+Buchanan,median_income,Median Household Income ($),142288.0,grade3_performance,Grade 3 Performance,0.61
+Croton-on-Hudson,median_income,Median Household Income ($),165007.67,grade3_performance,Grade 3 Performance,0.5433
+Ossining Town,median_income,Median Household Income ($),118508.5,grade3_performance,Grade 3 Performance,0.3775
+Eastchester,median_income,Median Household Income ($),112639.0,grade3_performance,Grade 3 Performance,0.61
+Mamaroneck Village,median_income,Median Household Income ($),116209.25,grade3_performance,Grade 3 Performance,0.6833
+Tuckahoe,median_income,Median Household Income ($),93670.5,grade3_performance,Grade 3 Performance,0.5175
+Bronxville,median_income,Median Household Income ($),180454.5,grade3_performance,Grade 3 Performance,0.9
+Larchmont,median_income,Median Household Income ($),183591.67,grade3_performance,Grade 3 Performance,0.57
+Mount Vernon,median_income,Median Household Income ($),105241.25,grade3_performance,Grade 3 Performance,0.385
+Pelham,median_income,Median Household Income ($),192574.75,grade3_performance,Grade 3 Performance,0.7475
+White Plains,median_income,Median Household Income ($),101877.75,grade3_performance,Grade 3 Performance,0.4425
+New Rochelle,median_income,Median Household Income ($),111306.0,grade3_performance,Grade 3 Performance,0.4625
+Pelham Manor,median_income,Median Household Income ($),206135.25,grade3_performance,Grade 3 Performance,0.7475
+Greenburgh,median_income,Median Household Income ($),135898.5,grade3_performance,Grade 3 Performance,0.4675
+Mamaroneck Village,median_income,Median Household Income ($),95405.25,grade3_performance,Grade 3 Performance,0.6833
+Mamaroneck Town,median_income,Median Household Income ($),173296.33,grade3_performance,Grade 3 Performance,0.57
+Mount Kisco,median_income,Median Household Income ($),103206.25,graduation_rate,High School Graduation Rate,0.87
+North Castle,median_income,Median Household Income ($),173214.5,graduation_rate,High School Graduation Rate,0.93
+Ossining Village,median_income,Median Household Income ($),114033.25,graduation_rate,High School Graduation Rate,0.8625
+Mount Pleasant,median_income,Median Household Income ($),123929.75,graduation_rate,High School Graduation Rate,0.95665
+Briarcliff Manor,median_income,Median Household Income ($),235486.67,graduation_rate,High School Graduation Rate,0.9525
+Pleasantville,median_income,Median Household Income ($),182981.0,graduation_rate,High School Graduation Rate,0.975
+Briarcliff Manor,median_income,Median Household Income ($),235486.67,graduation_rate,High School Graduation Rate,0.9525
+Tarrytown,median_income,Median Household Income ($),110457.0,graduation_rate,High School Graduation Rate,0.9325
+Harrison,median_income,Median Household Income ($),147905.25,graduation_rate,High School Graduation Rate,0.995
+Rye Brook,median_income,Median Household Income ($),175783.0,graduation_rate,High School Graduation Rate,0.9967
+Elmsford,median_income,Median Household Income ($),122690.25,graduation_rate,High School Graduation Rate,0.94
+Irvington,median_income,Median Household Income ($),162419.67,graduation_rate,High School Graduation Rate,0.8375
+Port Chester,median_income,Median Household Income ($),99111.33,graduation_rate,High School Graduation Rate,0.9225
+Dobbs Ferry,median_income,Median Household Income ($),113890.5,graduation_rate,High School Graduation Rate,0.985
+Ardsley,median_income,Median Household Income ($),232999.0,graduation_rate,High School Graduation Rate,0.975
+Scarsdale,median_income,Median Household Income ($),241846.0,graduation_rate,High School Graduation Rate,0.96625
+Hastings-on-Hudson,median_income,Median Household Income ($),187872.33,graduation_rate,High School Graduation Rate,0.9975
+Rye City,median_income,Median Household Income ($),179440.75,graduation_rate,High School Graduation Rate,0.98125
+Yonkers,median_income,Median Household Income ($),88879.0,graduation_rate,High School Graduation Rate,0.9125
+North Salem,median_income,Median Household Income ($),170866.33,graduation_rate,High School Graduation Rate,0.81
+Pound Ridge,median_income,Median Household Income ($),229761.5,graduation_rate,High School Graduation Rate,0.87
+New Castle,median_income,Median Household Income ($),236946.25,graduation_rate,High School Graduation Rate,0.9925
+Lewisboro,median_income,Median Household Income ($),197345.0,graduation_rate,High School Graduation Rate,0.89
+Bedford,median_income,Median Household Income ($),156828.33,graduation_rate,High School Graduation Rate,0.87
+Somers,median_income,Median Household Income ($),185163.25,graduation_rate,High School Graduation Rate,0.9275
+Yorktown,median_income,Median Household Income ($),159044.0,graduation_rate,High School Graduation Rate,0.92
+Cortlandt,median_income,Median Household Income ($),138970.25,graduation_rate,High School Graduation Rate,0.91875
+Peekskill,median_income,Median Household Income ($),89420.25,graduation_rate,High School Graduation Rate,0.8675
+Buchanan,median_income,Median Household Income ($),142288.0,graduation_rate,High School Graduation Rate,0.905
+Croton-on-Hudson,median_income,Median Household Income ($),165007.67,graduation_rate,High School Graduation Rate,0.93
+Ossining Town,median_income,Median Household Income ($),118508.5,graduation_rate,High School Graduation Rate,0.8625
+Eastchester,median_income,Median Household Income ($),112639.0,graduation_rate,High School Graduation Rate,0.905
+Mamaroneck Village,median_income,Median Household Income ($),116209.25,graduation_rate,High School Graduation Rate,0.965
+Tuckahoe,median_income,Median Household Income ($),93670.5,graduation_rate,High School Graduation Rate,0.9275
+Bronxville,median_income,Median Household Income ($),180454.5,graduation_rate,High School Graduation Rate,0.9933
+Larchmont,median_income,Median Household Income ($),183591.67,graduation_rate,High School Graduation Rate,0.8725
+Mount Vernon,median_income,Median Household Income ($),105241.25,graduation_rate,High School Graduation Rate,0.77
+Pelham,median_income,Median Household Income ($),192574.75,graduation_rate,High School Graduation Rate,0.98
+White Plains,median_income,Median Household Income ($),101877.75,graduation_rate,High School Graduation Rate,0.915
+New Rochelle,median_income,Median Household Income ($),111306.0,graduation_rate,High School Graduation Rate,0.855
+Pelham Manor,median_income,Median Household Income ($),206135.25,graduation_rate,High School Graduation Rate,0.98
+Greenburgh,median_income,Median Household Income ($),135898.5,graduation_rate,High School Graduation Rate,0.8825
+Mamaroneck Village,median_income,Median Household Income ($),95405.25,graduation_rate,High School Graduation Rate,0.965
+Mamaroneck Town,median_income,Median Household Income ($),173296.33,graduation_rate,High School Graduation Rate,0.8725

@@ -312,7 +312,7 @@ app = dash.Dash(
     meta_tags=[{"name": "viewport", "content": "width=device-width, initial-scale=1"}]
 )
 
-app.title = "WCA Project - Education Outcomes Analysis"
+app.title = "Education Outcomes Project - Education Outcomes Analysis"
 
 # ============================================================================
 # LAYOUT COMPONENTS
@@ -339,7 +339,7 @@ def create_sidebar():
                     'flexShrink': '0'
                 }, children="WC"),
                 html.Div([
-                    html.Div("WCA Project", style={
+                    html.Div("Education Outcomes Project", style={
                         'fontSize': '15px',
                         'fontWeight': '600',
                         'color': '#212529',
@@ -640,7 +640,7 @@ def create_hero():
         html.Div([
             html.Div([
                 html.Div([
-                    html.Span("WCA", style={
+                    html.Span("Education Outcomes", style={
                         'fontWeight': '700',
                         'color': '#FFFFFF'
                     }),
@@ -737,7 +737,7 @@ def create_sources():
                 ], className="sources-list")
             ], style={'flex': '1'}),
             html.Div([
-                html.Div("© 2026 WCA Project", style={
+                html.Div("© 2026 Education Outcomes Project", style={
                     'fontSize': '12px',
                     'color': '#6C757D'
                 }),

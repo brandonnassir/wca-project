@@ -1,13 +1,17 @@
 factor,factor_label,outcome,outcome_label,r,p,r_squared,n,significant,significance_level
-median_income,Median Household Income ($),suspension_rate,Suspension Rate (2022),-0.5494157175768666,9.278866246367838e-05,0.30185763072050337,45,True,***
+median_income,Median Household Income ($),suspension_rate,Suspension Rate (2022),-0.49200653826926266,0.0005975749385701289,0.24207043369970332,45,True,***
 median_income,Median Household Income ($),grade3_performance,Grade 3 Performance,0.6952198081070686,1.1610308185870549e-07,0.48333058158442915,45,True,***
-median_income,Median Household Income ($),graduation_rate,High School Graduation Rate,0.339077179254766,0.024347662290140633,0.11497333349136875,44,True,*
-children_poverty,Children Living in Poverty (%),suspension_rate,Suspension Rate (2022),0.42974185659266395,0.0032178180786909534,0.18467806330770967,45,True,**
-children_poverty,Children Living in Poverty (%),grade3_performance,Grade 3 Performance,-0.41201343808465446,0.004920426451694039,0.16975507316233726,45,True,**
+median_income,Median Household Income ($),graduation_rate,High School Graduation Rate,0.3390771792547661,0.024347662290140536,0.11497333349136875,44,True,*
+median_income,Median Household Income ($),ap_exam_score,Average AP Exam Score,0.6209117579175625,8.921693238315677e-05,0.38553141112027756,34,True,***
+children_poverty,Children Living in Poverty (%),suspension_rate,Suspension Rate (2022),0.17452647602461802,0.2515302685690054,0.030459490833571575,45,False,
+children_poverty,Children Living in Poverty (%),grade3_performance,Grade 3 Performance,-0.41201343808465435,0.0049204264516940635,0.16975507316233726,45,True,**
 children_poverty,Children Living in Poverty (%),graduation_rate,High School Graduation Rate,-0.18712233066612874,0.22388045072796123,0.03501476663392403,44,False,
-domestic_violence,Domestic Violence Reports,suspension_rate,Suspension Rate (2022),0.5204358436590315,0.0013510219537751203,0.27085346736508814,35,True,**
+children_poverty,Children Living in Poverty (%),ap_exam_score,Average AP Exam Score,-0.44645669429782225,0.008126706766038676,0.19932357988333907,34,True,**
+domestic_violence,Domestic Violence Reports,suspension_rate,Suspension Rate (2022),0.01911817175874636,0.9131971120999097,0.0003655044913969269,35,False,
 domestic_violence,Domestic Violence Reports,grade3_performance,Grade 3 Performance,-0.23747523066080645,0.16955268827789233,0.05639448517740328,35,False,
 domestic_violence,Domestic Violence Reports,graduation_rate,High School Graduation Rate,-0.24206990113136437,0.16779717210484535,0.05859783703374849,34,False,
-per_student_spending,Per Student Spending ($),suspension_rate,Suspension Rate (2022),-0.1668265040914464,0.2733799098932108,0.027831082467373397,45,False,
-per_student_spending,Per Student Spending ($),grade3_performance,Grade 3 Performance,0.06479161098343142,0.6724051223766117,0.004197952853828304,45,False,
-per_student_spending,Per Student Spending ($),graduation_rate,High School Graduation Rate,-0.17346897492989574,0.26012300070464545,0.030091485263228825,44,False,
+domestic_violence,Domestic Violence Reports,ap_exam_score,Average AP Exam Score,-0.4485492081246832,0.02154282120375483,0.20119639210928025,26,True,*
+per_student_spending,Per Student Spending ($),suspension_rate,Suspension Rate (2022),-0.16060584514566376,0.291919659540567,0.025794237494952927,45,False,
+per_student_spending,Per Student Spending ($),grade3_performance,Grade 3 Performance,0.017708748661621858,0.9080805389092593,0.00031359977916049417,45,False,
+per_student_spending,Per Student Spending ($),graduation_rate,High School Graduation Rate,-0.17346897492989577,0.26012300070464545,0.030091485263228825,44,False,
+per_student_spending,Per Student Spending ($),ap_exam_score,Average AP Exam Score,0.0499890224035675,0.7788972915218987,0.002498902360864376,34,False,

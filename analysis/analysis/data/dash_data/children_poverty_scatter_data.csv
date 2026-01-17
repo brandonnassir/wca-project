@@ -36,7 +36,7 @@ Mamaroneck Village,children_poverty,Children Living in Poverty (%),0.1725,suspen
 Tuckahoe,children_poverty,Children Living in Poverty (%),0.0675,suspension_rate,Suspension Rate (2022),0.01
 Bronxville,children_poverty,Children Living in Poverty (%),0.01,suspension_rate,Suspension Rate (2022),0.01
 Larchmont,children_poverty,Children Living in Poverty (%),0.0067,suspension_rate,Suspension Rate (2022),0.01
-Mount Vernon,children_poverty,Children Living in Poverty (%),0.275,suspension_rate,Suspension Rate (2022),0.06
+Mount Vernon,children_poverty,Children Living in Poverty (%),0.275,suspension_rate,Suspension Rate (2022),0.0
 Pelham,children_poverty,Children Living in Poverty (%),0.0625,suspension_rate,Suspension Rate (2022),0.01
 White Plains,children_poverty,Children Living in Poverty (%),0.16,suspension_rate,Suspension Rate (2022),0.03
 New Rochelle,children_poverty,Children Living in Poverty (%),0.1675,suspension_rate,Suspension Rate (2022),0.02
@@ -133,3 +133,37 @@ Pelham Manor,children_poverty,Children Living in Poverty (%),0.0,graduation_rate
 Greenburgh,children_poverty,Children Living in Poverty (%),0.0625,graduation_rate,High School Graduation Rate,0.8825
 Mamaroneck Village,children_poverty,Children Living in Poverty (%),0.065,graduation_rate,High School Graduation Rate,0.965
 Mamaroneck Town,children_poverty,Children Living in Poverty (%),0.0225,graduation_rate,High School Graduation Rate,0.8725
+North Castle,children_poverty,Children Living in Poverty (%),0.035,ap_exam_score,Average AP Exam Score,3.674
+Mount Pleasant,children_poverty,Children Living in Poverty (%),0.0325,ap_exam_score,Average AP Exam Score,3.235
+Pleasantville,children_poverty,Children Living in Poverty (%),0.045,ap_exam_score,Average AP Exam Score,3.712
+Tarrytown,children_poverty,Children Living in Poverty (%),0.0,ap_exam_score,Average AP Exam Score,3.129
+Harrison,children_poverty,Children Living in Poverty (%),0.165,ap_exam_score,Average AP Exam Score,3.755
+Rye Brook,children_poverty,Children Living in Poverty (%),0.045,ap_exam_score,Average AP Exam Score,3.88
+Elmsford,children_poverty,Children Living in Poverty (%),0.14,ap_exam_score,Average AP Exam Score,2.997
+Irvington,children_poverty,Children Living in Poverty (%),0.0,ap_exam_score,Average AP Exam Score,3.553
+Port Chester,children_poverty,Children Living in Poverty (%),0.3725,ap_exam_score,Average AP Exam Score,3.174
+Dobbs Ferry,children_poverty,Children Living in Poverty (%),0.0275,ap_exam_score,Average AP Exam Score,3.499
+Ardsley,children_poverty,Children Living in Poverty (%),0.0,ap_exam_score,Average AP Exam Score,3.951
+Scarsdale,children_poverty,Children Living in Poverty (%),0.03,ap_exam_score,Average AP Exam Score,4.154
+Hastings-on-Hudson,children_poverty,Children Living in Poverty (%),0.0633,ap_exam_score,Average AP Exam Score,3.459
+Rye City,children_poverty,Children Living in Poverty (%),0.0025,ap_exam_score,Average AP Exam Score,3.688
+Yonkers,children_poverty,Children Living in Poverty (%),0.1475,ap_exam_score,Average AP Exam Score,3.305
+North Salem,children_poverty,Children Living in Poverty (%),0.0067,ap_exam_score,Average AP Exam Score,3.36
+New Castle,children_poverty,Children Living in Poverty (%),0.0325,ap_exam_score,Average AP Exam Score,3.639
+Lewisboro,children_poverty,Children Living in Poverty (%),0.0125,ap_exam_score,Average AP Exam Score,3.321
+Bedford,children_poverty,Children Living in Poverty (%),0.1825,ap_exam_score,Average AP Exam Score,3.678
+Somers,children_poverty,Children Living in Poverty (%),0.0075,ap_exam_score,Average AP Exam Score,3.259
+Yorktown,children_poverty,Children Living in Poverty (%),0.0625,ap_exam_score,Average AP Exam Score,3.908
+Cortlandt,children_poverty,Children Living in Poverty (%),0.025,ap_exam_score,Average AP Exam Score,3.481
+Peekskill,children_poverty,Children Living in Poverty (%),0.0575,ap_exam_score,Average AP Exam Score,2.908
+Croton-on-Hudson,children_poverty,Children Living in Poverty (%),0.0025,ap_exam_score,Average AP Exam Score,3.167
+Ossining Town,children_poverty,Children Living in Poverty (%),0.0975,ap_exam_score,Average AP Exam Score,2.978
+Eastchester,children_poverty,Children Living in Poverty (%),0.0375,ap_exam_score,Average AP Exam Score,3.797
+Tuckahoe,children_poverty,Children Living in Poverty (%),0.0675,ap_exam_score,Average AP Exam Score,3.325
+Bronxville,children_poverty,Children Living in Poverty (%),0.01,ap_exam_score,Average AP Exam Score,3.906
+Mount Vernon,children_poverty,Children Living in Poverty (%),0.275,ap_exam_score,Average AP Exam Score,2.188
+Pelham,children_poverty,Children Living in Poverty (%),0.0625,ap_exam_score,Average AP Exam Score,3.48
+White Plains,children_poverty,Children Living in Poverty (%),0.16,ap_exam_score,Average AP Exam Score,3.271
+New Rochelle,children_poverty,Children Living in Poverty (%),0.1675,ap_exam_score,Average AP Exam Score,3.217
+Greenburgh,children_poverty,Children Living in Poverty (%),0.0625,ap_exam_score,Average AP Exam Score,3.223
+Mamaroneck Town,children_poverty,Children Living in Poverty (%),0.0225,ap_exam_score,Average AP Exam Score,3.691

@@ -119,6 +119,13 @@ OUTCOMES = {
         'short_label': 'Graduation Rate',
         'format': '{:.1%}',
         'color': '#2E7D32'
+    },
+    'ap_exam_score': {
+        'column': 'avg_score',
+        'label': 'Average AP Exam Score',
+        'short_label': 'AP Exam Score',
+        'format': '{:.2f}',
+        'color': '#F4A261'
     }
 }
 
@@ -214,6 +221,15 @@ def create_scatter_plot(factor_key, outcome_key):
     y = scatter_data.get('y', [])
     municipalities = scatter_data.get('municipalities', [])
     
+    # Determine if outcome is a percentage or numeric value
+    is_percentage = '{:.1%}' in outcome['format'] or '{:.0%}' in outcome['format']
+    
+    # Format hover template based on outcome type
+    if is_percentage:
+        y_hover_format = f"{outcome['short_label']}: %{{y:.1%}}"
+    else:
+        y_hover_format = f"{outcome['short_label']}: %{{y:.2f}}"
+    
     fig = go.Figure()
     
     # Scatter points
@@ -231,7 +247,7 @@ def create_scatter_plot(factor_key, outcome_key):
         hovertemplate=(
             "<b>%{text}</b><br>" +
             f"{factor['short_label']}: %{{x:,.0f}}<br>" +
-            f"{outcome['short_label']}: %{{y:.1%}}<br>" +
+            y_hover_format + "<br>" +
             "<extra></extra>"
         ),
         name='Municipalities'
@@ -253,6 +269,9 @@ def create_scatter_plot(factor_key, outcome_key):
     r_sq = regression.get('r_squared', 0)
     sig = regression.get('significance_level', '')
     
+    # Set y-axis tick format based on outcome type
+    y_tickformat = '.0%' if is_percentage else '.2f'
+    
     fig.update_layout(
         xaxis=dict(
             title=dict(text=factor['label'], font=dict(size=11, color='#212529', family='Inter, sans-serif')),
@@ -265,7 +284,7 @@ def create_scatter_plot(factor_key, outcome_key):
         yaxis=dict(
             title=dict(text=outcome['label'], font=dict(size=11, color='#212529', family='Inter, sans-serif')),
             tickfont=dict(size=10, color='#6C757D', family='Inter, sans-serif'),
-            tickformat='.0%',
+            tickformat=y_tickformat,
             gridcolor='#E9ECEF',
             showgrid=True,
             zeroline=False,
@@ -597,6 +616,7 @@ def create_main_content():
                             {'label': 'Grade 3 Performance', 'value': 'grade3_performance'},
                             {'label': 'Graduation Rate', 'value': 'graduation_rate'},
                             {'label': 'Suspension Rate', 'value': 'suspension_rate'},
+                            {'label': 'AP Exam Score', 'value': 'ap_exam_score'},
                         ],
                         value='grade3_performance',
                         inline=True,

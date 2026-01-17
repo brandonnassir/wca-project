@@ -8,7 +8,8 @@
   "outcomes": [
     "suspension_rate",
     "grade3_performance",
-    "graduation_rate"
+    "graduation_rate",
+    "ap_exam_score"
   ],
   "factor_labels": {
     "median_income": "Median Household Income ($)",
@@ -19,7 +20,8 @@
   "outcome_labels": {
     "suspension_rate": "Suspension Rate (2022)",
     "grade3_performance": "Grade 3 Performance",
-    "graduation_rate": "High School Graduation Rate"
+    "graduation_rate": "High School Graduation Rate",
+    "ap_exam_score": "Average AP Exam Score"
   },
   "correlations": [
     {
@@ -27,9 +29,9 @@
       "factor_label": "Median Household Income ($)",
       "outcome": "suspension_rate",
       "outcome_label": "Suspension Rate (2022)",
-      "r": -0.5494157175768666,
-      "p": 9.278866246367838e-05,
-      "r_squared": 0.30185763072050337,
+      "r": -0.49200653826926266,
+      "p": 0.0005975749385701289,
+      "r_squared": 0.24207043369970332,
       "n": 45,
       "significant": true,
       "significance_level": "***"
@@ -51,32 +53,44 @@
       "factor_label": "Median Household Income ($)",
       "outcome": "graduation_rate",
       "outcome_label": "High School Graduation Rate",
-      "r": 0.339077179254766,
-      "p": 0.024347662290140633,
+      "r": 0.3390771792547661,
+      "p": 0.024347662290140536,
       "r_squared": 0.11497333349136875,
       "n": 44,
       "significant": true,
       "significance_level": "*"
     },
     {
+      "factor": "median_income",
+      "factor_label": "Median Household Income ($)",
+      "outcome": "ap_exam_score",
+      "outcome_label": "Average AP Exam Score",
+      "r": 0.6209117579175625,
+      "p": 8.921693238315677e-05,
+      "r_squared": 0.38553141112027756,
+      "n": 34,
+      "significant": true,
+      "significance_level": "***"
+    },
+    {
       "factor": "children_poverty",
       "factor_label": "Children Living in Poverty (%)",
       "outcome": "suspension_rate",
       "outcome_label": "Suspension Rate (2022)",
-      "r": 0.42974185659266395,
-      "p": 0.0032178180786909534,
-      "r_squared": 0.18467806330770967,
+      "r": 0.17452647602461802,
+      "p": 0.2515302685690054,
+      "r_squared": 0.030459490833571575,
       "n": 45,
-      "significant": true,
-      "significance_level": "**"
+      "significant": false,
+      "significance_level": ""
     },
     {
       "factor": "children_poverty",
       "factor_label": "Children Living in Poverty (%)",
       "outcome": "grade3_performance",
       "outcome_label": "Grade 3 Performance",
-      "r": -0.41201343808465446,
-      "p": 0.004920426451694039,
+      "r": -0.41201343808465435,
+      "p": 0.0049204264516940635,
       "r_squared": 0.16975507316233726,
       "n": 45,
       "significant": true,
@@ -95,16 +109,28 @@
       "significance_level": ""
     },
     {
+      "factor": "children_poverty",
+      "factor_label": "Children Living in Poverty (%)",
+      "outcome": "ap_exam_score",
+      "outcome_label": "Average AP Exam Score",
+      "r": -0.44645669429782225,
+      "p": 0.008126706766038676,
+      "r_squared": 0.19932357988333907,
+      "n": 34,
+      "significant": true,
+      "significance_level": "**"
+    },
+    {
       "factor": "domestic_violence",
       "factor_label": "Domestic Violence Reports",
       "outcome": "suspension_rate",
       "outcome_label": "Suspension Rate (2022)",
-      "r": 0.5204358436590315,
-      "p": 0.0013510219537751203,
-      "r_squared": 0.27085346736508814,
+      "r": 0.01911817175874636,
+      "p": 0.9131971120999097,
+      "r_squared": 0.0003655044913969269,
       "n": 35,
-      "significant": true,
-      "significance_level": "**"
+      "significant": false,
+      "significance_level": ""
     },
     {
       "factor": "domestic_violence",
@@ -131,13 +157,25 @@
       "significance_level": ""
     },
     {
+      "factor": "domestic_violence",
+      "factor_label": "Domestic Violence Reports",
+      "outcome": "ap_exam_score",
+      "outcome_label": "Average AP Exam Score",
+      "r": -0.4485492081246832,
+      "p": 0.02154282120375483,
+      "r_squared": 0.20119639210928025,
+      "n": 26,
+      "significant": true,
+      "significance_level": "*"
+    },
+    {
       "factor": "per_student_spending",
       "factor_label": "Per Student Spending ($)",
       "outcome": "suspension_rate",
       "outcome_label": "Suspension Rate (2022)",
-      "r": -0.1668265040914464,
-      "p": 0.2733799098932108,
-      "r_squared": 0.027831082467373397,
+      "r": -0.16060584514566376,
+      "p": 0.291919659540567,
+      "r_squared": 0.025794237494952927,
       "n": 45,
       "significant": false,
       "significance_level": ""
@@ -147,9 +185,9 @@
       "factor_label": "Per Student Spending ($)",
       "outcome": "grade3_performance",
       "outcome_label": "Grade 3 Performance",
-      "r": 0.06479161098343142,
-      "p": 0.6724051223766117,
-      "r_squared": 0.004197952853828304,
+      "r": 0.017708748661621858,
+      "p": 0.9080805389092593,
+      "r_squared": 0.00031359977916049417,
       "n": 45,
       "significant": false,
       "significance_level": ""
@@ -159,10 +197,22 @@
       "factor_label": "Per Student Spending ($)",
       "outcome": "graduation_rate",
       "outcome_label": "High School Graduation Rate",
-      "r": -0.17346897492989574,
+      "r": -0.17346897492989577,
       "p": 0.26012300070464545,
       "r_squared": 0.030091485263228825,
       "n": 44,
+      "significant": false,
+      "significance_level": ""
+    },
+    {
+      "factor": "per_student_spending",
+      "factor_label": "Per Student Spending ($)",
+      "outcome": "ap_exam_score",
+      "outcome_label": "Average AP Exam Score",
+      "r": 0.0499890224035675,
+      "p": 0.7788972915218987,
+      "r_squared": 0.002498902360864376,
+      "n": 34,
       "significant": false,
       "significance_level": ""
     }
@@ -170,65 +220,77 @@
   "matrix": {
     "r_values": [
       [
-        -0.5494157175768666,
+        -0.49200653826926266,
         0.6952198081070686,
-        0.339077179254766
+        0.3390771792547661,
+        0.6209117579175625
       ],
       [
-        0.42974185659266395,
-        -0.41201343808465446,
-        -0.18712233066612874
+        0.17452647602461802,
+        -0.41201343808465435,
+        -0.18712233066612874,
+        -0.44645669429782225
       ],
       [
-        0.5204358436590315,
+        0.01911817175874636,
         -0.23747523066080645,
-        -0.24206990113136437
+        -0.24206990113136437,
+        -0.4485492081246832
       ],
       [
-        -0.1668265040914464,
-        0.06479161098343142,
-        -0.17346897492989574
+        -0.16060584514566376,
+        0.017708748661621858,
+        -0.17346897492989577,
+        0.0499890224035675
       ]
     ],
     "p_values": [
       [
-        9.278866246367838e-05,
+        0.0005975749385701289,
         1.1610308185870549e-07,
-        0.024347662290140633
+        0.024347662290140536,
+        8.921693238315677e-05
       ],
       [
-        0.0032178180786909534,
-        0.004920426451694039,
-        0.22388045072796123
+        0.2515302685690054,
+        0.0049204264516940635,
+        0.22388045072796123,
+        0.008126706766038676
       ],
       [
-        0.0013510219537751203,
+        0.9131971120999097,
         0.16955268827789233,
-        0.16779717210484535
+        0.16779717210484535,
+        0.02154282120375483
       ],
       [
-        0.2733799098932108,
-        0.6724051223766117,
-        0.26012300070464545
+        0.291919659540567,
+        0.9080805389092593,
+        0.26012300070464545,
+        0.7788972915218987
       ]
     ],
     "significant": [
       [
         true,
         true,
+        true,
         true
       ],
       [
-        true,
-        true,
-        false
-      ],
-      [
+        false,
         true,
         false,
-        false
+        true
       ],
       [
+        false,
+        false,
+        false,
+        true
+      ],
+      [
+        false,
         false,
         false,
         false

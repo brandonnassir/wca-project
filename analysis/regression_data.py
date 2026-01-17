@@ -79,6 +79,13 @@ EDUCATION_OUTCOMES = {
         'short_label': 'Graduation Rate',
         'format': '{:.1%}',
         'color': '#2A9D8F'
+    },
+    'ap_exam_score': {
+        'column': 'avg_score',
+        'label': 'Average AP Exam Score',
+        'short_label': 'AP Exam Score',
+        'format': '{:.2f}',
+        'color': '#F4A261'
     }
 }
 

@@ -27,7 +27,7 @@ Buchanan,domestic_violence,Domestic Violence Reports,4.0,suspension_rate,Suspens
 Croton-on-Hudson,domestic_violence,Domestic Violence Reports,9.0,suspension_rate,Suspension Rate (2022),0.01
 Eastchester,domestic_violence,Domestic Violence Reports,1.0,suspension_rate,Suspension Rate (2022),0.02
 Larchmont,domestic_violence,Domestic Violence Reports,8.0,suspension_rate,Suspension Rate (2022),0.01
-Mount Vernon,domestic_violence,Domestic Violence Reports,69.0,suspension_rate,Suspension Rate (2022),0.06
+Mount Vernon,domestic_violence,Domestic Violence Reports,69.0,suspension_rate,Suspension Rate (2022),0.0
 White Plains,domestic_violence,Domestic Violence Reports,16.0,suspension_rate,Suspension Rate (2022),0.03
 New Rochelle,domestic_violence,Domestic Violence Reports,1.0,suspension_rate,Suspension Rate (2022),0.02
 Pelham Manor,domestic_violence,Domestic Violence Reports,14.0,suspension_rate,Suspension Rate (2022),0.01
@@ -103,3 +103,29 @@ Pelham Manor,domestic_violence,Domestic Violence Reports,14.0,graduation_rate,Hi
 Greenburgh,domestic_violence,Domestic Violence Reports,3.0,graduation_rate,High School Graduation Rate,0.8825
 Mamaroneck Village,domestic_violence,Domestic Violence Reports,23.0,graduation_rate,High School Graduation Rate,0.965
 Mamaroneck Town,domestic_violence,Domestic Violence Reports,0.0,graduation_rate,High School Graduation Rate,0.8725
+North Castle,domestic_violence,Domestic Violence Reports,5.0,ap_exam_score,Average AP Exam Score,3.674
+Mount Pleasant,domestic_violence,Domestic Violence Reports,2.0,ap_exam_score,Average AP Exam Score,3.235
+Pleasantville,domestic_violence,Domestic Violence Reports,31.0,ap_exam_score,Average AP Exam Score,3.712
+Tarrytown,domestic_violence,Domestic Violence Reports,12.0,ap_exam_score,Average AP Exam Score,3.129
+Harrison,domestic_violence,Domestic Violence Reports,3.0,ap_exam_score,Average AP Exam Score,3.755
+Rye Brook,domestic_violence,Domestic Violence Reports,6.0,ap_exam_score,Average AP Exam Score,3.88
+Elmsford,domestic_violence,Domestic Violence Reports,14.0,ap_exam_score,Average AP Exam Score,2.997
+Irvington,domestic_violence,Domestic Violence Reports,3.0,ap_exam_score,Average AP Exam Score,3.553
+Port Chester,domestic_violence,Domestic Violence Reports,8.0,ap_exam_score,Average AP Exam Score,3.174
+Dobbs Ferry,domestic_violence,Domestic Violence Reports,9.0,ap_exam_score,Average AP Exam Score,3.499
+Ardsley,domestic_violence,Domestic Violence Reports,47.0,ap_exam_score,Average AP Exam Score,3.951
+Hastings-on-Hudson,domestic_violence,Domestic Violence Reports,1.0,ap_exam_score,Average AP Exam Score,3.459
+Rye City,domestic_violence,Domestic Violence Reports,2.0,ap_exam_score,Average AP Exam Score,3.688
+Yonkers,domestic_violence,Domestic Violence Reports,30.0,ap_exam_score,Average AP Exam Score,3.305
+New Castle,domestic_violence,Domestic Violence Reports,7.0,ap_exam_score,Average AP Exam Score,3.639
+Lewisboro,domestic_violence,Domestic Violence Reports,1.0,ap_exam_score,Average AP Exam Score,3.321
+Bedford,domestic_violence,Domestic Violence Reports,2.0,ap_exam_score,Average AP Exam Score,3.678
+Yorktown,domestic_violence,Domestic Violence Reports,16.0,ap_exam_score,Average AP Exam Score,3.908
+Peekskill,domestic_violence,Domestic Violence Reports,31.0,ap_exam_score,Average AP Exam Score,2.908
+Croton-on-Hudson,domestic_violence,Domestic Violence Reports,9.0,ap_exam_score,Average AP Exam Score,3.167
+Eastchester,domestic_violence,Domestic Violence Reports,1.0,ap_exam_score,Average AP Exam Score,3.797
+Mount Vernon,domestic_violence,Domestic Violence Reports,69.0,ap_exam_score,Average AP Exam Score,2.188
+White Plains,domestic_violence,Domestic Violence Reports,16.0,ap_exam_score,Average AP Exam Score,3.271
+New Rochelle,domestic_violence,Domestic Violence Reports,1.0,ap_exam_score,Average AP Exam Score,3.217
+Greenburgh,domestic_violence,Domestic Violence Reports,3.0,ap_exam_score,Average AP Exam Score,3.223
+Mamaroneck Town,domestic_violence,Domestic Violence Reports,0.0,ap_exam_score,Average AP Exam Score,3.691

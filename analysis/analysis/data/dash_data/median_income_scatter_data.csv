@@ -36,7 +36,7 @@ Mamaroneck Village,median_income,Median Household Income ($),116209.25,suspensio
 Tuckahoe,median_income,Median Household Income ($),93670.5,suspension_rate,Suspension Rate (2022),0.01
 Bronxville,median_income,Median Household Income ($),180454.5,suspension_rate,Suspension Rate (2022),0.01
 Larchmont,median_income,Median Household Income ($),183591.67,suspension_rate,Suspension Rate (2022),0.01
-Mount Vernon,median_income,Median Household Income ($),105241.25,suspension_rate,Suspension Rate (2022),0.06
+Mount Vernon,median_income,Median Household Income ($),105241.25,suspension_rate,Suspension Rate (2022),0.0
 Pelham,median_income,Median Household Income ($),192574.75,suspension_rate,Suspension Rate (2022),0.01
 White Plains,median_income,Median Household Income ($),101877.75,suspension_rate,Suspension Rate (2022),0.03
 New Rochelle,median_income,Median Household Income ($),111306.0,suspension_rate,Suspension Rate (2022),0.02
@@ -133,3 +133,37 @@ Pelham Manor,median_income,Median Household Income ($),206135.25,graduation_rate
 Greenburgh,median_income,Median Household Income ($),135898.5,graduation_rate,High School Graduation Rate,0.8825
 Mamaroneck Village,median_income,Median Household Income ($),95405.25,graduation_rate,High School Graduation Rate,0.965
 Mamaroneck Town,median_income,Median Household Income ($),173296.33,graduation_rate,High School Graduation Rate,0.8725
+North Castle,median_income,Median Household Income ($),173214.5,ap_exam_score,Average AP Exam Score,3.674
+Mount Pleasant,median_income,Median Household Income ($),123929.75,ap_exam_score,Average AP Exam Score,3.235
+Pleasantville,median_income,Median Household Income ($),182981.0,ap_exam_score,Average AP Exam Score,3.712
+Tarrytown,median_income,Median Household Income ($),110457.0,ap_exam_score,Average AP Exam Score,3.129
+Harrison,median_income,Median Household Income ($),147905.25,ap_exam_score,Average AP Exam Score,3.755
+Rye Brook,median_income,Median Household Income ($),175783.0,ap_exam_score,Average AP Exam Score,3.88
+Elmsford,median_income,Median Household Income ($),122690.25,ap_exam_score,Average AP Exam Score,2.997
+Irvington,median_income,Median Household Income ($),162419.67,ap_exam_score,Average AP Exam Score,3.553
+Port Chester,median_income,Median Household Income ($),99111.33,ap_exam_score,Average AP Exam Score,3.174
+Dobbs Ferry,median_income,Median Household Income ($),113890.5,ap_exam_score,Average AP Exam Score,3.499
+Ardsley,median_income,Median Household Income ($),232999.0,ap_exam_score,Average AP Exam Score,3.951
+Scarsdale,median_income,Median Household Income ($),241846.0,ap_exam_score,Average AP Exam Score,4.154
+Hastings-on-Hudson,median_income,Median Household Income ($),187872.33,ap_exam_score,Average AP Exam Score,3.459
+Rye City,median_income,Median Household Income ($),179440.75,ap_exam_score,Average AP Exam Score,3.688
+Yonkers,median_income,Median Household Income ($),88879.0,ap_exam_score,Average AP Exam Score,3.305
+North Salem,median_income,Median Household Income ($),170866.33,ap_exam_score,Average AP Exam Score,3.36
+New Castle,median_income,Median Household Income ($),236946.25,ap_exam_score,Average AP Exam Score,3.639
+Lewisboro,median_income,Median Household Income ($),197345.0,ap_exam_score,Average AP Exam Score,3.321
+Bedford,median_income,Median Household Income ($),156828.33,ap_exam_score,Average AP Exam Score,3.678
+Somers,median_income,Median Household Income ($),185163.25,ap_exam_score,Average AP Exam Score,3.259
+Yorktown,median_income,Median Household Income ($),159044.0,ap_exam_score,Average AP Exam Score,3.908
+Cortlandt,median_income,Median Household Income ($),138970.25,ap_exam_score,Average AP Exam Score,3.481
+Peekskill,median_income,Median Household Income ($),89420.25,ap_exam_score,Average AP Exam Score,2.908
+Croton-on-Hudson,median_income,Median Household Income ($),165007.67,ap_exam_score,Average AP Exam Score,3.167
+Ossining Town,median_income,Median Household Income ($),118508.5,ap_exam_score,Average AP Exam Score,2.978
+Eastchester,median_income,Median Household Income ($),112639.0,ap_exam_score,Average AP Exam Score,3.797
+Tuckahoe,median_income,Median Household Income ($),93670.5,ap_exam_score,Average AP Exam Score,3.325
+Bronxville,median_income,Median Household Income ($),180454.5,ap_exam_score,Average AP Exam Score,3.906
+Mount Vernon,median_income,Median Household Income ($),105241.25,ap_exam_score,Average AP Exam Score,2.188
+Pelham,median_income,Median Household Income ($),192574.75,ap_exam_score,Average AP Exam Score,3.48
+White Plains,median_income,Median Household Income ($),101877.75,ap_exam_score,Average AP Exam Score,3.271
+New Rochelle,median_income,Median Household Income ($),111306.0,ap_exam_score,Average AP Exam Score,3.217
+Greenburgh,median_income,Median Household Income ($),135898.5,ap_exam_score,Average AP Exam Score,3.223
+Mamaroneck Town,median_income,Median Household Income ($),173296.33,ap_exam_score,Average AP Exam Score,3.691

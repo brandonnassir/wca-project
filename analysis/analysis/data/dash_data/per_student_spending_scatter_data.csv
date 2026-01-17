@@ -6,7 +6,7 @@ Mount Pleasant,per_student_spending,Per Student Spending ($),37377.5,suspension_
 Briarcliff Manor,per_student_spending,Per Student Spending ($),39094.0,suspension_rate,Suspension Rate (2022),0.0
 Pleasantville,per_student_spending,Per Student Spending ($),32931.0,suspension_rate,Suspension Rate (2022),0.0
 Briarcliff Manor,per_student_spending,Per Student Spending ($),39094.0,suspension_rate,Suspension Rate (2022),0.0
-Sleepy Hollow,per_student_spending,Per Student Spending ($),59577.0,suspension_rate,Suspension Rate (2022),0.01
+Sleepy Hollow,per_student_spending,Per Student Spending ($),89577.0,suspension_rate,Suspension Rate (2022),0.01
 Tarrytown,per_student_spending,Per Student Spending ($),31604.0,suspension_rate,Suspension Rate (2022),0.01
 Harrison,per_student_spending,Per Student Spending ($),34713.0,suspension_rate,Suspension Rate (2022),0.02
 Rye Brook,per_student_spending,Per Student Spending ($),38314.0,suspension_rate,Suspension Rate (2022),0.01
@@ -36,7 +36,7 @@ Mamaroneck Village,per_student_spending,Per Student Spending ($),31231.0,suspens
 Tuckahoe,per_student_spending,Per Student Spending ($),31544.0,suspension_rate,Suspension Rate (2022),0.01
 Bronxville,per_student_spending,Per Student Spending ($),32766.0,suspension_rate,Suspension Rate (2022),0.01
 Larchmont,per_student_spending,Per Student Spending ($),26881.0,suspension_rate,Suspension Rate (2022),0.01
-Mount Vernon,per_student_spending,Per Student Spending ($),34589.0,suspension_rate,Suspension Rate (2022),0.06
+Mount Vernon,per_student_spending,Per Student Spending ($),34589.0,suspension_rate,Suspension Rate (2022),0.0
 Pelham,per_student_spending,Per Student Spending ($),28399.0,suspension_rate,Suspension Rate (2022),0.01
 White Plains,per_student_spending,Per Student Spending ($),33597.0,suspension_rate,Suspension Rate (2022),0.03
 New Rochelle,per_student_spending,Per Student Spending ($),30146.0,suspension_rate,Suspension Rate (2022),0.02
@@ -51,7 +51,7 @@ Mount Pleasant,per_student_spending,Per Student Spending ($),37377.5,grade3_perf
 Briarcliff Manor,per_student_spending,Per Student Spending ($),39094.0,grade3_performance,Grade 3 Performance,0.8033
 Pleasantville,per_student_spending,Per Student Spending ($),32931.0,grade3_performance,Grade 3 Performance,0.7867
 Briarcliff Manor,per_student_spending,Per Student Spending ($),39094.0,grade3_performance,Grade 3 Performance,0.8033
-Sleepy Hollow,per_student_spending,Per Student Spending ($),59577.0,grade3_performance,Grade 3 Performance,0.56
+Sleepy Hollow,per_student_spending,Per Student Spending ($),89577.0,grade3_performance,Grade 3 Performance,0.56
 Tarrytown,per_student_spending,Per Student Spending ($),31604.0,grade3_performance,Grade 3 Performance,0.5875
 Harrison,per_student_spending,Per Student Spending ($),34713.0,grade3_performance,Grade 3 Performance,0.5733
 Rye Brook,per_student_spending,Per Student Spending ($),38314.0,grade3_performance,Grade 3 Performance,0.71
@@ -133,3 +133,37 @@ Pelham Manor,per_student_spending,Per Student Spending ($),28399.0,graduation_ra
 Greenburgh,per_student_spending,Per Student Spending ($),46198.0,graduation_rate,High School Graduation Rate,0.8825
 Mamaroneck Village,per_student_spending,Per Student Spending ($),31231.0,graduation_rate,High School Graduation Rate,0.965
 Mamaroneck Town,per_student_spending,Per Student Spending ($),26881.0,graduation_rate,High School Graduation Rate,0.8725
+North Castle,per_student_spending,Per Student Spending ($),42167.0,ap_exam_score,Average AP Exam Score,3.674
+Mount Pleasant,per_student_spending,Per Student Spending ($),37377.5,ap_exam_score,Average AP Exam Score,3.235
+Pleasantville,per_student_spending,Per Student Spending ($),32931.0,ap_exam_score,Average AP Exam Score,3.712
+Tarrytown,per_student_spending,Per Student Spending ($),31604.0,ap_exam_score,Average AP Exam Score,3.129
+Harrison,per_student_spending,Per Student Spending ($),34713.0,ap_exam_score,Average AP Exam Score,3.755
+Rye Brook,per_student_spending,Per Student Spending ($),38314.0,ap_exam_score,Average AP Exam Score,3.88
+Elmsford,per_student_spending,Per Student Spending ($),33812.0,ap_exam_score,Average AP Exam Score,2.997
+Irvington,per_student_spending,Per Student Spending ($),36906.0,ap_exam_score,Average AP Exam Score,3.553
+Port Chester,per_student_spending,Per Student Spending ($),26766.0,ap_exam_score,Average AP Exam Score,3.174
+Dobbs Ferry,per_student_spending,Per Student Spending ($),33190.0,ap_exam_score,Average AP Exam Score,3.499
+Ardsley,per_student_spending,Per Student Spending ($),31665.0,ap_exam_score,Average AP Exam Score,3.951
+Scarsdale,per_student_spending,Per Student Spending ($),33858.5,ap_exam_score,Average AP Exam Score,4.154
+Hastings-on-Hudson,per_student_spending,Per Student Spending ($),33376.0,ap_exam_score,Average AP Exam Score,3.459
+Rye City,per_student_spending,Per Student Spending ($),32409.5,ap_exam_score,Average AP Exam Score,3.688
+Yonkers,per_student_spending,Per Student Spending ($),27398.0,ap_exam_score,Average AP Exam Score,3.305
+North Salem,per_student_spending,Per Student Spending ($),46043.0,ap_exam_score,Average AP Exam Score,3.36
+New Castle,per_student_spending,Per Student Spending ($),36872.0,ap_exam_score,Average AP Exam Score,3.639
+Lewisboro,per_student_spending,Per Student Spending ($),38940.0,ap_exam_score,Average AP Exam Score,3.321
+Bedford,per_student_spending,Per Student Spending ($),39976.0,ap_exam_score,Average AP Exam Score,3.678
+Somers,per_student_spending,Per Student Spending ($),34816.0,ap_exam_score,Average AP Exam Score,3.259
+Yorktown,per_student_spending,Per Student Spending ($),31488.0,ap_exam_score,Average AP Exam Score,3.908
+Cortlandt,per_student_spending,Per Student Spending ($),34223.0,ap_exam_score,Average AP Exam Score,3.481
+Peekskill,per_student_spending,Per Student Spending ($),28789.0,ap_exam_score,Average AP Exam Score,2.908
+Croton-on-Hudson,per_student_spending,Per Student Spending ($),31279.0,ap_exam_score,Average AP Exam Score,3.167
+Ossining Town,per_student_spending,Per Student Spending ($),31307.0,ap_exam_score,Average AP Exam Score,2.978
+Eastchester,per_student_spending,Per Student Spending ($),30024.0,ap_exam_score,Average AP Exam Score,3.797
+Tuckahoe,per_student_spending,Per Student Spending ($),31544.0,ap_exam_score,Average AP Exam Score,3.325
+Bronxville,per_student_spending,Per Student Spending ($),32766.0,ap_exam_score,Average AP Exam Score,3.906
+Mount Vernon,per_student_spending,Per Student Spending ($),34589.0,ap_exam_score,Average AP Exam Score,2.188
+Pelham,per_student_spending,Per Student Spending ($),28399.0,ap_exam_score,Average AP Exam Score,3.48
+White Plains,per_student_spending,Per Student Spending ($),33597.0,ap_exam_score,Average AP Exam Score,3.271
+New Rochelle,per_student_spending,Per Student Spending ($),30146.0,ap_exam_score,Average AP Exam Score,3.217
+Greenburgh,per_student_spending,Per Student Spending ($),46198.0,ap_exam_score,Average AP Exam Score,3.223
+Mamaroneck Town,per_student_spending,Per Student Spending ($),26881.0,ap_exam_score,Average AP Exam Score,3.691

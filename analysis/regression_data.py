@@ -102,14 +102,16 @@ def calculate_regression_stats(x, y):
     Calculate correlation and regression statistics for two variables.
     Returns None if insufficient data.
     """
+    # x & y are numpy arrays
     # Create mask for valid (non-NaN) values
-    mask = ~(np.isnan(x) | np.isnan(y))
+    # Only keep postionl elements that exist in both x & y (numpy arrarys)
+    mask = ~(np.isnan(x) | np.isnan(y)) 
     x_clean = x[mask]
     y_clean = y[mask]
     
-    n = len(x_clean)
+    n = len(x_clean) # How many data points are left after cleaning?
     
-    if n < 3:
+    if n < 3: # Remove analyis where their exist less than 3 data points
         return None
     
     # Pearson correlation
@@ -118,20 +120,20 @@ def calculate_regression_stats(x, y):
     # Linear regression
     slope, intercept, r_value, p_value, std_err = stats.linregress(x_clean, y_clean)
     
-    # Calculate regression line points
-    x_min, x_max = x_clean.min(), x_clean.max()
+    # Calculate regression line points for graphing purposes
+    x_min, x_max = x_clean.min(), x_clean.max() 
     x_range = np.linspace(x_min, x_max, 100)
-    y_pred = slope * x_range + intercept
+    y_pred = slope * x_range + intercept # Predicted y values for the regression line for graphing purposes
     
     return {
-        'n': int(n),
+        'n': int(n), # How many data points are left after cleaning?
         'pearson_r': float(pearson_r),
         'pearson_p': float(pearson_p),
         'r_squared': float(r_value ** 2),
         'slope': float(slope),
         'intercept': float(intercept),
         'std_err': float(std_err),
-        'is_significant': pearson_p < 0.05,
+        'is_significant': pearson_p < 0.05, # Is the correlation significant at the 0.05 level?
         'significance_level': '***' if pearson_p < 0.001 else '**' if pearson_p < 0.01 else '*' if pearson_p < 0.05 else '',
         'regression_line': {
             'x': x_range.tolist(),

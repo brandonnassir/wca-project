@@ -6,7 +6,7 @@ Mount Pleasant,per_student_spending,Per Student Spending ($),37377.5,suspension_
 Briarcliff Manor,per_student_spending,Per Student Spending ($),39094.0,suspension_rate,Suspension Rate (2022),0.0
 Pleasantville,per_student_spending,Per Student Spending ($),32931.0,suspension_rate,Suspension Rate (2022),0.0
 Briarcliff Manor,per_student_spending,Per Student Spending ($),39094.0,suspension_rate,Suspension Rate (2022),0.0
-Sleepy Hollow,per_student_spending,Per Student Spending ($),89577.0,suspension_rate,Suspension Rate (2022),0.01
+Sleepy Hollow,per_student_spending,Per Student Spending ($),59577.0,suspension_rate,Suspension Rate (2022),0.01
 Tarrytown,per_student_spending,Per Student Spending ($),31604.0,suspension_rate,Suspension Rate (2022),0.01
 Harrison,per_student_spending,Per Student Spending ($),34713.0,suspension_rate,Suspension Rate (2022),0.02
 Rye Brook,per_student_spending,Per Student Spending ($),38314.0,suspension_rate,Suspension Rate (2022),0.01
@@ -51,7 +51,7 @@ Mount Pleasant,per_student_spending,Per Student Spending ($),37377.5,grade3_perf
 Briarcliff Manor,per_student_spending,Per Student Spending ($),39094.0,grade3_performance,Grade 3 Performance,0.8033
 Pleasantville,per_student_spending,Per Student Spending ($),32931.0,grade3_performance,Grade 3 Performance,0.7867
 Briarcliff Manor,per_student_spending,Per Student Spending ($),39094.0,grade3_performance,Grade 3 Performance,0.8033
-Sleepy Hollow,per_student_spending,Per Student Spending ($),89577.0,grade3_performance,Grade 3 Performance,0.56
+Sleepy Hollow,per_student_spending,Per Student Spending ($),59577.0,grade3_performance,Grade 3 Performance,0.56
 Tarrytown,per_student_spending,Per Student Spending ($),31604.0,grade3_performance,Grade 3 Performance,0.5875
 Harrison,per_student_spending,Per Student Spending ($),34713.0,grade3_performance,Grade 3 Performance,0.5733
 Rye Brook,per_student_spending,Per Student Spending ($),38314.0,grade3_performance,Grade 3 Performance,0.71

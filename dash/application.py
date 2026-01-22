@@ -11,46 +11,144 @@ import plotly.graph_objects as go
 import pandas as pd
 import json
 import numpy as np
+import os
 
 # ============================================================================
 # DATA LOADING
 # ============================================================================
 
-# Load datasets
-df = pd.read_csv('data/master_dataset.csv')
-with open('data/regression_complete.json', 'r') as f:
+# Get the directory where this script is located (works on EB and locally)
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+DATA_DIR = os.path.join(BASE_DIR, 'data')
+
+# Load datasets using absolute paths
+df = pd.read_csv(os.path.join(DATA_DIR, 'master_dataset.csv'))
+with open(os.path.join(DATA_DIR, 'regression_complete.json'), 'r') as f:
     regression_data = json.load(f)
-with open('data/Municipal_Boundaries_.geojson', 'r') as f:
+with open(os.path.join(DATA_DIR, 'Municipal_Boundaries_.geojson'), 'r') as f:
     geojson = json.load(f)
 
 # ============================================================================
 # CONFIGURATION
 # ============================================================================
 
-# Professional color palette
+# Refined color palette with warm neutrals
 COLORS = {
-    'primary': '#1E3A5F',      # Deep navy
-    'secondary': '#3D5A80',    # Steel blue
-    'accent': '#4A90A4',       # Teal
-    'success': '#2E7D32',      # Forest green
-    'warning': '#ED6C02',      # Amber
-    'danger': '#C62828',       # Deep red
-    'text_dark': '#212529',
-    'text_muted': '#6C757D',
-    'border': '#DEE2E6',
-    'bg_light': '#F8F9FA',
+    'primary': '#0F2942',       # Deep navy
+    'primary_light': '#1A3D5C', # Navy light
+    'secondary': '#456B8A',     # Steel blue
+    'accent_teal': '#2DD4BF',   # Vibrant teal
+    'accent_amber': '#F59E0B',  # Warm amber
+    'accent_coral': '#F87171',  # Soft coral
+    'accent_violet': '#8B5CF6', # Rich violet
+    'success': '#10B981',       # Emerald green
+    'warning': '#F59E0B',       # Amber
+    'danger': '#EF4444',        # Red
+    'text_primary': '#1E293B',
+    'text_secondary': '#475569',
+    'text_muted': '#94A3B8',
+    'border_light': '#E2E8F0',
+    'border_medium': '#CBD5E1',
+    'bg_cream': '#FAFAF8',
+    'bg_warm': '#F8F7F4',
     'white': '#FFFFFF'
 }
 
-# Factor configuration
+# ============================================================================
+# GLOSSARY DEFINITIONS
+# ============================================================================
+
+GLOSSARY = {
+    'statistical_terms': {
+        'r': {
+            'name': 'Correlation Coefficient (r)',
+            'definition': 'A measure of the strength and direction of the linear relationship between two variables. Values range from -1 to +1.',
+            'interpretation': [
+                {'range': '0.7 to 1.0', 'strength': 'Very Strong', 'color': '#059669'},
+                {'range': '0.5 to 0.7', 'strength': 'Strong', 'color': '#10B981'},
+                {'range': '0.3 to 0.5', 'strength': 'Moderate', 'color': '#F59E0B'},
+                {'range': '0.1 to 0.3', 'strength': 'Weak', 'color': '#F87171'},
+                {'range': '0 to 0.1', 'strength': 'Negligible', 'color': '#94A3B8'},
+            ],
+            'note': 'Positive values indicate variables move together; negative values indicate they move in opposite directions.'
+        },
+        'r_squared': {
+            'name': 'R-Squared (R²)',
+            'definition': 'The proportion of variance in the outcome variable that is explained by the predictor variable. Expressed as a decimal from 0 to 1.',
+            'interpretation': [
+                {'range': '0.7 to 1.0', 'meaning': 'Excellent explanatory power', 'color': '#059669'},
+                {'range': '0.5 to 0.7', 'meaning': 'Good explanatory power', 'color': '#10B981'},
+                {'range': '0.3 to 0.5', 'meaning': 'Moderate explanatory power', 'color': '#F59E0B'},
+                {'range': '0.1 to 0.3', 'meaning': 'Weak explanatory power', 'color': '#F87171'},
+                {'range': '0 to 0.1', 'meaning': 'Very weak explanatory power', 'color': '#94A3B8'},
+            ],
+            'note': 'For example, R² = 0.45 means 45% of the variation in the outcome can be explained by the factor being analyzed.'
+        }
+    },
+    'metrics': {
+        'median': {
+            'name': 'Median',
+            'definition': 'The mid-point of a set of values. Half the values are above the median and half are below. Unlike the average (mean), the median is not affected by extreme values.'
+        },
+        'percent': {
+            'name': 'Percent',
+            'definition': 'The portion of the whole represented by any given value. The whole is 100%, and the percent of any given value is its relationship to 100%.'
+        },
+        'rate': {
+            'name': 'Rate',
+            'definition': 'The relationship between two values. For example, crime rate per 10,000 residents expresses the number of crimes relative to population size, allowing fair comparisons between areas of different sizes.'
+        },
+        'poverty_level': {
+            'name': 'Poverty Level',
+            'definition': 'The federal poverty threshold established by the Census Bureau. In 2020, the threshold for a four-person family with two children was $26,246. Eligibility for assistance programs is often based on multiples of this level (e.g., 125% or 165%).'
+        }
+    },
+    'variables': {
+        'suspension_rate': {
+            'name': 'Suspension Rate',
+            'definition': 'The number of students who were suspended from school for at least one full day, expressed as a percentage of total enrollment.'
+        },
+        'grade3_performance': {
+            'name': 'Grade 3 Performance',
+            'definition': 'The percent of students tested who met or exceeded the state standard on the NYS Grade 3 English exam, broken down by race/ethnicity. Students are scored from level 1 to 4, with levels 3 and 4 considered passing (meeting the state standard).'
+        },
+        'graduation_rate': {
+            'name': 'High School Graduation Rate',
+            'definition': 'The number of students graduating after four years of high school (measured through August of the graduation year), as a percentage of their cohort, broken down by race/ethnicity. The cohort is the class of ninth-graders beginning high school in the same academic year.'
+        },
+        'median_income': {
+            'name': 'Median Household Income',
+            'definition': 'Median household income, inflated to 2022 dollars, broken down by race/ethnicity. Half of incomes are below the median and half are above.'
+        },
+        'children_poverty': {
+            'name': 'Child Poverty Rate',
+            'definition': 'The number of children under 18 living below the federally defined poverty line, expressed as a percentage of all children under 18, reported by racial/ethnic groups. Poverty thresholds vary by family composition and year. In 2020, the threshold for a four-person family with two children was $26,246.'
+        },
+        'domestic_violence': {
+            'name': 'Domestic Violence Count',
+            'definition': 'The number of reported victims of domestic violence per 10,000 residents. Domestic violence includes assaults, sex offenses, and violations of orders of protection among any family members (not just spouses or intimate partners).'
+        },
+        'per_student_spending': {
+            'name': 'Per Student Spending',
+            'definition': 'Total spending by public school districts in a county, divided by total pupils. This represents the average investment in education per student.'
+        },
+        'ap_exam_score': {
+            'name': 'AP Exam Score',
+            'definition': 'Average Advanced Placement (AP) exam score by municipality. AP exams are scored on a scale of 1-5, with 3 or higher generally considered passing for college credit.'
+        }
+    }
+}
+
+# Factor configuration with refined color scales
 FACTORS = {
     'median_income': {
         'column': 'median_income_avg',
         'label': 'Median Household Income',
         'short_label': 'Median Income',
         'format': '${:,.0f}',
-        'color': '#1E3A5F',
-        'colorscale': [[0, '#E8EEF4'], [0.25, '#B8CCE0'], [0.5, '#6B9DC4'], [0.75, '#3D5A80'], [1, '#1E3A5F']],
+        'color': '#0F2942',
+        'color_light': '#E8EEF4',
+        'colorscale': [[0, '#EDF2F7'], [0.25, '#C3D5E8'], [0.5, '#6B9DC4'], [0.75, '#2A5478'], [1, '#0F2942']],
         'columns': [
             {'value': 'median_income_avg', 'label': 'Overall Average'},
             {'value': 'median_income_asian', 'label': 'Asian'},
@@ -64,8 +162,9 @@ FACTORS = {
         'label': 'Children Living in Poverty',
         'short_label': 'Child Poverty',
         'format': '{:.1%}',
-        'color': '#C62828',
-        'colorscale': [[0, '#FFEBEE'], [0.25, '#FFCDD2'], [0.5, '#EF5350'], [0.75, '#D32F2F'], [1, '#C62828']],
+        'color': '#EF4444',
+        'color_light': '#FEE2E2',
+        'colorscale': [[0, '#FEF2F2'], [0.25, '#FECACA'], [0.5, '#F87171'], [0.75, '#EF4444'], [1, '#DC2626']],
         'columns': [
             {'value': 'children_poverty_avg', 'label': 'Overall Average'},
             {'value': 'children_poverty_asian', 'label': 'Asian'},
@@ -79,8 +178,9 @@ FACTORS = {
         'label': 'Domestic Violence Reports',
         'short_label': 'Domestic Violence',
         'format': '{:.0f}',
-        'color': '#6A1B9A',
-        'colorscale': [[0, '#F3E5F5'], [0.25, '#E1BEE7'], [0.5, '#AB47BC'], [0.75, '#8E24AA'], [1, '#6A1B9A']],
+        'color': '#8B5CF6',
+        'color_light': '#EDE9FE',
+        'colorscale': [[0, '#F5F3FF'], [0.25, '#DDD6FE'], [0.5, '#A78BFA'], [0.75, '#8B5CF6'], [1, '#7C3AED']],
         'columns': [
             {'value': 'domestic_violence_2022', 'label': '2022 Reports'}
         ]
@@ -90,8 +190,9 @@ FACTORS = {
         'label': 'Per Student Spending',
         'short_label': 'Per Student Spending',
         'format': '${:,.0f}',
-        'color': '#2E7D32',
-        'colorscale': [[0, '#E8F5E9'], [0.25, '#C8E6C9'], [0.5, '#66BB6A'], [0.75, '#43A047'], [1, '#2E7D32']],
+        'color': '#10B981',
+        'color_light': '#D1FAE5',
+        'colorscale': [[0, '#ECFDF5'], [0.25, '#A7F3D0'], [0.5, '#34D399'], [0.75, '#10B981'], [1, '#059669']],
         'columns': [
             {'value': 'per_student_spending_2022', 'label': '2022 Spending'}
         ]
@@ -104,30 +205,58 @@ OUTCOMES = {
         'label': 'Suspension Rate',
         'short_label': 'Suspension Rate',
         'format': '{:.1%}',
-        'color': '#C62828'
+        'color': '#F87171'
     },
     'grade3_performance': {
         'column': 'grade3_performance_avg',
         'label': 'Grade 3 Performance',
         'short_label': 'Grade 3 Performance',
         'format': '{:.1%}',
-        'color': '#1565C0'
+        'color': '#3B82F6'
     },
     'graduation_rate': {
         'column': 'graduation_rate_avg',
         'label': 'Graduation Rate',
         'short_label': 'Graduation Rate',
         'format': '{:.1%}',
-        'color': '#2E7D32'
+        'color': '#10B981'
     },
     'ap_exam_score': {
         'column': 'avg_score',
         'label': 'Average AP Exam Score',
         'short_label': 'AP Exam Score',
         'format': '{:.2f}',
-        'color': '#F4A261'
+        'color': '#F59E0B'
     }
 }
+
+# Key Takeaways - Summary findings from the analysis
+KEY_TAKEAWAYS = [
+    {
+        'title': 'Income Strongly Predicts Educational Success',
+        'summary': 'Median household income shows the strongest positive correlation with educational outcomes including graduation rates and Grade 3 performance.',
+        'number': '01',
+        'color': '#10B981'
+    },
+    {
+        'title': 'Poverty Creates Barriers to Achievement',
+        'summary': 'Higher child poverty rates are associated with lower academic performance and higher suspension rates, highlighting the need for targeted support.',
+        'number': '02',
+        'color': '#EF4444'
+    },
+    {
+        'title': 'Spending Impact Varies by Outcome',
+        'summary': 'Per-student spending shows mixed relationships with outcomes, suggesting that how resources are allocated may matter as much as the amount spent.',
+        'number': '03',
+        'color': '#3B82F6'
+    },
+    {
+        'title': 'Community Factors Influence Schools',
+        'summary': 'Domestic violence rates correlate with lower educational outcomes, demonstrating how community wellbeing affects student success.',
+        'number': '04',
+        'color': '#8B5CF6'
+    }
+]
 
 # ============================================================================
 # HELPER FUNCTIONS
@@ -167,8 +296,8 @@ def create_choropleth(factor_key, column=None):
         z=df_map[col],
         featureidkey="properties.OBJECTID",
         colorscale=factor['colorscale'],
-        marker_opacity=0.85,
-        marker_line_width=1,
+        marker_opacity=0.88,
+        marker_line_width=1.5,
         marker_line_color='#FFFFFF',
         hovertemplate=(
             "<b>%{customdata[0]}</b><br>" +
@@ -177,14 +306,15 @@ def create_choropleth(factor_key, column=None):
         ),
         customdata=df_map[['Municipality']].values,
         colorbar=dict(
-            title=dict(text=factor['short_label'], font=dict(size=11, color='#212529', family='Inter, sans-serif')),
-            tickfont=dict(size=10, color='#6C757D', family='Inter, sans-serif'),
-            thickness=12,
-            len=0.5,
-            bgcolor='rgba(255,255,255,0.95)',
-            bordercolor='#DEE2E6',
+            title=dict(text=factor['short_label'], font=dict(size=11, color='#1E293B', family='DM Sans, sans-serif')),
+            tickfont=dict(size=10, color='#475569', family='Space Mono, monospace'),
+            thickness=14,
+            len=0.55,
+            bgcolor='rgba(255,255,255,0.97)',
+            bordercolor='#E2E8F0',
             borderwidth=1,
-            x=1.02
+            x=1.02,
+            outlinewidth=0
         )
     ))
     
@@ -197,8 +327,8 @@ def create_choropleth(factor_key, column=None):
         margin=dict(l=0, r=0, t=0, b=0),
         paper_bgcolor='rgba(0,0,0,0)',
         plot_bgcolor='rgba(0,0,0,0)',
-        height=420,
-        font=dict(family='Inter, sans-serif'),
+        height=440,
+        font=dict(family='DM Sans, sans-serif'),
         autosize=True
     )
     
@@ -232,16 +362,17 @@ def create_scatter_plot(factor_key, outcome_key):
     
     fig = go.Figure()
     
-    # Scatter points
+    # Scatter points with improved styling
     fig.add_trace(go.Scatter(
         x=x,
         y=y,
         mode='markers',
         marker=dict(
-            size=9,
+            size=11,
             color=factor['color'],
-            opacity=0.75,
-            line=dict(width=1, color='#FFFFFF')
+            opacity=0.8,
+            line=dict(width=2, color='#FFFFFF'),
+            symbol='circle'
         ),
         text=municipalities,
         hovertemplate=(
@@ -253,16 +384,17 @@ def create_scatter_plot(factor_key, outcome_key):
         name='Municipalities'
     ))
     
-    # Regression line
+    # Regression line with refined styling
     reg_line = regression.get('regression_line', {})
     if reg_line:
         fig.add_trace(go.Scatter(
             x=reg_line.get('x', []),
             y=reg_line.get('y', []),
             mode='lines',
-            line=dict(color=factor['color'], width=2, dash='dash'),
+            line=dict(color=factor['color'], width=2.5, dash='dot'),
             hoverinfo='skip',
-            name='Trend Line'
+            name='Trend Line',
+            opacity=0.7
         ))
     
     r = regression.get('pearson_r', 0)
@@ -272,30 +404,35 @@ def create_scatter_plot(factor_key, outcome_key):
     # Set y-axis tick format based on outcome type
     y_tickformat = '.0%' if is_percentage else '.2f'
     
+    # Format annotation text
+    annotation_text = f"r = {r:.3f}<br>R² = {r_sq:.3f}"
+    
     fig.update_layout(
         xaxis=dict(
-            title=dict(text=factor['label'], font=dict(size=11, color='#212529', family='Inter, sans-serif')),
-            tickfont=dict(size=10, color='#6C757D', family='Inter, sans-serif'),
-            gridcolor='#E9ECEF',
+            title=dict(text=factor['label'], font=dict(size=12, color='#1E293B', family='DM Sans, sans-serif', weight=500)),
+            tickfont=dict(size=10, color='#64748B', family='Space Mono, monospace'),
+            gridcolor='#F1F5F9',
             showgrid=True,
             zeroline=False,
-            linecolor='#DEE2E6'
+            linecolor='#E2E8F0',
+            linewidth=1
         ),
         yaxis=dict(
-            title=dict(text=outcome['label'], font=dict(size=11, color='#212529', family='Inter, sans-serif')),
-            tickfont=dict(size=10, color='#6C757D', family='Inter, sans-serif'),
+            title=dict(text=outcome['label'], font=dict(size=12, color='#1E293B', family='DM Sans, sans-serif', weight=500)),
+            tickfont=dict(size=10, color='#64748B', family='Space Mono, monospace'),
             tickformat=y_tickformat,
-            gridcolor='#E9ECEF',
+            gridcolor='#F1F5F9',
             showgrid=True,
             zeroline=False,
-            linecolor='#DEE2E6'
+            linecolor='#E2E8F0',
+            linewidth=1
         ),
-        plot_bgcolor='#FFFFFF',
+        plot_bgcolor='#FAFAF8',
         paper_bgcolor='#FFFFFF',
-        margin=dict(l=50, r=15, t=30, b=50),
-        height=350,
+        margin=dict(l=55, r=18, t=35, b=55),
+        height=360,
         showlegend=False,
-        font=dict(family='Inter, sans-serif'),
+        font=dict(family='DM Sans, sans-serif'),
         autosize=True,
         annotations=[
             dict(
@@ -303,16 +440,21 @@ def create_scatter_plot(factor_key, outcome_key):
                 y=0.98,
                 xref='paper',
                 yref='paper',
-                text=f"r = {r:.3f}{sig}<br>R² = {r_sq:.3f}",
+                text=annotation_text,
                 showarrow=False,
-                font=dict(size=10, color='#212529', family='JetBrains Mono, monospace'),
-                bgcolor='rgba(255,255,255,0.95)',
-                bordercolor='#DEE2E6',
+                font=dict(size=11, color='#1E293B', family='Space Mono, monospace'),
+                bgcolor='rgba(255,255,255,0.96)',
+                bordercolor='#E2E8F0',
                 borderwidth=1,
-                borderpad=6,
+                borderpad=8,
                 align='left'
             )
-        ]
+        ],
+        hoverlabel=dict(
+            bgcolor='#FFFFFF',
+            bordercolor='#E2E8F0',
+            font=dict(family='DM Sans, sans-serif', size=12, color='#1E293B')
+        )
     )
     
     return fig
@@ -325,7 +467,7 @@ app = dash.Dash(
     __name__,
     external_stylesheets=[
         dbc.themes.BOOTSTRAP,
-        'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap'
+        'https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Space+Mono:wght@400;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&display=swap'
     ],
     suppress_callback_exceptions=True,
     meta_tags=[{"name": "viewport", "content": "width=device-width, initial-scale=1"}]
@@ -337,6 +479,342 @@ app.title = "Education Outcomes Project - Education Outcomes Analysis"
 # LAYOUT COMPONENTS
 # ============================================================================
 
+def create_glossary_section():
+    """Create the glossary/definitions section."""
+    return html.Div([
+        # Header with toggle
+        html.Div([
+            html.Div([
+                html.Div(style={
+                    'width': '10px',
+                    'height': '10px',
+                    'borderRadius': '50%',
+                    'background': 'linear-gradient(135deg, #0F2942 0%, #2A5478 100%)',
+                    'marginRight': '14px'
+                }),
+                html.Span("Data Glossary", style={
+                    'fontSize': '17px',
+                    'fontWeight': '600',
+                    'color': '#1E293B',
+                    'fontFamily': 'Fraunces, serif'
+                })
+            ], style={'display': 'flex', 'alignItems': 'center'}),
+            html.Button(
+                id='glossary-toggle',
+                children=[
+                    html.Span("Show Definitions", id='glossary-toggle-text')
+                ],
+                style={
+                    'background': 'linear-gradient(135deg, #0F2942 0%, #1A3D5C 100%)',
+                    'color': '#FFFFFF',
+                    'border': 'none',
+                    'padding': '10px 20px',
+                    'borderRadius': '8px',
+                    'fontSize': '12px',
+                    'fontWeight': '600',
+                    'cursor': 'pointer',
+                    'letterSpacing': '0.3px',
+                    'transition': 'all 0.2s ease'
+                }
+            )
+        ], style={
+            'display': 'flex',
+            'justifyContent': 'space-between',
+            'alignItems': 'center',
+            'marginBottom': '20px'
+        }),
+        
+        # Collapsible content
+        html.Div(id='glossary-content', children=[
+            # Statistical Terms Section
+            html.Div([
+                html.H4("Understanding Statistical Measures", style={
+                    'fontSize': '15px',
+                    'fontWeight': '600',
+                    'color': '#0F2942',
+                    'marginBottom': '18px',
+                    'borderBottom': '2px solid #2DD4BF',
+                    'paddingBottom': '10px',
+                    'fontFamily': 'DM Sans, sans-serif'
+                }),
+                
+                # Correlation Coefficient (r)
+                html.Div([
+                    html.Div([
+                        html.Span("r", style={
+                            'fontFamily': 'Space Mono, monospace',
+                            'fontSize': '18px',
+                            'fontWeight': '700',
+                            'color': '#0F2942',
+                            'marginRight': '10px'
+                        }),
+                        html.Span("Correlation Coefficient", style={
+                            'fontSize': '15px',
+                            'fontWeight': '600',
+                            'color': '#1E293B'
+                        })
+                    ], style={'marginBottom': '10px'}),
+                    html.P(GLOSSARY['statistical_terms']['r']['definition'], style={
+                        'fontSize': '13px',
+                        'color': '#475569',
+                        'marginBottom': '14px',
+                        'lineHeight': '1.6'
+                    }),
+                    html.Div([
+                        html.Div("How to Interpret:", style={
+                            'fontSize': '10px',
+                            'fontWeight': '700',
+                            'color': '#64748B',
+                            'marginBottom': '10px',
+                            'textTransform': 'uppercase',
+                            'letterSpacing': '0.8px'
+                        }),
+                        html.Div([
+                            html.Div([
+                                html.Span(item['range'], style={
+                                    'fontFamily': 'Space Mono, monospace',
+                                    'fontSize': '11px',
+                                    'color': '#64748B',
+                                    'width': '85px',
+                                    'display': 'inline-block'
+                                }),
+                                html.Span(item['strength'], style={
+                                    'fontSize': '12px',
+                                    'fontWeight': '600',
+                                    'color': item['color'],
+                                    'padding': '3px 10px',
+                                    'background': f"{item['color']}12",
+                                    'borderRadius': '6px'
+                                })
+                            ], style={'display': 'flex', 'alignItems': 'center', 'gap': '14px', 'marginBottom': '6px'})
+                            for item in GLOSSARY['statistical_terms']['r']['interpretation']
+                        ]),
+                        html.P(GLOSSARY['statistical_terms']['r']['note'], style={
+                            'fontSize': '11px',
+                            'color': '#64748B',
+                            'marginTop': '10px',
+                            'fontStyle': 'italic',
+                            'lineHeight': '1.5'
+                        })
+                    ], className="interpretation-guide", style={
+                        'background': '#F8F7F4',
+                        'padding': '14px',
+                        'borderRadius': '8px',
+                        'marginBottom': '8px',
+                        'border': '1px solid #E2E8F0'
+                    })
+                ], className="glossary-item", style={'marginBottom': '24px'}),
+                
+                # R-Squared
+                html.Div([
+                    html.Div([
+                        html.Span("R²", style={
+                            'fontFamily': 'Space Mono, monospace',
+                            'fontSize': '18px',
+                            'fontWeight': '700',
+                            'color': '#0F2942',
+                            'marginRight': '10px'
+                        }),
+                        html.Span("R-Squared (Coefficient of Determination)", style={
+                            'fontSize': '15px',
+                            'fontWeight': '600',
+                            'color': '#1E293B'
+                        })
+                    ], style={'marginBottom': '10px'}),
+                    html.P(GLOSSARY['statistical_terms']['r_squared']['definition'], style={
+                        'fontSize': '13px',
+                        'color': '#475569',
+                        'marginBottom': '14px',
+                        'lineHeight': '1.6'
+                    }),
+                    html.Div([
+                        html.Div("How to Interpret:", style={
+                            'fontSize': '10px',
+                            'fontWeight': '700',
+                            'color': '#64748B',
+                            'marginBottom': '10px',
+                            'textTransform': 'uppercase',
+                            'letterSpacing': '0.8px'
+                        }),
+                        html.Div([
+                            html.Div([
+                                html.Span(item['range'], style={
+                                    'fontFamily': 'Space Mono, monospace',
+                                    'fontSize': '11px',
+                                    'color': '#64748B',
+                                    'width': '85px',
+                                    'display': 'inline-block'
+                                }),
+                                html.Span(item['meaning'], style={
+                                    'fontSize': '12px',
+                                    'fontWeight': '600',
+                                    'color': item['color'],
+                                    'padding': '3px 10px',
+                                    'background': f"{item['color']}12",
+                                    'borderRadius': '6px'
+                                })
+                            ], style={'display': 'flex', 'alignItems': 'center', 'gap': '14px', 'marginBottom': '6px'})
+                            for item in GLOSSARY['statistical_terms']['r_squared']['interpretation']
+                        ]),
+                        html.P(GLOSSARY['statistical_terms']['r_squared']['note'], style={
+                            'fontSize': '11px',
+                            'color': '#64748B',
+                            'marginTop': '10px',
+                            'fontStyle': 'italic',
+                            'lineHeight': '1.5'
+                        })
+                    ], className="interpretation-guide", style={
+                        'background': '#F8F7F4',
+                        'padding': '14px',
+                        'borderRadius': '8px',
+                        'border': '1px solid #E2E8F0'
+                    })
+                ], className="glossary-item", style={'marginBottom': '24px'})
+            ], style={'marginBottom': '28px'}),
+            
+            # Variable Definitions Section
+            html.Div([
+                html.H4("Variable Definitions", style={
+                    'fontSize': '15px',
+                    'fontWeight': '600',
+                    'color': '#0F2942',
+                    'marginBottom': '18px',
+                    'borderBottom': '2px solid #2DD4BF',
+                    'paddingBottom': '10px',
+                    'fontFamily': 'DM Sans, sans-serif'
+                }),
+                html.Div([
+                    html.Div([
+                        html.Div([
+                            html.Span(GLOSSARY['variables'][key]['name'], style={
+                                'fontSize': '13px',
+                                'fontWeight': '600',
+                                'color': '#1E293B'
+                            })
+                        ], style={'marginBottom': '6px'}),
+                        html.P(GLOSSARY['variables'][key]['definition'], style={
+                            'fontSize': '12px',
+                            'color': '#475569',
+                            'margin': '0',
+                            'lineHeight': '1.55'
+                        })
+                    ], className="variable-definition", style={
+                        'padding': '14px',
+                        'background': '#F8F7F4',
+                        'borderRadius': '8px',
+                        'borderLeft': '4px solid #2DD4BF'
+                    })
+                    for key in ['median_income', 'children_poverty', 'domestic_violence', 'per_student_spending', 
+                               'graduation_rate', 'grade3_performance', 'suspension_rate', 'ap_exam_score']
+                ], style={'display': 'grid', 'gridTemplateColumns': 'repeat(auto-fit, minmax(300px, 1fr))', 'gap': '14px'})
+            ], style={'marginBottom': '28px'}),
+            
+            # General Metrics Section
+            html.Div([
+                html.H4("General Metrics", style={
+                    'fontSize': '15px',
+                    'fontWeight': '600',
+                    'color': '#0F2942',
+                    'marginBottom': '18px',
+                    'borderBottom': '2px solid #2DD4BF',
+                    'paddingBottom': '10px',
+                    'fontFamily': 'DM Sans, sans-serif'
+                }),
+                html.Div([
+                    html.Div([
+                        html.Span(GLOSSARY['metrics'][key]['name'], style={
+                            'fontSize': '13px',
+                            'fontWeight': '600',
+                            'color': '#1E293B',
+                            'display': 'block',
+                            'marginBottom': '6px'
+                        }),
+                        html.Span(GLOSSARY['metrics'][key]['definition'], style={
+                            'fontSize': '12px',
+                            'color': '#475569',
+                            'lineHeight': '1.55'
+                        })
+                    ], style={
+                        'padding': '14px',
+                        'background': '#FFFFFF',
+                        'borderRadius': '8px',
+                        'border': '1px solid #E2E8F0'
+                    })
+                    for key in ['median', 'percent', 'rate', 'poverty_level']
+                ], style={'display': 'grid', 'gridTemplateColumns': 'repeat(auto-fit, minmax(240px, 1fr))', 'gap': '14px'})
+            ])
+        ], style={'display': 'none'})  # Hidden by default
+    ], className="glossary-section")
+
+
+def create_key_takeaways():
+    """Create the key takeaways summary section."""
+    return html.Div([
+        html.Div([
+            html.Div(style={
+                'width': '12px',
+                'height': '12px',
+                'borderRadius': '50%',
+                'background': 'linear-gradient(135deg, #2DD4BF 0%, #10B981 100%)',
+                'marginRight': '14px'
+            }),
+            html.Span("Key Insights", style={
+                'fontSize': '20px',
+                'fontWeight': '700',
+                'color': '#FFFFFF',
+                'fontFamily': 'Fraunces, serif',
+                'letterSpacing': '-0.02em'
+            })
+        ], style={
+            'marginBottom': '24px',
+            'display': 'flex',
+            'alignItems': 'center'
+        }),
+        
+        html.Div([
+            html.Div([
+                html.Div([
+                    html.Div(takeaway['number'], style={
+                        'fontSize': '28px',
+                        'fontWeight': '700',
+                        'color': takeaway['color'],
+                        'fontFamily': 'Space Mono, monospace',
+                        'marginBottom': '14px',
+                        'opacity': '0.85'
+                    }),
+                    html.H4(takeaway['title'], style={
+                        'fontSize': '15px',
+                        'fontWeight': '600',
+                        'color': '#1E293B',
+                        'marginBottom': '10px',
+                        'lineHeight': '1.35',
+                        'fontFamily': 'DM Sans, sans-serif'
+                    }),
+                    html.P(takeaway['summary'], style={
+                        'fontSize': '13px',
+                        'color': '#64748B',
+                        'margin': '0',
+                        'lineHeight': '1.55'
+                    })
+                ], style={
+                    'background': '#FFFFFF',
+                    'padding': '24px',
+                    'borderRadius': '12px',
+                    'borderTop': f"4px solid {takeaway['color']}",
+                    'boxShadow': '0 4px 12px rgba(15, 41, 66, 0.08)',
+                    'height': '100%',
+                    'transition': 'all 0.25s ease'
+                })
+            ], style={'flex': '1', 'minWidth': '220px'})
+            for takeaway in KEY_TAKEAWAYS
+        ], style={
+            'display': 'flex',
+            'gap': '18px',
+            'flexWrap': 'wrap'
+        })
+    ], className="key-takeaways-section")
+
+
 def create_sidebar():
     """Create the sidebar navigation."""
     return html.Div([
@@ -344,57 +822,60 @@ def create_sidebar():
         html.Div([
             html.Div([
                 html.Div(style={
-                    'width': '36px',
-                    'height': '36px',
-                    'background': '#1E3A5F',
-                    'borderRadius': '6px',
+                    'width': '40px',
+                    'height': '40px',
+                    'background': 'linear-gradient(135deg, #0F2942 0%, #1A3D5C 100%)',
+                    'borderRadius': '10px',
                     'display': 'flex',
                     'alignItems': 'center',
                     'justifyContent': 'center',
                     'color': '#FFFFFF',
-                    'fontSize': '14px',
+                    'fontSize': '15px',
                     'fontWeight': '700',
-                    'fontFamily': 'Inter, sans-serif',
-                    'flexShrink': '0'
+                    'fontFamily': 'Fraunces, serif',
+                    'flexShrink': '0',
+                    'boxShadow': '0 2px 8px rgba(15, 41, 66, 0.15)'
                 }, children="WC"),
                 html.Div([
-                    html.Div("Education Outcomes Project", style={
+                    html.Div("Education Outcomes", style={
                         'fontSize': '15px',
                         'fontWeight': '600',
-                        'color': '#212529',
-                        'lineHeight': '1.2'
+                        'color': '#1E293B',
+                        'lineHeight': '1.25',
+                        'fontFamily': 'Fraunces, serif'
                     }),
-                    html.Div("Education Analysis", style={
+                    html.Div("Westchester County", style={
                         'fontSize': '11px',
-                        'color': '#6C757D',
-                        'lineHeight': '1.2'
+                        'color': '#64748B',
+                        'lineHeight': '1.3',
+                        'marginTop': '2px'
                     })
-                ], style={'marginLeft': '12px'})
+                ], style={'marginLeft': '14px'})
             ], style={'display': 'flex', 'alignItems': 'center'})
-        ], className="sidebar-header", style={'marginBottom': '32px', 'paddingBottom': '20px', 'borderBottom': '1px solid #E9ECEF'}),
+        ], className="sidebar-header", style={'marginBottom': '36px', 'paddingBottom': '24px', 'borderBottom': '1px solid #E2E8F0'}),
         
         # Legend section
         html.Div([
-            html.Div("MAP LEGEND", style={
+            html.Div("Map Legend", style={
                 'fontSize': '10px',
-                'fontWeight': '600',
-                'color': '#ADB5BD',
+                'fontWeight': '700',
+                'color': '#94A3B8',
                 'textTransform': 'uppercase',
-                'letterSpacing': '1px',
-                'marginBottom': '12px'
+                'letterSpacing': '1.2px',
+                'marginBottom': '14px'
             }),
             html.Div(id='legend-container')
-        ], style={'marginBottom': '28px'}),
+        ], style={'marginBottom': '32px'}),
         
         # Quick stats
         html.Div([
-            html.Div("CORRELATION SUMMARY", style={
+            html.Div("Correlation Summary", style={
                 'fontSize': '10px',
-                'fontWeight': '600',
-                'color': '#ADB5BD',
+                'fontWeight': '700',
+                'color': '#94A3B8',
                 'textTransform': 'uppercase',
-                'letterSpacing': '1px',
-                'marginBottom': '12px'
+                'letterSpacing': '1.2px',
+                'marginBottom': '14px'
             }),
             html.Div(id='quick-stats', className="quick-stats-container")
         ])
@@ -407,19 +888,21 @@ def create_main_content():
         html.Div([
             html.Div([
                 html.H1("Westchester County Education Analysis", style={
-                    'fontSize': '22px',
-                    'fontWeight': '600',
-                    'color': '#212529',
+                    'fontSize': '24px',
+                    'fontWeight': '700',
+                    'color': '#1E293B',
                     'margin': '0',
-                    'marginBottom': '4px'
+                    'marginBottom': '6px',
+                    'fontFamily': 'Fraunces, serif',
+                    'letterSpacing': '-0.02em'
                 }),
                 html.P("Analyzing correlations between socio-economic factors and educational outcomes", style={
-                    'fontSize': '13px',
-                    'color': '#6C757D',
+                    'fontSize': '14px',
+                    'color': '#64748B',
                     'margin': '0'
                 })
             ]),
-        ], style={'marginBottom': '24px'}),
+        ], style={'marginBottom': '28px'}),
         
         # Factor tabs
         html.Div([
@@ -433,23 +916,24 @@ def create_main_content():
                         value='median_income',
                         className="custom-tab",
                         style={
-                            'padding': '10px 16px',
+                            'padding': '12px 18px',
                             'border': 'none',
-                            'borderBottom': '2px solid transparent',
+                            'borderBottom': '3px solid transparent',
                             'fontWeight': '500',
                             'fontSize': '13px',
-                            'color': '#6C757D',
+                            'color': '#64748B',
                             'backgroundColor': 'transparent',
-                            'whiteSpace': 'nowrap'
+                            'whiteSpace': 'nowrap',
+                            'transition': 'all 0.2s ease'
                         },
                         selected_style={
-                            'padding': '10px 16px',
+                            'padding': '12px 18px',
                             'border': 'none',
-                            'borderBottom': '2px solid #1E3A5F',
+                            'borderBottom': '3px solid #0F2942',
                             'fontWeight': '600',
                             'fontSize': '13px',
                             'backgroundColor': 'transparent',
-                            'color': '#1E3A5F',
+                            'color': '#0F2942',
                             'whiteSpace': 'nowrap'
                         }
                     ),
@@ -458,23 +942,24 @@ def create_main_content():
                         value='children_poverty',
                         className="custom-tab",
                         style={
-                            'padding': '10px 16px',
+                            'padding': '12px 18px',
                             'border': 'none',
-                            'borderBottom': '2px solid transparent',
+                            'borderBottom': '3px solid transparent',
                             'fontWeight': '500',
                             'fontSize': '13px',
-                            'color': '#6C757D',
+                            'color': '#64748B',
                             'backgroundColor': 'transparent',
-                            'whiteSpace': 'nowrap'
+                            'whiteSpace': 'nowrap',
+                            'transition': 'all 0.2s ease'
                         },
                         selected_style={
-                            'padding': '10px 16px',
+                            'padding': '12px 18px',
                             'border': 'none',
-                            'borderBottom': '2px solid #C62828',
+                            'borderBottom': '3px solid #EF4444',
                             'fontWeight': '600',
                             'fontSize': '13px',
                             'backgroundColor': 'transparent',
-                            'color': '#C62828',
+                            'color': '#EF4444',
                             'whiteSpace': 'nowrap'
                         }
                     ),
@@ -483,23 +968,24 @@ def create_main_content():
                         value='domestic_violence',
                         className="custom-tab",
                         style={
-                            'padding': '10px 16px',
+                            'padding': '12px 18px',
                             'border': 'none',
-                            'borderBottom': '2px solid transparent',
+                            'borderBottom': '3px solid transparent',
                             'fontWeight': '500',
                             'fontSize': '13px',
-                            'color': '#6C757D',
+                            'color': '#64748B',
                             'backgroundColor': 'transparent',
-                            'whiteSpace': 'nowrap'
+                            'whiteSpace': 'nowrap',
+                            'transition': 'all 0.2s ease'
                         },
                         selected_style={
-                            'padding': '10px 16px',
+                            'padding': '12px 18px',
                             'border': 'none',
-                            'borderBottom': '2px solid #6A1B9A',
+                            'borderBottom': '3px solid #8B5CF6',
                             'fontWeight': '600',
                             'fontSize': '13px',
                             'backgroundColor': 'transparent',
-                            'color': '#6A1B9A',
+                            'color': '#8B5CF6',
                             'whiteSpace': 'nowrap'
                         }
                     ),
@@ -508,28 +994,29 @@ def create_main_content():
                         value='per_student_spending',
                         className="custom-tab",
                         style={
-                            'padding': '10px 16px',
+                            'padding': '12px 18px',
                             'border': 'none',
-                            'borderBottom': '2px solid transparent',
+                            'borderBottom': '3px solid transparent',
                             'fontWeight': '500',
                             'fontSize': '13px',
-                            'color': '#6C757D',
+                            'color': '#64748B',
                             'backgroundColor': 'transparent',
-                            'whiteSpace': 'nowrap'
+                            'whiteSpace': 'nowrap',
+                            'transition': 'all 0.2s ease'
                         },
                         selected_style={
-                            'padding': '10px 16px',
+                            'padding': '12px 18px',
                             'border': 'none',
-                            'borderBottom': '2px solid #2E7D32',
+                            'borderBottom': '3px solid #10B981',
                             'fontWeight': '600',
                             'fontSize': '13px',
                             'backgroundColor': 'transparent',
-                            'color': '#2E7D32',
+                            'color': '#10B981',
                             'whiteSpace': 'nowrap'
                         }
                     ),
                 ],
-                style={'borderBottom': '1px solid #DEE2E6', 'marginBottom': '24px'}
+                style={'borderBottom': '1px solid #E2E8F0', 'marginBottom': '28px'}
             )
         ], className="tab-parent"),
         
@@ -540,19 +1027,19 @@ def create_main_content():
                 html.Div([
                     html.Div([
                         html.Span(id='map-title', children="Median Household Income by Municipality", style={
-                            'fontSize': '14px',
+                            'fontSize': '15px',
                             'fontWeight': '600',
-                            'color': '#212529'
+                            'color': '#1E293B'
                         })
                     ], style={'flex': '1', 'minWidth': '0'}),
                     html.Div([
                         html.Div("View By", style={
                             'fontSize': '10px',
-                            'fontWeight': '600',
-                            'color': '#6C757D',
+                            'fontWeight': '700',
+                            'color': '#64748B',
                             'textTransform': 'uppercase',
-                            'letterSpacing': '0.5px',
-                            'marginRight': '8px'
+                            'letterSpacing': '0.8px',
+                            'marginRight': '10px'
                         }),
                         dcc.Dropdown(
                             id='column-selector',
@@ -562,9 +1049,9 @@ def create_main_content():
                             value='median_income_avg',
                             clearable=False,
                             style={
-                                'width': '160px',
+                                'width': '170px',
                                 'fontSize': '12px',
-                                'minWidth': '140px'
+                                'minWidth': '150px'
                             }
                         )
                     ], className="view-by-container", style={'display': 'flex', 'alignItems': 'center', 'flexShrink': '0'})
@@ -572,43 +1059,43 @@ def create_main_content():
                     'display': 'flex',
                     'justifyContent': 'space-between',
                     'alignItems': 'center',
-                    'marginBottom': '14px',
-                    'paddingBottom': '10px',
-                    'borderBottom': '1px solid #E9ECEF',
+                    'marginBottom': '16px',
+                    'paddingBottom': '12px',
+                    'borderBottom': '1px solid #E2E8F0',
                     'flexWrap': 'wrap',
-                    'gap': '12px'
+                    'gap': '14px'
                 }),
                 html.Div([
                     dcc.Graph(
                         id='choropleth-map',
                         config={'displayModeBar': False, 'scrollZoom': True},
-                        style={'borderRadius': '8px', 'height': '100%', 'minHeight': '350px'}
+                        style={'borderRadius': '10px', 'height': '100%', 'minHeight': '380px'}
                     )
-                ], className="map-container", style={'minHeight': '350px'}),
+                ], className="map-container", style={'minHeight': '380px'}),
                 
                 # Key insight card
-                html.Div(id='insight-card', style={'marginTop': '16px'})
+                html.Div(id='insight-card', style={'marginTop': '18px'})
             ], className="map-column"),
             
             # Right column - Charts
             html.Div([
                 html.Div([
                     html.Span("Correlation Analysis", style={
-                        'fontSize': '14px',
+                        'fontSize': '15px',
                         'fontWeight': '600',
-                        'color': '#212529'
+                        'color': '#1E293B'
                     })
                 ], className="section-title"),
                 
                 # Outcome selector
                 html.Div([
                     html.Div("Education Outcome", style={
-                        'fontSize': '11px',
-                        'fontWeight': '600',
-                        'color': '#6C757D',
-                        'marginBottom': '8px',
+                        'fontSize': '10px',
+                        'fontWeight': '700',
+                        'color': '#64748B',
+                        'marginBottom': '10px',
                         'textTransform': 'uppercase',
-                        'letterSpacing': '0.5px'
+                        'letterSpacing': '0.8px'
                     }),
                     dcc.RadioItems(
                         id='outcome-selector',
@@ -621,34 +1108,35 @@ def create_main_content():
                         value='grade3_performance',
                         inline=True,
                         className="outcome-selector",
-                        style={'display': 'flex', 'gap': '8px', 'flexWrap': 'wrap'},
-                        inputStyle={'marginRight': '6px'},
+                        style={'display': 'flex', 'gap': '10px', 'flexWrap': 'wrap'},
+                        inputStyle={'marginRight': '8px'},
                         labelStyle={
                             'display': 'flex',
                             'alignItems': 'center',
-                            'padding': '8px 14px',
-                            'background': '#F8F9FA',
-                            'borderRadius': '6px',
+                            'padding': '10px 16px',
+                            'background': '#F8F7F4',
+                            'borderRadius': '8px',
                             'cursor': 'pointer',
                             'fontSize': '12px',
                             'fontWeight': '500',
-                            'color': '#495057',
-                            'border': '1px solid #E9ECEF'
+                            'color': '#475569',
+                            'border': '1px solid #E2E8F0',
+                            'transition': 'all 0.2s ease'
                         }
                     )
-                ], style={'marginBottom': '20px'}),
+                ], style={'marginBottom': '22px'}),
                 
                 # Scatter plot
                 html.Div([
                     dcc.Graph(
                         id='scatter-plot',
                         config={'displayModeBar': False},
-                        style={'height': '100%', 'minHeight': '300px'}
+                        style={'height': '100%', 'minHeight': '320px'}
                     )
-                ], className="chart-container", style={'minHeight': '300px'}),
+                ], className="chart-container", style={'minHeight': '320px'}),
                 
                 # Statistics cards
-                html.Div(id='stats-cards', style={'marginTop': '16px'})
+                html.Div(id='stats-cards', style={'marginTop': '18px'})
                 
             ], className="chart-column")
         ], className="content-grid")
@@ -666,35 +1154,37 @@ def create_hero():
                     }),
                     html.Span(" Project", style={
                         'fontWeight': '400',
-                        'color': 'rgba(255,255,255,0.8)'
+                        'color': 'rgba(255,255,255,0.7)'
                     })
                 ], style={
-                    'fontSize': '12px',
+                    'fontSize': '11px',
                     'textTransform': 'uppercase',
-                    'letterSpacing': '2px',
-                    'marginBottom': '16px'
+                    'letterSpacing': '2.5px',
+                    'marginBottom': '20px'
                 }),
                 html.H1("Understanding How Socioeconomic Factors Shape Educational Outcomes", style={
-                    'fontSize': '32px',
+                    'fontSize': '38px',
                     'fontWeight': '700',
                     'color': '#FFFFFF',
-                    'margin': '0 0 20px 0',
-                    'lineHeight': '1.25',
-                    'maxWidth': '800px'
+                    'margin': '0 0 24px 0',
+                    'lineHeight': '1.2',
+                    'maxWidth': '850px',
+                    'fontFamily': 'Fraunces, serif',
+                    'letterSpacing': '-0.02em'
                 }),
                 html.P(
                     "Educational success is an important component in assessing a child's overall wellbeing. "
                     "In this analysis, we use available data to determine how different socioeconomic factors "
                     "impact a child's educational success across Westchester County municipalities.",
                     style={
-                        'fontSize': '16px',
-                        'color': 'rgba(255,255,255,0.85)',
+                        'fontSize': '17px',
+                        'color': 'rgba(255,255,255,0.82)',
                         'margin': '0',
-                        'lineHeight': '1.6',
-                        'maxWidth': '650px'
+                        'lineHeight': '1.65',
+                        'maxWidth': '680px'
                     }
                 )
-            ], style={'maxWidth': '900px'})
+            ], style={'maxWidth': '950px'})
         ], className="hero-content")
     ], className="hero-section")
 
@@ -704,67 +1194,68 @@ def create_sources():
         html.Div([
             html.Div([
                 html.Div("Data Sources", style={
-                    'fontSize': '11px',
-                    'fontWeight': '600',
-                    'color': '#6C757D',
+                    'fontSize': '10px',
+                    'fontWeight': '700',
+                    'color': '#64748B',
                     'textTransform': 'uppercase',
-                    'letterSpacing': '1px',
-                    'marginBottom': '12px'
+                    'letterSpacing': '1.2px',
+                    'marginBottom': '14px'
                 }),
                 html.Div([
                     html.Div([
                         html.Div(style={
-                            'width': '6px',
-                            'height': '6px',
+                            'width': '8px',
+                            'height': '8px',
                             'borderRadius': '50%',
-                            'background': '#1E3A5F',
-                            'marginTop': '6px',
+                            'background': 'linear-gradient(135deg, #0F2942 0%, #2A5478 100%)',
+                            'marginTop': '5px',
                             'flexShrink': '0'
                         }),
                         html.Span("New York State Education Department", style={
                             'fontSize': '13px',
-                            'color': '#495057'
+                            'color': '#475569'
                         })
                     ], className="source-item"),
                     html.Div([
                         html.Div(style={
-                            'width': '6px',
-                            'height': '6px',
+                            'width': '8px',
+                            'height': '8px',
                             'borderRadius': '50%',
-                            'background': '#2E7D32',
-                            'marginTop': '6px',
+                            'background': 'linear-gradient(135deg, #059669 0%, #10B981 100%)',
+                            'marginTop': '5px',
                             'flexShrink': '0'
                         }),
                         html.Span("U.S. Census Bureau", style={
                             'fontSize': '13px',
-                            'color': '#495057'
+                            'color': '#475569'
                         })
                     ], className="source-item"),
                     html.Div([
                         html.Div(style={
-                            'width': '6px',
-                            'height': '6px',
+                            'width': '8px',
+                            'height': '8px',
                             'borderRadius': '50%',
-                            'background': '#6A1B9A',
-                            'marginTop': '6px',
+                            'background': 'linear-gradient(135deg, #7C3AED 0%, #8B5CF6 100%)',
+                            'marginTop': '5px',
                             'flexShrink': '0'
                         }),
                         html.Span("New York State Division of Criminal Justice Services", style={
                             'fontSize': '13px',
-                            'color': '#495057'
+                            'color': '#475569'
                         })
                     ], className="source-item")
                 ], className="sources-list")
             ], style={'flex': '1'}),
             html.Div([
-                html.Div("© 2026 Education Outcomes Project", style={
+                html.Div("2026 Education Outcomes Project", style={
                     'fontSize': '12px',
-                    'color': '#6C757D'
+                    'color': '#64748B',
+                    'fontWeight': '500'
                 }),
                 html.Div("Westchester County Education Analysis", style={
                     'fontSize': '11px',
-                    'color': '#ADB5BD',
-                    'marginTop': '4px'
+                    'color': '#94A3B8',
+                    'marginTop': '5px'
                 })
             ], className="sources-attribution")
         ], className="sources-content")
@@ -777,6 +1268,20 @@ def create_sources():
 app.layout = html.Div([
     # Hero Section
     create_hero(),
+    
+    # Key Takeaways Section (prominent summary)
+    html.Div([
+        html.Div([
+            create_key_takeaways()
+        ], style={'maxWidth': '1600px', 'margin': '0 auto'})
+    ], className="key-takeaways-wrapper"),
+    
+    # Glossary Section
+    html.Div([
+        html.Div([
+            create_glossary_section()
+        ], style={'maxWidth': '1600px', 'margin': '0 auto'})
+    ], className="glossary-wrapper"),
     
     # Main App Container
     html.Div([
@@ -798,6 +1303,23 @@ app.layout = html.Div([
 # ============================================================================
 # CALLBACKS
 # ============================================================================
+
+@app.callback(
+    [Output('glossary-content', 'style'),
+     Output('glossary-toggle-text', 'children')],
+    [Input('glossary-toggle', 'n_clicks')],
+    [State('glossary-content', 'style')]
+)
+def toggle_glossary(n_clicks, current_style):
+    """Toggle the glossary section visibility."""
+    if n_clicks is None:
+        return {'display': 'none'}, "Show Definitions"
+    
+    if current_style and current_style.get('display') == 'none':
+        return {'display': 'block'}, "Hide Definitions"
+    else:
+        return {'display': 'none'}, "Show Definitions"
+
 
 @app.callback(
     [Output('column-selector', 'options'),
@@ -845,16 +1367,17 @@ def update_map(factor_key, selected_column):
         legend_items.append(
             html.Div([
                 html.Div(style={
-                    'width': '14px',
-                    'height': '14px',
-                    'borderRadius': '3px',
+                    'width': '16px',
+                    'height': '16px',
+                    'borderRadius': '4px',
                     'backgroundColor': color,
-                    'border': '1px solid rgba(0,0,0,0.1)'
+                    'border': '1px solid rgba(0,0,0,0.08)',
+                    'boxShadow': '0 1px 2px rgba(0,0,0,0.04)'
                 }),
                 html.Span(format_value(val, factor['format']), style={
                     'fontSize': '11px',
-                    'color': '#6C757D',
-                    'fontFamily': 'JetBrains Mono, monospace'
+                    'color': '#64748B',
+                    'fontFamily': 'Space Mono, monospace'
                 })
             ], className="legend-item")
         )
@@ -868,57 +1391,131 @@ def update_map(factor_key, selected_column):
     quick_stats = []
     for s in factor_stats[:3]:
         r = s['r']
+        is_significant = s.get('significant', False)
+        
         if r > 0.1:
-            badge_style = {'background': '#E8F5E9', 'color': '#2E7D32'}
+            badge_style = {'background': '#D1FAE5', 'color': '#059669'}
         elif r < -0.1:
-            badge_style = {'background': '#FFEBEE', 'color': '#C62828'}
+            badge_style = {'background': '#FEE2E2', 'color': '#DC2626'}
         else:
-            badge_style = {'background': '#F5F5F5', 'color': '#757575'}
+            badge_style = {'background': '#F1F5F9', 'color': '#64748B'}
+        
+        # Create significance indicator without asterisks
+        sig_indicator = html.Span("", style={
+            'width': '6px',
+            'height': '6px',
+            'borderRadius': '50%',
+            'background': '#10B981' if is_significant else '#CBD5E1',
+            'marginLeft': '6px',
+            'display': 'inline-block'
+        }) if is_significant else None
         
         quick_stats.append(
             html.Div([
                 html.Div([
                     html.Span(s['outcome_label'], style={
-                        'fontSize': '11px',
-                        'color': '#6C757D',
+                        'fontSize': '12px',
+                        'color': '#475569',
                         'flex': '1'
                     }),
-                    html.Span(f"r = {r:.2f}{s['significance_level']}", style={
-                        'fontSize': '10px',
-                        'fontWeight': '600',
-                        'fontFamily': 'JetBrains Mono, monospace',
-                        'padding': '2px 8px',
-                        'borderRadius': '4px',
-                        **badge_style
-                    })
+                    html.Div([
+                        html.Span(f"r = {r:.2f}", style={
+                            'fontSize': '11px',
+                            'fontWeight': '600',
+                            'fontFamily': 'Space Mono, monospace',
+                            'padding': '3px 10px',
+                            'borderRadius': '6px',
+                            **badge_style
+                        }),
+                        sig_indicator
+                    ] if sig_indicator else [
+                        html.Span(f"r = {r:.2f}", style={
+                            'fontSize': '11px',
+                            'fontWeight': '600',
+                            'fontFamily': 'Space Mono, monospace',
+                            'padding': '3px 10px',
+                            'borderRadius': '6px',
+                            **badge_style
+                        })
+                    ], style={'display': 'flex', 'alignItems': 'center'})
                 ], style={'display': 'flex', 'justifyContent': 'space-between', 'alignItems': 'center'})
-            ], style={'marginBottom': '10px'})
+            ], style={'marginBottom': '12px'})
         )
     
-    # Insight card
+    # Insight card - Enhanced Key Finding
     significant_corrs = [s for s in factor_stats if s['significant']]
     if significant_corrs:
         strongest = max(significant_corrs, key=lambda x: abs(x['r']))
         direction = "higher" if strongest['r'] > 0 else "lower"
         insight_text = f"Municipalities with higher {factor['short_label'].lower()} tend to have {direction} {strongest['outcome_label'].lower()}."
+        correlation_strength = "Strong" if abs(strongest['r']) >= 0.5 else "Moderate" if abs(strongest['r']) >= 0.3 else "Weak"
+        insight_detail = f"Correlation strength: {correlation_strength} (r = {strongest['r']:.2f})"
+        has_finding = True
     else:
         insight_text = f"No statistically significant correlations found between {factor['short_label'].lower()} and education outcomes."
+        insight_detail = "Further analysis with more data points may reveal relationships."
+        has_finding = False
     
     insight = html.Div([
+        # Prominent header
         html.Div([
-            html.Span("Key Finding", style={
-                'fontWeight': '600',
-                'color': '#1E3A5F',
-                'fontSize': '12px'
+            html.Div([
+                html.Div(style={
+                    'width': '10px',
+                    'height': '10px',
+                    'borderRadius': '50%',
+                    'background': 'linear-gradient(135deg, #2DD4BF 0%, #10B981 100%)',
+                    'marginRight': '12px'
+                }),
+                html.Span("Key Finding", style={
+                    'fontSize': '11px',
+                    'fontWeight': '700',
+                    'color': '#FFFFFF',
+                    'textTransform': 'uppercase',
+                    'letterSpacing': '1.2px'
+                })
+            ], style={'display': 'flex', 'alignItems': 'center'})
+        ], style={
+            'background': 'linear-gradient(135deg, #0F2942 0%, #1A3D5C 100%)',
+            'padding': '12px 16px',
+            'borderRadius': '10px 10px 0 0',
+            'marginBottom': '0'
+        }),
+        
+        # Content area
+        html.Div([
+            html.P(insight_text, style={
+                'fontSize': '14px',
+                'fontWeight': '500',
+                'color': '#1E293B',
+                'margin': '0 0 10px 0',
+                'lineHeight': '1.55'
+            }),
+            html.Div([
+                html.Span(insight_detail, style={
+                    'fontSize': '12px',
+                    'color': '#059669' if has_finding else '#64748B',
+                    'fontFamily': 'Space Mono, monospace'
+                })
+            ], style={
+                'padding': '10px 14px',
+                'background': '#D1FAE5' if has_finding else '#F1F5F9',
+                'borderRadius': '6px',
+                'marginTop': '10px',
+                'borderLeft': f"4px solid {'#10B981' if has_finding else '#94A3B8'}"
             })
-        ], style={'marginBottom': '8px'}),
-        html.P(insight_text, style={
-            'fontSize': '12px',
-            'color': '#495057',
-            'margin': '0',
-            'lineHeight': '1.5'
+        ], style={
+            'padding': '18px',
+            'background': '#FFFFFF',
+            'borderRadius': '0 0 10px 10px',
+            'border': '1px solid #E2E8F0',
+            'borderTop': 'none'
         })
-    ], className="insight-card")
+    ], className="insight-card-enhanced", style={
+        'boxShadow': '0 6px 16px rgba(15, 41, 66, 0.12)',
+        'borderRadius': '10px',
+        'overflow': 'hidden'
+    })
     
     return fig, map_title, legend, quick_stats, insight
 
@@ -957,38 +1554,56 @@ def update_scatter(factor_key, outcome_key):
     
     direction = "Positive" if r > 0 else "Negative"
     
-    # Stats cards - smaller font sizes
-    label_style = {'fontSize': '9px', 'color': '#6C757D', 'textTransform': 'uppercase', 'letterSpacing': '0.5px', 'fontWeight': '600', 'marginBottom': '4px'}
-    value_style = {'fontSize': '14px', 'fontWeight': '600', 'color': '#212529', 'fontFamily': 'JetBrains Mono, monospace'}
-    card_style = {'padding': '10px 12px', 'background': '#FFFFFF', 'borderRadius': '6px', 'border': '1px solid #E9ECEF', 'minWidth': '0'}
+    # Stats cards - refined styling
+    label_style = {'fontSize': '10px', 'color': '#64748B', 'textTransform': 'uppercase', 'letterSpacing': '0.8px', 'fontWeight': '700', 'marginBottom': '6px'}
+    value_style = {'fontSize': '15px', 'fontWeight': '600', 'color': '#1E293B', 'fontFamily': 'Space Mono, monospace'}
+    card_style = {'padding': '12px 14px', 'background': '#FFFFFF', 'borderRadius': '8px', 'border': '1px solid #E2E8F0', 'minWidth': '0'}
+    
+    # Create significance badge without asterisks
+    sig_badge = html.Span("Sig.", style={
+        'fontSize': '9px',
+        'fontWeight': '700',
+        'color': '#FFFFFF',
+        'background': 'linear-gradient(135deg, #059669 0%, #10B981 100%)',
+        'padding': '3px 8px',
+        'borderRadius': '4px',
+        'marginLeft': '8px',
+        'verticalAlign': 'middle',
+        'letterSpacing': '0.5px'
+    }) if is_sig else None
     
     stats_cards = html.Div([
         html.Div([
             # Correlation card
             html.Div([
-                html.Div("CORRELATION (r)", className="stat-label", style=label_style),
-                html.Div(f"{r:.3f}{sig}", className="stat-value", style={**value_style, 'color': '#2E7D32' if r > 0 else '#C62828'})
+                html.Div("Correlation (r)", className="stat-label", style=label_style),
+                html.Div([
+                    html.Span(f"{r:.3f}", style={**value_style, 'color': '#10B981' if r > 0 else '#EF4444'}),
+                    sig_badge
+                ] if sig_badge else [
+                    html.Span(f"{r:.3f}", style={**value_style, 'color': '#10B981' if r > 0 else '#EF4444'})
+                ], className="stat-value", style={'display': 'flex', 'alignItems': 'center'})
             ], className="stat-card", style=card_style),
             
             # R-squared card
             html.Div([
-                html.Div("R-SQUARED", className="stat-label", style=label_style),
+                html.Div("R-Squared (R²)", className="stat-label", style=label_style),
                 html.Div(f"{r_sq:.3f}", className="stat-value", style=value_style)
             ], className="stat-card", style=card_style),
             
             # Sample size card
             html.Div([
-                html.Div("SAMPLE SIZE", className="stat-label", style=label_style),
+                html.Div("Sample Size", className="stat-label", style=label_style),
                 html.Div(f"n = {n}", className="stat-value", style=value_style)
             ], className="stat-card", style=card_style),
             
             # Significance card
             html.Div([
-                html.Div("P-VALUE", className="stat-label", style=label_style),
+                html.Div("P-Value", className="stat-label", style=label_style),
                 html.Div(
                     f"p < 0.05" if is_sig else f"p = {p:.3f}",
                     className="stat-value",
-                    style={**value_style, 'fontSize': '13px', 'color': '#2E7D32' if is_sig else '#6C757D'}
+                    style={**value_style, 'fontSize': '14px', 'color': '#10B981' if is_sig else '#64748B'}
                 )
             ], className="stat-card", style=card_style)
         ], className="stats-row"),
@@ -996,19 +1611,19 @@ def update_scatter(factor_key, outcome_key):
         # Description
         html.Div([
             html.Span(f"{strength} {direction} Correlation", style={
-                'fontSize': '12px',
+                'fontSize': '13px',
                 'fontWeight': '600',
-                'color': '#212529'
+                'color': '#1E293B'
             }),
             html.Span(f" — {r_sq * 100:.1f}% of variance in {outcome['short_label'].lower()} is explained by {factor['short_label'].lower()}.", style={
-                'fontSize': '11px',
-                'color': '#6C757D'
+                'fontSize': '12px',
+                'color': '#64748B'
             })
         ], className="correlation-description", style={
-            'padding': '10px 12px',
-            'background': '#F8F9FA',
-            'borderRadius': '6px',
-            'borderLeft': f'3px solid {factor["color"]}'
+            'padding': '12px 14px',
+            'background': '#F8F7F4',
+            'borderRadius': '8px',
+            'borderLeft': f'4px solid {factor["color"]}'
         })
     ])
     
@@ -1020,6 +1635,13 @@ def update_scatter(factor_key, outcome_key):
 
 if __name__ == '__main__':
     app.run_server(host='0.0.0.0', port=8080, debug=False)
+    
 
 # Also add at the bottom:
 application = app.server
+
+
+
+# if __name__ == "__main__":
+#     # Dash 2.x supports app.run_server; newer versions also have app.run
+#     app.run(debug=True, host="127.0.0.1", port=8050)

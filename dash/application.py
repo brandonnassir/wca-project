@@ -62,7 +62,7 @@ GLOSSARY = {
     'statistical_terms': {
         'r': {
             'name': 'Correlation Coefficient (r)',
-            'definition': 'A measure of the strength and direction of the linear relationship between two variables. Values range from -1 to +1.',
+            'definition': 'A measure of strength in the correlation between two variables, for example: Poverty Rate vs Suspension Rate.',
             'interpretation': [
                 {'range': '0.7 to 1.0', 'strength': 'Very Strong', 'color': '#059669'},
                 {'range': '0.5 to 0.7', 'strength': 'Strong', 'color': '#10B981'},
@@ -236,25 +236,25 @@ KEY_TAKEAWAYS = [
         'title': 'Income Strongly Predicts Educational Success',
         'summary': 'Median household income shows the strongest positive correlation with educational outcomes including graduation rates and Grade 3 performance.',
         'number': '01',
-        'color': '#10B981'
+        'color': '#0F2942'
     },
     {
         'title': 'Poverty Creates Barriers to Achievement',
         'summary': 'Higher child poverty rates are associated with lower academic performance and higher suspension rates, highlighting the need for targeted support.',
         'number': '02',
-        'color': '#EF4444'
+        'color': '#0F2942'
     },
     {
         'title': 'Spending Impact Varies by Outcome',
         'summary': 'Per-student spending shows mixed relationships with outcomes, suggesting that how resources are allocated may matter as much as the amount spent.',
         'number': '03',
-        'color': '#3B82F6'
+        'color': '#0F2942'
     },
     {
         'title': 'Community Factors Influence Schools',
         'summary': 'Domestic violence rates correlate with lower educational outcomes, demonstrating how community wellbeing affects student success.',
         'number': '04',
-        'color': '#8B5CF6'
+        'color': '#0F2942'
     }
 ]
 
@@ -526,151 +526,138 @@ def create_glossary_section():
         
         # Collapsible content
         html.Div(id='glossary-content', children=[
-            # Statistical Terms Section
+            # Correlation Coefficient Section
             html.Div([
-                html.H4("Understanding Statistical Measures", style={
-                    'fontSize': '15px',
-                    'fontWeight': '600',
-                    'color': '#0F2942',
-                    'marginBottom': '18px',
-                    'borderBottom': '2px solid #2DD4BF',
-                    'paddingBottom': '10px',
-                    'fontFamily': 'DM Sans, sans-serif'
+                html.Div([
+                    html.Span("r", style={
+                        'fontFamily': 'Space Mono, monospace',
+                        'fontSize': '18px',
+                        'fontWeight': '700',
+                        'color': '#0F2942',
+                        'marginRight': '10px'
+                    }),
+                    html.Span("Correlation Coefficient", style={
+                        'fontSize': '15px',
+                        'fontWeight': '600',
+                        'color': '#1E293B'
+                    })
+                ], style={'marginBottom': '10px'}),
+                html.P("A measure of the strength and direction of the linear relationship between two variables. Values range from -1 to +1.", style={
+                    'fontSize': '13px',
+                    'color': '#475569',
+                    'marginBottom': '14px',
+                    'lineHeight': '1.6'
                 }),
-                
-                # Correlation Coefficient (r)
                 html.Div([
-                    html.Div([
-                        html.Span("r", style={
-                            'fontFamily': 'Space Mono, monospace',
-                            'fontSize': '18px',
-                            'fontWeight': '700',
-                            'color': '#0F2942',
-                            'marginRight': '10px'
-                        }),
-                        html.Span("Correlation Coefficient", style={
-                            'fontSize': '15px',
-                            'fontWeight': '600',
-                            'color': '#1E293B'
-                        })
-                    ], style={'marginBottom': '10px'}),
-                    html.P(GLOSSARY['statistical_terms']['r']['definition'], style={
-                        'fontSize': '13px',
-                        'color': '#475569',
-                        'marginBottom': '14px',
-                        'lineHeight': '1.6'
+                    html.Div("How to Interpret:", style={
+                        'fontSize': '10px',
+                        'fontWeight': '700',
+                        'color': '#64748B',
+                        'marginBottom': '10px',
+                        'textTransform': 'uppercase',
+                        'letterSpacing': '0.8px'
                     }),
                     html.Div([
-                        html.Div("How to Interpret:", style={
-                            'fontSize': '10px',
-                            'fontWeight': '700',
-                            'color': '#64748B',
-                            'marginBottom': '10px',
-                            'textTransform': 'uppercase',
-                            'letterSpacing': '0.8px'
-                        }),
                         html.Div([
-                            html.Div([
-                                html.Span(item['range'], style={
-                                    'fontFamily': 'Space Mono, monospace',
-                                    'fontSize': '11px',
-                                    'color': '#64748B',
-                                    'width': '85px',
-                                    'display': 'inline-block'
-                                }),
-                                html.Span(item['strength'], style={
-                                    'fontSize': '12px',
-                                    'fontWeight': '600',
-                                    'color': item['color'],
-                                    'padding': '3px 10px',
-                                    'background': f"{item['color']}12",
-                                    'borderRadius': '6px'
-                                })
-                            ], style={'display': 'flex', 'alignItems': 'center', 'gap': '14px', 'marginBottom': '6px'})
-                            for item in GLOSSARY['statistical_terms']['r']['interpretation']
-                        ]),
-                        html.P(GLOSSARY['statistical_terms']['r']['note'], style={
-                            'fontSize': '11px',
-                            'color': '#64748B',
-                            'marginTop': '10px',
-                            'fontStyle': 'italic',
-                            'lineHeight': '1.5'
-                        })
-                    ], className="interpretation-guide", style={
-                        'background': '#F8F7F4',
-                        'padding': '14px',
-                        'borderRadius': '8px',
-                        'marginBottom': '8px',
-                        'border': '1px solid #E2E8F0'
-                    })
-                ], className="glossary-item", style={'marginBottom': '24px'}),
-                
-                # R-Squared
-                html.Div([
-                    html.Div([
-                        html.Span("R²", style={
-                            'fontFamily': 'Space Mono, monospace',
-                            'fontSize': '18px',
-                            'fontWeight': '700',
-                            'color': '#0F2942',
-                            'marginRight': '10px'
-                        }),
-                        html.Span("R-Squared (Coefficient of Determination)", style={
-                            'fontSize': '15px',
-                            'fontWeight': '600',
-                            'color': '#1E293B'
-                        })
-                    ], style={'marginBottom': '10px'}),
-                    html.P(GLOSSARY['statistical_terms']['r_squared']['definition'], style={
-                        'fontSize': '13px',
-                        'color': '#475569',
-                        'marginBottom': '14px',
-                        'lineHeight': '1.6'
-                    }),
-                    html.Div([
-                        html.Div("How to Interpret:", style={
-                            'fontSize': '10px',
-                            'fontWeight': '700',
-                            'color': '#64748B',
-                            'marginBottom': '10px',
-                            'textTransform': 'uppercase',
-                            'letterSpacing': '0.8px'
-                        }),
+                            html.Span("0.7 to 1.0", style={
+                                'fontFamily': 'Space Mono, monospace',
+                                'fontSize': '11px',
+                                'color': '#64748B',
+                                'width': '85px',
+                                'display': 'inline-block'
+                            }),
+                            html.Span("Very Strong", style={
+                                'fontSize': '12px',
+                                'fontWeight': '600',
+                                'color': '#059669',
+                                'padding': '3px 10px',
+                                'background': '#D1FAE5',
+                                'borderRadius': '6px'
+                            })
+                        ], style={'display': 'flex', 'alignItems': 'center', 'gap': '14px', 'marginBottom': '6px'}),
                         html.Div([
-                            html.Div([
-                                html.Span(item['range'], style={
-                                    'fontFamily': 'Space Mono, monospace',
-                                    'fontSize': '11px',
-                                    'color': '#64748B',
-                                    'width': '85px',
-                                    'display': 'inline-block'
-                                }),
-                                html.Span(item['meaning'], style={
-                                    'fontSize': '12px',
-                                    'fontWeight': '600',
-                                    'color': item['color'],
-                                    'padding': '3px 10px',
-                                    'background': f"{item['color']}12",
-                                    'borderRadius': '6px'
-                                })
-                            ], style={'display': 'flex', 'alignItems': 'center', 'gap': '14px', 'marginBottom': '6px'})
-                            for item in GLOSSARY['statistical_terms']['r_squared']['interpretation']
-                        ]),
-                        html.P(GLOSSARY['statistical_terms']['r_squared']['note'], style={
-                            'fontSize': '11px',
-                            'color': '#64748B',
-                            'marginTop': '10px',
-                            'fontStyle': 'italic',
-                            'lineHeight': '1.5'
-                        })
-                    ], className="interpretation-guide", style={
-                        'background': '#F8F7F4',
-                        'padding': '14px',
-                        'borderRadius': '8px',
-                        'border': '1px solid #E2E8F0'
+                            html.Span("0.5 to 0.7", style={
+                                'fontFamily': 'Space Mono, monospace',
+                                'fontSize': '11px',
+                                'color': '#64748B',
+                                'width': '85px',
+                                'display': 'inline-block'
+                            }),
+                            html.Span("Strong", style={
+                                'fontSize': '12px',
+                                'fontWeight': '600',
+                                'color': '#059669',
+                                'padding': '3px 10px',
+                                'background': '#D1FAE5',
+                                'borderRadius': '6px'
+                            })
+                        ], style={'display': 'flex', 'alignItems': 'center', 'gap': '14px', 'marginBottom': '6px'}),
+                        html.Div([
+                            html.Span("0.3 to 0.5", style={
+                                'fontFamily': 'Space Mono, monospace',
+                                'fontSize': '11px',
+                                'color': '#64748B',
+                                'width': '85px',
+                                'display': 'inline-block'
+                            }),
+                            html.Span("Moderate", style={
+                                'fontSize': '12px',
+                                'fontWeight': '600',
+                                'color': '#D97706',
+                                'padding': '3px 10px',
+                                'background': '#FEF3C7',
+                                'borderRadius': '6px'
+                            })
+                        ], style={'display': 'flex', 'alignItems': 'center', 'gap': '14px', 'marginBottom': '6px'}),
+                        html.Div([
+                            html.Span("0.1 to 0.3", style={
+                                'fontFamily': 'Space Mono, monospace',
+                                'fontSize': '11px',
+                                'color': '#64748B',
+                                'width': '85px',
+                                'display': 'inline-block'
+                            }),
+                            html.Span("Weak", style={
+                                'fontSize': '12px',
+                                'fontWeight': '600',
+                                'color': '#DC2626',
+                                'padding': '3px 10px',
+                                'background': '#FEE2E2',
+                                'borderRadius': '6px'
+                            })
+                        ], style={'display': 'flex', 'alignItems': 'center', 'gap': '14px', 'marginBottom': '6px'}),
+                        html.Div([
+                            html.Span("0 to 0.1", style={
+                                'fontFamily': 'Space Mono, monospace',
+                                'fontSize': '11px',
+                                'color': '#64748B',
+                                'width': '85px',
+                                'display': 'inline-block'
+                            }),
+                            html.Span("Negligible", style={
+                                'fontSize': '12px',
+                                'fontWeight': '600',
+                                'color': '#64748B',
+                                'padding': '3px 10px',
+                                'background': '#F1F5F9',
+                                'borderRadius': '6px'
+                            })
+                        ], style={'display': 'flex', 'alignItems': 'center', 'gap': '14px', 'marginBottom': '6px'}),
+                    ]),
+                    html.P("Positive values indicate variables move together; negative values indicate they move in opposite directions.", style={
+                        'fontSize': '11px',
+                        'color': '#64748B',
+                        'marginTop': '10px',
+                        'fontStyle': 'italic',
+                        'lineHeight': '1.5'
                     })
-                ], className="glossary-item", style={'marginBottom': '24px'})
-            ], style={'marginBottom': '28px'}),
+                ], className="interpretation-guide", style={
+                    'background': '#F8F7F4',
+                    'padding': '14px',
+                    'borderRadius': '8px',
+                    'border': '1px solid #E2E8F0'
+                })
+            ], style={'marginBottom': '24px'}),
             
             # Variable Definitions Section
             html.Div([
@@ -707,41 +694,6 @@ def create_glossary_section():
                     for key in ['median_income', 'children_poverty', 'domestic_violence', 'per_student_spending', 
                                'graduation_rate', 'grade3_performance', 'suspension_rate', 'ap_exam_score']
                 ], style={'display': 'grid', 'gridTemplateColumns': 'repeat(auto-fit, minmax(300px, 1fr))', 'gap': '14px'})
-            ], style={'marginBottom': '28px'}),
-            
-            # General Metrics Section
-            html.Div([
-                html.H4("General Metrics", style={
-                    'fontSize': '15px',
-                    'fontWeight': '600',
-                    'color': '#0F2942',
-                    'marginBottom': '18px',
-                    'borderBottom': '2px solid #2DD4BF',
-                    'paddingBottom': '10px',
-                    'fontFamily': 'DM Sans, sans-serif'
-                }),
-                html.Div([
-                    html.Div([
-                        html.Span(GLOSSARY['metrics'][key]['name'], style={
-                            'fontSize': '13px',
-                            'fontWeight': '600',
-                            'color': '#1E293B',
-                            'display': 'block',
-                            'marginBottom': '6px'
-                        }),
-                        html.Span(GLOSSARY['metrics'][key]['definition'], style={
-                            'fontSize': '12px',
-                            'color': '#475569',
-                            'lineHeight': '1.55'
-                        })
-                    ], style={
-                        'padding': '14px',
-                        'background': '#FFFFFF',
-                        'borderRadius': '8px',
-                        'border': '1px solid #E2E8F0'
-                    })
-                    for key in ['median', 'percent', 'rate', 'poverty_level']
-                ], style={'display': 'grid', 'gridTemplateColumns': 'repeat(auto-fit, minmax(240px, 1fr))', 'gap': '14px'})
             ])
         ], style={'display': 'none'})  # Hidden by default
     ], className="glossary-section")
@@ -854,20 +806,7 @@ def create_sidebar():
             ], style={'display': 'flex', 'alignItems': 'center'})
         ], className="sidebar-header", style={'marginBottom': '36px', 'paddingBottom': '24px', 'borderBottom': '1px solid #E2E8F0'}),
         
-        # Legend section
-        html.Div([
-            html.Div("Map Legend", style={
-                'fontSize': '10px',
-                'fontWeight': '700',
-                'color': '#94A3B8',
-                'textTransform': 'uppercase',
-                'letterSpacing': '1.2px',
-                'marginBottom': '14px'
-            }),
-            html.Div(id='legend-container')
-        ], style={'marginBottom': '32px'}),
-        
-        # Quick stats
+        # Correlation Summary (Quick stats) - First
         html.Div([
             html.Div("Correlation Summary", style={
                 'fontSize': '10px',
@@ -878,7 +817,92 @@ def create_sidebar():
                 'marginBottom': '14px'
             }),
             html.Div(id='quick-stats', className="quick-stats-container")
-        ])
+        ], style={'marginBottom': '32px'}),
+        
+        # Map Legend and Strength Key side by side
+        html.Div([
+            # Map Legend section
+            html.Div([
+                html.Div("Map Legend", style={
+                    'fontSize': '10px',
+                    'fontWeight': '700',
+                    'color': '#94A3B8',
+                    'textTransform': 'uppercase',
+                    'letterSpacing': '1.2px',
+                    'marginBottom': '14px'
+                }),
+                html.Div(id='legend-container')
+            ], style={'flex': '1', 'minWidth': '0'}),
+            
+            # Correlation Strength Key
+            html.Div([
+                html.Div("Strength Key", style={
+                    'fontSize': '10px',
+                    'fontWeight': '700',
+                    'color': '#94A3B8',
+                    'textTransform': 'uppercase',
+                    'letterSpacing': '1.2px',
+                    'marginBottom': '14px'
+                }),
+                html.Div([
+                    html.Div([
+                        html.Span("Very Strong", style={
+                            'fontSize': '10px',
+                            'fontWeight': '600',
+                            'color': '#059669',
+                            'padding': '2px 6px',
+                            'background': '#D1FAE5',
+                            'borderRadius': '4px',
+                            'display': 'inline-block'
+                        })
+                    ], style={'marginBottom': '4px'}),
+                    html.Div([
+                        html.Span("Strong", style={
+                            'fontSize': '10px',
+                            'fontWeight': '600',
+                            'color': '#059669',
+                            'padding': '2px 6px',
+                            'background': '#D1FAE5',
+                            'borderRadius': '4px',
+                            'display': 'inline-block'
+                        })
+                    ], style={'marginBottom': '4px'}),
+                    html.Div([
+                        html.Span("Moderate", style={
+                            'fontSize': '10px',
+                            'fontWeight': '600',
+                            'color': '#D97706',
+                            'padding': '2px 6px',
+                            'background': '#FEF3C7',
+                            'borderRadius': '4px',
+                            'display': 'inline-block'
+                        })
+                    ], style={'marginBottom': '4px'}),
+                    html.Div([
+                        html.Span("Weak", style={
+                            'fontSize': '10px',
+                            'fontWeight': '600',
+                            'color': '#DC2626',
+                            'padding': '2px 6px',
+                            'background': '#FEE2E2',
+                            'borderRadius': '4px',
+                            'display': 'inline-block'
+                        })
+                    ], style={'marginBottom': '4px'}),
+                    html.Div([
+                        html.Span("Negligible", style={
+                            'fontSize': '10px',
+                            'fontWeight': '600',
+                            'color': '#64748B',
+                            'padding': '2px 6px',
+                            'background': '#F1F5F9',
+                            'borderRadius': '4px',
+                            'display': 'inline-block'
+                        })
+                    ])
+                ])
+            ], style={'flex': '1', 'minWidth': '0'})
+        ], style={'display': 'flex', 'gap': '16px'})
     ], className="sidebar")
 
 def create_main_content():
@@ -904,120 +928,199 @@ def create_main_content():
             ]),
         ], style={'marginBottom': '28px'}),
         
-        # Factor tabs
+        # Factor tabs with info buttons
         html.Div([
-            dcc.Tabs(
-                id='factor-tabs',
-                value='median_income',
-                className="custom-tabs",
-                children=[
-                    dcc.Tab(
-                        label='Median Income',
-                        value='median_income',
-                        className="custom-tab",
-                        style={
-                            'padding': '12px 18px',
-                            'border': 'none',
-                            'borderBottom': '3px solid transparent',
-                            'fontWeight': '500',
-                            'fontSize': '13px',
-                            'color': '#64748B',
-                            'backgroundColor': 'transparent',
-                            'whiteSpace': 'nowrap',
-                            'transition': 'all 0.2s ease'
-                        },
-                        selected_style={
-                            'padding': '12px 18px',
-                            'border': 'none',
-                            'borderBottom': '3px solid #0F2942',
-                            'fontWeight': '600',
-                            'fontSize': '13px',
-                            'backgroundColor': 'transparent',
-                            'color': '#0F2942',
-                            'whiteSpace': 'nowrap'
-                        }
-                    ),
-                    dcc.Tab(
-                        label='Child Poverty',
-                        value='children_poverty',
-                        className="custom-tab",
-                        style={
-                            'padding': '12px 18px',
-                            'border': 'none',
-                            'borderBottom': '3px solid transparent',
-                            'fontWeight': '500',
-                            'fontSize': '13px',
-                            'color': '#64748B',
-                            'backgroundColor': 'transparent',
-                            'whiteSpace': 'nowrap',
-                            'transition': 'all 0.2s ease'
-                        },
-                        selected_style={
-                            'padding': '12px 18px',
-                            'border': 'none',
-                            'borderBottom': '3px solid #EF4444',
-                            'fontWeight': '600',
-                            'fontSize': '13px',
-                            'backgroundColor': 'transparent',
-                            'color': '#EF4444',
-                            'whiteSpace': 'nowrap'
-                        }
-                    ),
-                    dcc.Tab(
-                        label='Domestic Violence',
-                        value='domestic_violence',
-                        className="custom-tab",
-                        style={
-                            'padding': '12px 18px',
-                            'border': 'none',
-                            'borderBottom': '3px solid transparent',
-                            'fontWeight': '500',
-                            'fontSize': '13px',
-                            'color': '#64748B',
-                            'backgroundColor': 'transparent',
-                            'whiteSpace': 'nowrap',
-                            'transition': 'all 0.2s ease'
-                        },
-                        selected_style={
-                            'padding': '12px 18px',
-                            'border': 'none',
-                            'borderBottom': '3px solid #8B5CF6',
-                            'fontWeight': '600',
-                            'fontSize': '13px',
-                            'backgroundColor': 'transparent',
-                            'color': '#8B5CF6',
-                            'whiteSpace': 'nowrap'
-                        }
-                    ),
-                    dcc.Tab(
-                        label='Per Student Spending',
-                        value='per_student_spending',
-                        className="custom-tab",
-                        style={
-                            'padding': '12px 18px',
-                            'border': 'none',
-                            'borderBottom': '3px solid transparent',
-                            'fontWeight': '500',
-                            'fontSize': '13px',
-                            'color': '#64748B',
-                            'backgroundColor': 'transparent',
-                            'whiteSpace': 'nowrap',
-                            'transition': 'all 0.2s ease'
-                        },
-                        selected_style={
-                            'padding': '12px 18px',
-                            'border': 'none',
-                            'borderBottom': '3px solid #10B981',
-                            'fontWeight': '600',
-                            'fontSize': '13px',
-                            'backgroundColor': 'transparent',
-                            'color': '#10B981',
-                            'whiteSpace': 'nowrap'
-                        }
-                    ),
-                ],
-                style={'borderBottom': '1px solid #E2E8F0', 'marginBottom': '28px'}
-            )
+            html.Div([
+                # Tabs row with info buttons
+                html.Div([
+                    # Median Income tab with info
+                    html.Div([
+                        html.Button(
+                            'Median Income',
+                            id='tab-median-income',
+                            className='factor-tab-btn',
+                            n_clicks=0,
+                            style={
+                                'padding': '12px 18px',
+                                'border': 'none',
+                                'borderBottom': '3px solid #0F2942',
+                                'fontWeight': '600',
+                                'fontSize': '13px',
+                                'backgroundColor': 'transparent',
+                                'color': '#0F2942',
+                                'cursor': 'pointer',
+                                'whiteSpace': 'nowrap'
+                            }
+                        ),
+                        html.Span(
+                            'i',
+                            id='info-median-income',
+                            style={
+                                'display': 'inline-flex',
+                                'alignItems': 'center',
+                                'justifyContent': 'center',
+                                'width': '16px',
+                                'height': '16px',
+                                'borderRadius': '50%',
+                                'backgroundColor': '#E2E8F0',
+                                'color': '#64748B',
+                                'fontSize': '10px',
+                                'fontWeight': '700',
+                                'cursor': 'pointer',
+                                'marginLeft': '4px',
+                                'fontStyle': 'italic'
+                            }
+                        ),
+                        dbc.Tooltip(
+                            GLOSSARY['variables']['median_income']['definition'],
+                            target='info-median-income',
+                            placement='bottom',
+                            style={'fontSize': '12px'}
+                        )
+                    ], style={'display': 'inline-flex', 'alignItems': 'center'}),
+                    
+                    # Child Poverty tab with info
+                    html.Div([
+                        html.Button(
+                            'Child Poverty',
+                            id='tab-children-poverty',
+                            className='factor-tab-btn',
+                            n_clicks=0,
+                            style={
+                                'padding': '12px 18px',
+                                'border': 'none',
+                                'borderBottom': '3px solid transparent',
+                                'fontWeight': '500',
+                                'fontSize': '13px',
+                                'backgroundColor': 'transparent',
+                                'color': '#64748B',
+                                'cursor': 'pointer',
+                                'whiteSpace': 'nowrap'
+                            }
+                        ),
+                        html.Span(
+                            'i',
+                            id='info-children-poverty',
+                            style={
+                                'display': 'inline-flex',
+                                'alignItems': 'center',
+                                'justifyContent': 'center',
+                                'width': '16px',
+                                'height': '16px',
+                                'borderRadius': '50%',
+                                'backgroundColor': '#E2E8F0',
+                                'color': '#64748B',
+                                'fontSize': '10px',
+                                'fontWeight': '700',
+                                'cursor': 'pointer',
+                                'marginLeft': '4px',
+                                'fontStyle': 'italic'
+                            }
+                        ),
+                        dbc.Tooltip(
+                            GLOSSARY['variables']['children_poverty']['definition'],
+                            target='info-children-poverty',
+                            placement='bottom',
+                            style={'fontSize': '12px'}
+                        )
+                    ], style={'display': 'inline-flex', 'alignItems': 'center'}),
+                    
+                    # Domestic Violence tab with info
+                    html.Div([
+                        html.Button(
+                            'Domestic Violence',
+                            id='tab-domestic-violence',
+                            className='factor-tab-btn',
+                            n_clicks=0,
+                            style={
+                                'padding': '12px 18px',
+                                'border': 'none',
+                                'borderBottom': '3px solid transparent',
+                                'fontWeight': '500',
+                                'fontSize': '13px',
+                                'backgroundColor': 'transparent',
+                                'color': '#64748B',
+                                'cursor': 'pointer',
+                                'whiteSpace': 'nowrap'
+                            }
+                        ),
+                        html.Span(
+                            'i',
+                            id='info-domestic-violence',
+                            style={
+                                'display': 'inline-flex',
+                                'alignItems': 'center',
+                                'justifyContent': 'center',
+                                'width': '16px',
+                                'height': '16px',
+                                'borderRadius': '50%',
+                                'backgroundColor': '#E2E8F0',
+                                'color': '#64748B',
+                                'fontSize': '10px',
+                                'fontWeight': '700',
+                                'cursor': 'pointer',
+                                'marginLeft': '4px',
+                                'fontStyle': 'italic'
+                            }
+                        ),
+                        dbc.Tooltip(
+                            GLOSSARY['variables']['domestic_violence']['definition'],
+                            target='info-domestic-violence',
+                            placement='bottom',
+                            style={'fontSize': '12px'}
+                        )
+                    ], style={'display': 'inline-flex', 'alignItems': 'center'}),
+                    
+                    # Per Student Spending tab with info
+                    html.Div([
+                        html.Button(
+                            'Per Student Spending',
+                            id='tab-per-student-spending',
+                            className='factor-tab-btn',
+                            n_clicks=0,
+                            style={
+                                'padding': '12px 18px',
+                                'border': 'none',
+                                'borderBottom': '3px solid transparent',
+                                'fontWeight': '500',
+                                'fontSize': '13px',
+                                'backgroundColor': 'transparent',
+                                'color': '#64748B',
+                                'cursor': 'pointer',
+                                'whiteSpace': 'nowrap'
+                            }
+                        ),
+                        html.Span(
+                            'i',
+                            id='info-per-student-spending',
+                            style={
+                                'display': 'inline-flex',
+                                'alignItems': 'center',
+                                'justifyContent': 'center',
+                                'width': '16px',
+                                'height': '16px',
+                                'borderRadius': '50%',
+                                'backgroundColor': '#E2E8F0',
+                                'color': '#64748B',
+                                'fontSize': '10px',
+                                'fontWeight': '700',
+                                'cursor': 'pointer',
+                                'marginLeft': '4px',
+                                'fontStyle': 'italic'
+                            }
+                        ),
+                        dbc.Tooltip(
+                            GLOSSARY['variables']['per_student_spending']['definition'],
+                            target='info-per-student-spending',
+                            placement='bottom',
+                            style={'fontSize': '12px'}
+                        )
+                    ], style={'display': 'inline-flex', 'alignItems': 'center'}),
+                ], style={'display': 'flex', 'gap': '8px', 'flexWrap': 'wrap'}),
+                
+                # Hidden store for selected factor
+                dcc.Store(id='factor-tabs', data='median_income')
+            ], style={'borderBottom': '1px solid #E2E8F0', 'marginBottom': '28px', 'paddingBottom': '0'})
         ], className="tab-parent"),
         
         # Content grid
@@ -1087,7 +1190,7 @@ def create_main_content():
                     })
                 ], className="section-title"),
                 
-                # Outcome selector
+                # Outcome selector with info buttons
                 html.Div([
                     html.Div("Education Outcome", style={
                         'fontSize': '10px',
@@ -1097,33 +1200,202 @@ def create_main_content():
                         'textTransform': 'uppercase',
                         'letterSpacing': '0.8px'
                     }),
-                    dcc.RadioItems(
-                        id='outcome-selector',
-                        options=[
-                            {'label': 'Grade 3 Performance', 'value': 'grade3_performance'},
-                            {'label': 'Graduation Rate', 'value': 'graduation_rate'},
-                            {'label': 'Suspension Rate', 'value': 'suspension_rate'},
-                            {'label': 'AP Exam Score', 'value': 'ap_exam_score'},
-                        ],
-                        value='grade3_performance',
-                        inline=True,
-                        className="outcome-selector",
-                        style={'display': 'flex', 'gap': '10px', 'flexWrap': 'wrap'},
-                        inputStyle={'marginRight': '8px'},
-                        labelStyle={
-                            'display': 'flex',
-                            'alignItems': 'center',
-                            'padding': '10px 16px',
-                            'background': '#F8F7F4',
-                            'borderRadius': '8px',
-                            'cursor': 'pointer',
-                            'fontSize': '12px',
-                            'fontWeight': '500',
-                            'color': '#475569',
-                            'border': '1px solid #E2E8F0',
-                            'transition': 'all 0.2s ease'
-                        }
-                    )
+                    html.Div([
+                        # Grade 3 Performance
+                        html.Div([
+                            html.Label([
+                                dcc.RadioItems(
+                                    id='outcome-grade3',
+                                    options=[{'label': '', 'value': 'grade3_performance'}],
+                                    value='grade3_performance',
+                                    style={'display': 'inline-block', 'marginRight': '4px'}
+                                ),
+                                html.Span('Grade 3 Performance', style={'marginRight': '6px'}),
+                                html.Span(
+                                    'i',
+                                    id='info-grade3-performance',
+                                    style={
+                                        'display': 'inline-flex',
+                                        'alignItems': 'center',
+                                        'justifyContent': 'center',
+                                        'width': '14px',
+                                        'height': '14px',
+                                        'borderRadius': '50%',
+                                        'backgroundColor': '#E2E8F0',
+                                        'color': '#64748B',
+                                        'fontSize': '9px',
+                                        'fontWeight': '700',
+                                        'cursor': 'pointer',
+                                        'fontStyle': 'italic'
+                                    }
+                                ),
+                            ], style={
+                                'display': 'flex',
+                                'alignItems': 'center',
+                                'padding': '10px 16px',
+                                'background': '#F8F7F4',
+                                'borderRadius': '8px',
+                                'cursor': 'pointer',
+                                'fontSize': '12px',
+                                'fontWeight': '500',
+                                'color': '#475569',
+                                'border': '1px solid #E2E8F0'
+                            }),
+                            dbc.Tooltip(
+                                GLOSSARY['variables']['grade3_performance']['definition'],
+                                target='info-grade3-performance',
+                                placement='bottom',
+                                style={'fontSize': '12px'}
+                            )
+                        ]),
+                        
+                        # Graduation Rate
+                        html.Div([
+                            html.Label([
+                                dcc.RadioItems(
+                                    id='outcome-graduation',
+                                    options=[{'label': '', 'value': 'graduation_rate'}],
+                                    value=None,
+                                    style={'display': 'inline-block', 'marginRight': '4px'}
+                                ),
+                                html.Span('Graduation Rate', style={'marginRight': '6px'}),
+                                html.Span(
+                                    'i',
+                                    id='info-graduation-rate',
+                                    style={
+                                        'display': 'inline-flex',
+                                        'alignItems': 'center',
+                                        'justifyContent': 'center',
+                                        'width': '14px',
+                                        'height': '14px',
+                                        'borderRadius': '50%',
+                                        'backgroundColor': '#E2E8F0',
+                                        'color': '#64748B',
+                                        'fontSize': '9px',
+                                        'fontWeight': '700',
+                                        'cursor': 'pointer',
+                                        'fontStyle': 'italic'
+                                    }
+                                ),
+                            ], style={
+                                'display': 'flex',
+                                'alignItems': 'center',
+                                'padding': '10px 16px',
+                                'background': '#F8F7F4',
+                                'borderRadius': '8px',
+                                'cursor': 'pointer',
+                                'fontSize': '12px',
+                                'fontWeight': '500',
+                                'color': '#475569',
+                                'border': '1px solid #E2E8F0'
+                            }),
+                            dbc.Tooltip(
+                                GLOSSARY['variables']['graduation_rate']['definition'],
+                                target='info-graduation-rate',
+                                placement='bottom',
+                                style={'fontSize': '12px'}
+                            )
+                        ]),
+                        
+                        # Suspension Rate
+                        html.Div([
+                            html.Label([
+                                dcc.RadioItems(
+                                    id='outcome-suspension',
+                                    options=[{'label': '', 'value': 'suspension_rate'}],
+                                    value=None,
+                                    style={'display': 'inline-block', 'marginRight': '4px'}
+                                ),
+                                html.Span('Suspension Rate', style={'marginRight': '6px'}),
+                                html.Span(
+                                    'i',
+                                    id='info-suspension-rate',
+                                    style={
+                                        'display': 'inline-flex',
+                                        'alignItems': 'center',
+                                        'justifyContent': 'center',
+                                        'width': '14px',
+                                        'height': '14px',
+                                        'borderRadius': '50%',
+                                        'backgroundColor': '#E2E8F0',
+                                        'color': '#64748B',
+                                        'fontSize': '9px',
+                                        'fontWeight': '700',
+                                        'cursor': 'pointer',
+                                        'fontStyle': 'italic'
+                                    }
+                                ),
+                            ], style={
+                                'display': 'flex',
+                                'alignItems': 'center',
+                                'padding': '10px 16px',
+                                'background': '#F8F7F4',
+                                'borderRadius': '8px',
+                                'cursor': 'pointer',
+                                'fontSize': '12px',
+                                'fontWeight': '500',
+                                'color': '#475569',
+                                'border': '1px solid #E2E8F0'
+                            }),
+                            dbc.Tooltip(
+                                GLOSSARY['variables']['suspension_rate']['definition'],
+                                target='info-suspension-rate',
+                                placement='bottom',
+                                style={'fontSize': '12px'}
+                            )
+                        ]),
+                        
+                        # AP Exam Score
+                        html.Div([
+                            html.Label([
+                                dcc.RadioItems(
+                                    id='outcome-ap',
+                                    options=[{'label': '', 'value': 'ap_exam_score'}],
+                                    value=None,
+                                    style={'display': 'inline-block', 'marginRight': '4px'}
+                                ),
+                                html.Span('AP Exam Score', style={'marginRight': '6px'}),
+                                html.Span(
+                                    'i',
+                                    id='info-ap-exam-score',
+                                    style={
+                                        'display': 'inline-flex',
+                                        'alignItems': 'center',
+                                        'justifyContent': 'center',
+                                        'width': '14px',
+                                        'height': '14px',
+                                        'borderRadius': '50%',
+                                        'backgroundColor': '#E2E8F0',
+                                        'color': '#64748B',
+                                        'fontSize': '9px',
+                                        'fontWeight': '700',
+                                        'cursor': 'pointer',
+                                        'fontStyle': 'italic'
+                                    }
+                                ),
+                            ], style={
+                                'display': 'flex',
+                                'alignItems': 'center',
+                                'padding': '10px 16px',
+                                'background': '#F8F7F4',
+                                'borderRadius': '8px',
+                                'cursor': 'pointer',
+                                'fontSize': '12px',
+                                'fontWeight': '500',
+                                'color': '#475569',
+                                'border': '1px solid #E2E8F0'
+                            }),
+                            dbc.Tooltip(
+                                GLOSSARY['variables']['ap_exam_score']['definition'],
+                                target='info-ap-exam-score',
+                                placement='bottom',
+                                style={'fontSize': '12px'}
+                            )
+                        ]),
+                    ], style={'display': 'flex', 'gap': '10px', 'flexWrap': 'wrap'}),
+                    
+                    # Hidden store for selected outcome
+                    dcc.Store(id='outcome-selector', data='grade3_performance')
                 ], style={'marginBottom': '22px'}),
                 
                 # Scatter plot
@@ -1321,13 +1593,143 @@ def toggle_glossary(n_clicks, current_style):
         return {'display': 'none'}, "Show Definitions"
 
 
+# Factor tab button styles
+FACTOR_TAB_COLORS = {
+    'median_income': '#0F2942',
+    'children_poverty': '#EF4444',
+    'domestic_violence': '#8B5CF6',
+    'per_student_spending': '#10B981'
+}
+
+@app.callback(
+    [Output('factor-tabs', 'data'),
+     Output('tab-median-income', 'style'),
+     Output('tab-children-poverty', 'style'),
+     Output('tab-domestic-violence', 'style'),
+     Output('tab-per-student-spending', 'style')],
+    [Input('tab-median-income', 'n_clicks'),
+     Input('tab-children-poverty', 'n_clicks'),
+     Input('tab-domestic-violence', 'n_clicks'),
+     Input('tab-per-student-spending', 'n_clicks')],
+    [State('factor-tabs', 'data')]
+)
+def update_factor_tabs(n1, n2, n3, n4, current_factor):
+    """Update factor tabs based on button clicks."""
+    ctx = dash.callback_context
+    
+    base_style = {
+        'padding': '12px 18px',
+        'border': 'none',
+        'borderBottom': '3px solid transparent',
+        'fontWeight': '500',
+        'fontSize': '13px',
+        'backgroundColor': 'transparent',
+        'color': '#64748B',
+        'cursor': 'pointer',
+        'whiteSpace': 'nowrap'
+    }
+    
+    def get_selected_style(color):
+        return {
+            'padding': '12px 18px',
+            'border': 'none',
+            'borderBottom': f'3px solid {color}',
+            'fontWeight': '600',
+            'fontSize': '13px',
+            'backgroundColor': 'transparent',
+            'color': color,
+            'cursor': 'pointer',
+            'whiteSpace': 'nowrap'
+        }
+    
+    # Determine which button was clicked
+    if not ctx.triggered:
+        # Default to median_income on initial load
+        selected = 'median_income'
+    else:
+        button_id = ctx.triggered[0]['prop_id'].split('.')[0]
+        if button_id == 'tab-median-income':
+            selected = 'median_income'
+        elif button_id == 'tab-children-poverty':
+            selected = 'children_poverty'
+        elif button_id == 'tab-domestic-violence':
+            selected = 'domestic_violence'
+        elif button_id == 'tab-per-student-spending':
+            selected = 'per_student_spending'
+        else:
+            selected = current_factor or 'median_income'
+    
+    styles = {
+        'median_income': base_style.copy(),
+        'children_poverty': base_style.copy(),
+        'domestic_violence': base_style.copy(),
+        'per_student_spending': base_style.copy()
+    }
+    
+    styles[selected] = get_selected_style(FACTOR_TAB_COLORS[selected])
+    
+    return (
+        selected,
+        styles['median_income'],
+        styles['children_poverty'],
+        styles['domestic_violence'],
+        styles['per_student_spending']
+    )
+
+
+@app.callback(
+    [Output('outcome-selector', 'data'),
+     Output('outcome-grade3', 'value'),
+     Output('outcome-graduation', 'value'),
+     Output('outcome-suspension', 'value'),
+     Output('outcome-ap', 'value')],
+    [Input('outcome-grade3', 'value'),
+     Input('outcome-graduation', 'value'),
+     Input('outcome-suspension', 'value'),
+     Input('outcome-ap', 'value')],
+    [State('outcome-selector', 'data')]
+)
+def update_outcome_selector(grade3, graduation, suspension, ap, current_outcome):
+    """Update outcome selector based on radio button clicks."""
+    ctx = dash.callback_context
+    
+    if not ctx.triggered:
+        # Default on initial load
+        return 'grade3_performance', 'grade3_performance', None, None, None
+    
+    trigger_id = ctx.triggered[0]['prop_id'].split('.')[0]
+    
+    if trigger_id == 'outcome-grade3' and grade3:
+        return 'grade3_performance', 'grade3_performance', None, None, None
+    elif trigger_id == 'outcome-graduation' and graduation:
+        return 'graduation_rate', None, 'graduation_rate', None, None
+    elif trigger_id == 'outcome-suspension' and suspension:
+        return 'suspension_rate', None, None, 'suspension_rate', None
+    elif trigger_id == 'outcome-ap' and ap:
+        return 'ap_exam_score', None, None, None, 'ap_exam_score'
+    
+    # Maintain current selection if no valid trigger
+    if current_outcome == 'grade3_performance':
+        return current_outcome, 'grade3_performance', None, None, None
+    elif current_outcome == 'graduation_rate':
+        return current_outcome, None, 'graduation_rate', None, None
+    elif current_outcome == 'suspension_rate':
+        return current_outcome, None, None, 'suspension_rate', None
+    elif current_outcome == 'ap_exam_score':
+        return current_outcome, None, None, None, 'ap_exam_score'
+    
+    return 'grade3_performance', 'grade3_performance', None, None, None
+
+
 @app.callback(
     [Output('column-selector', 'options'),
      Output('column-selector', 'value')],
-    [Input('factor-tabs', 'value')]
+    [Input('factor-tabs', 'data')]
 )
 def update_column_options(factor_key):
     """Update column selector options when factor changes."""
+    if not factor_key:
+        factor_key = 'median_income'
     factor = FACTORS[factor_key]
     options = [{'label': c['label'], 'value': c['value']} for c in factor['columns']]
     default_value = factor['column']
@@ -1339,11 +1741,13 @@ def update_column_options(factor_key):
      Output('legend-container', 'children'),
      Output('quick-stats', 'children'),
      Output('insight-card', 'children')],
-    [Input('factor-tabs', 'value'),
+    [Input('factor-tabs', 'data'),
      Input('column-selector', 'value')]
 )
 def update_map(factor_key, selected_column):
     """Update the choropleth map and sidebar based on selected factor."""
+    if not factor_key:
+        factor_key = 'median_income'
     factor = FACTORS[factor_key]
     
     # Use selected column or default
@@ -1391,24 +1795,24 @@ def update_map(factor_key, selected_column):
     quick_stats = []
     for s in factor_stats[:3]:
         r = s['r']
-        is_significant = s.get('significant', False)
+        abs_r = abs(r)
         
-        if r > 0.1:
+        # Determine correlation strength label
+        if abs_r >= 0.7:
+            strength_label = "Very Strong"
             badge_style = {'background': '#D1FAE5', 'color': '#059669'}
-        elif r < -0.1:
+        elif abs_r >= 0.5:
+            strength_label = "Strong"
+            badge_style = {'background': '#D1FAE5', 'color': '#059669'}
+        elif abs_r >= 0.3:
+            strength_label = "Moderate"
+            badge_style = {'background': '#FEF3C7', 'color': '#D97706'}
+        elif abs_r >= 0.1:
+            strength_label = "Weak"
             badge_style = {'background': '#FEE2E2', 'color': '#DC2626'}
         else:
+            strength_label = "Negligible"
             badge_style = {'background': '#F1F5F9', 'color': '#64748B'}
-        
-        # Create significance indicator without asterisks
-        sig_indicator = html.Span("", style={
-            'width': '6px',
-            'height': '6px',
-            'borderRadius': '50%',
-            'background': '#10B981' if is_significant else '#CBD5E1',
-            'marginLeft': '6px',
-            'display': 'inline-block'
-        }) if is_significant else None
         
         quick_stats.append(
             html.Div([
@@ -1419,20 +1823,10 @@ def update_map(factor_key, selected_column):
                         'flex': '1'
                     }),
                     html.Div([
-                        html.Span(f"r = {r:.2f}", style={
+                        html.Span(strength_label, style={
                             'fontSize': '11px',
                             'fontWeight': '600',
-                            'fontFamily': 'Space Mono, monospace',
-                            'padding': '3px 10px',
-                            'borderRadius': '6px',
-                            **badge_style
-                        }),
-                        sig_indicator
-                    ] if sig_indicator else [
-                        html.Span(f"r = {r:.2f}", style={
-                            'fontSize': '11px',
-                            'fontWeight': '600',
-                            'fontFamily': 'Space Mono, monospace',
+                            'fontFamily': 'DM Sans, sans-serif',
                             'padding': '3px 10px',
                             'borderRadius': '6px',
                             **badge_style
@@ -1522,12 +1916,16 @@ def update_map(factor_key, selected_column):
 @app.callback(
     [Output('scatter-plot', 'figure'),
      Output('stats-cards', 'children')],
-    [Input('factor-tabs', 'value'),
-     Input('outcome-selector', 'value')]
+    [Input('factor-tabs', 'data'),
+     Input('outcome-selector', 'data')]
 )
 def update_scatter(factor_key, outcome_key):
     """Update scatter plot and statistics based on selections."""
     try:
+        if not factor_key:
+            factor_key = 'median_income'
+        if not outcome_key:
+            outcome_key = 'grade3_performance'
         factor = FACTORS[factor_key]
         outcome = OUTCOMES[outcome_key]
         

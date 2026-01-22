@@ -409,7 +409,7 @@ def create_scatter_plot(factor_key, outcome_key):
     
     fig.update_layout(
         xaxis=dict(
-            title=dict(text=factor['label'], font=dict(size=12, color='#1E293B', family='DM Sans, sans-serif', weight=500)),
+            title=dict(text=factor['label'], font=dict(size=12, color='#1E293B', family='DM Sans, sans-serif')),
             tickfont=dict(size=10, color='#64748B', family='Space Mono, monospace'),
             gridcolor='#F1F5F9',
             showgrid=True,
@@ -418,7 +418,7 @@ def create_scatter_plot(factor_key, outcome_key):
             linewidth=1
         ),
         yaxis=dict(
-            title=dict(text=outcome['label'], font=dict(size=12, color='#1E293B', family='DM Sans, sans-serif', weight=500)),
+            title=dict(text=outcome['label'], font=dict(size=12, color='#1E293B', family='DM Sans, sans-serif')),
             tickfont=dict(size=10, color='#64748B', family='Space Mono, monospace'),
             tickformat=y_tickformat,
             gridcolor='#F1F5F9',
@@ -1527,107 +1527,132 @@ def update_map(factor_key, selected_column):
 )
 def update_scatter(factor_key, outcome_key):
     """Update scatter plot and statistics based on selections."""
-    factor = FACTORS[factor_key]
-    outcome = OUTCOMES[outcome_key]
-    
-    fig = create_scatter_plot(factor_key, outcome_key)
-    stats = get_correlation_stats(factor_key, outcome_key)
-    
-    r = stats.get('pearson_r', 0)
-    p = stats.get('pearson_p', 1)
-    r_sq = stats.get('r_squared', 0)
-    n = stats.get('n', 0)
-    sig = stats.get('significance_level', '')
-    is_sig = stats.get('is_significant', False)
-    
-    # Correlation description
-    if abs(r) < 0.1:
-        strength = "Negligible"
-    elif abs(r) < 0.3:
-        strength = "Weak"
-    elif abs(r) < 0.5:
-        strength = "Moderate"
-    elif abs(r) < 0.7:
-        strength = "Strong"
-    else:
-        strength = "Very Strong"
-    
-    direction = "Positive" if r > 0 else "Negative"
-    
-    # Stats cards - refined styling
-    label_style = {'fontSize': '10px', 'color': '#64748B', 'textTransform': 'uppercase', 'letterSpacing': '0.8px', 'fontWeight': '700', 'marginBottom': '6px'}
-    value_style = {'fontSize': '15px', 'fontWeight': '600', 'color': '#1E293B', 'fontFamily': 'Space Mono, monospace'}
-    card_style = {'padding': '12px 14px', 'background': '#FFFFFF', 'borderRadius': '8px', 'border': '1px solid #E2E8F0', 'minWidth': '0'}
-    
-    # Create significance badge without asterisks
-    sig_badge = html.Span("Sig.", style={
-        'fontSize': '9px',
-        'fontWeight': '700',
-        'color': '#FFFFFF',
-        'background': 'linear-gradient(135deg, #059669 0%, #10B981 100%)',
-        'padding': '3px 8px',
-        'borderRadius': '4px',
-        'marginLeft': '8px',
-        'verticalAlign': 'middle',
-        'letterSpacing': '0.5px'
-    }) if is_sig else None
-    
-    stats_cards = html.Div([
-        html.Div([
-            # Correlation card
-            html.Div([
-                html.Div("Correlation (r)", className="stat-label", style=label_style),
-                html.Div([
-                    html.Span(f"{r:.3f}", style={**value_style, 'color': '#10B981' if r > 0 else '#EF4444'}),
-                    sig_badge
-                ] if sig_badge else [
-                    html.Span(f"{r:.3f}", style={**value_style, 'color': '#10B981' if r > 0 else '#EF4444'})
-                ], className="stat-value", style={'display': 'flex', 'alignItems': 'center'})
-            ], className="stat-card", style=card_style),
-            
-            # R-squared card
-            html.Div([
-                html.Div("R-Squared (R²)", className="stat-label", style=label_style),
-                html.Div(f"{r_sq:.3f}", className="stat-value", style=value_style)
-            ], className="stat-card", style=card_style),
-            
-            # Sample size card
-            html.Div([
-                html.Div("Sample Size", className="stat-label", style=label_style),
-                html.Div(f"n = {n}", className="stat-value", style=value_style)
-            ], className="stat-card", style=card_style),
-            
-            # Significance card
-            html.Div([
-                html.Div("P-Value", className="stat-label", style=label_style),
-                html.Div(
-                    f"p < 0.05" if is_sig else f"p = {p:.3f}",
-                    className="stat-value",
-                    style={**value_style, 'fontSize': '14px', 'color': '#10B981' if is_sig else '#64748B'}
-                )
-            ], className="stat-card", style=card_style)
-        ], className="stats-row"),
+    try:
+        factor = FACTORS[factor_key]
+        outcome = OUTCOMES[outcome_key]
         
-        # Description
-        html.Div([
-            html.Span(f"{strength} {direction} Correlation", style={
-                'fontSize': '13px',
-                'fontWeight': '600',
-                'color': '#1E293B'
-            }),
-            html.Span(f" — {r_sq * 100:.1f}% of variance in {outcome['short_label'].lower()} is explained by {factor['short_label'].lower()}.", style={
-                'fontSize': '12px',
-                'color': '#64748B'
+        fig = create_scatter_plot(factor_key, outcome_key)
+        stats = get_correlation_stats(factor_key, outcome_key)
+        
+        r = stats.get('pearson_r', 0) if stats else 0
+        p = stats.get('pearson_p', 1) if stats else 1
+        r_sq = stats.get('r_squared', 0) if stats else 0
+        n = stats.get('n', 0) if stats else 0
+        sig = stats.get('significance_level', '') if stats else ''
+        is_sig = stats.get('is_significant', False) if stats else False
+        
+        # Correlation description
+        if abs(r) < 0.1:
+            strength = "Negligible"
+        elif abs(r) < 0.3:
+            strength = "Weak"
+        elif abs(r) < 0.5:
+            strength = "Moderate"
+        elif abs(r) < 0.7:
+            strength = "Strong"
+        else:
+            strength = "Very Strong"
+        
+        direction = "Positive" if r > 0 else "Negative"
+        
+        # Stats cards - refined styling
+        label_style = {'fontSize': '10px', 'color': '#64748B', 'textTransform': 'uppercase', 'letterSpacing': '0.8px', 'fontWeight': '700', 'marginBottom': '6px'}
+        value_style = {'fontSize': '15px', 'fontWeight': '600', 'color': '#1E293B', 'fontFamily': 'Space Mono, monospace'}
+        card_style = {'padding': '12px 14px', 'background': '#FFFFFF', 'borderRadius': '8px', 'border': '1px solid #E2E8F0', 'minWidth': '0'}
+        
+        # Create significance badge without asterisks
+        sig_badge = html.Span("Sig.", style={
+            'fontSize': '9px',
+            'fontWeight': '700',
+            'color': '#FFFFFF',
+            'background': 'linear-gradient(135deg, #059669 0%, #10B981 100%)',
+            'padding': '3px 8px',
+            'borderRadius': '4px',
+            'marginLeft': '8px',
+            'verticalAlign': 'middle',
+            'letterSpacing': '0.5px'
+        }) if is_sig else None
+        
+        stats_cards = html.Div([
+            html.Div([
+                # Correlation card
+                html.Div([
+                    html.Div("Correlation (r)", className="stat-label", style=label_style),
+                    html.Div([
+                        html.Span(f"{r:.3f}", style={**value_style, 'color': '#10B981' if r > 0 else '#EF4444'}),
+                        sig_badge
+                    ] if sig_badge else [
+                        html.Span(f"{r:.3f}", style={**value_style, 'color': '#10B981' if r > 0 else '#EF4444'})
+                    ], className="stat-value", style={'display': 'flex', 'alignItems': 'center'})
+                ], className="stat-card", style=card_style),
+                
+                # R-squared card
+                html.Div([
+                    html.Div("R-Squared (R²)", className="stat-label", style=label_style),
+                    html.Div(f"{r_sq:.3f}", className="stat-value", style=value_style)
+                ], className="stat-card", style=card_style),
+                
+                # Sample size card
+                html.Div([
+                    html.Div("Sample Size", className="stat-label", style=label_style),
+                    html.Div(f"n = {n}", className="stat-value", style=value_style)
+                ], className="stat-card", style=card_style),
+                
+                # Significance card
+                html.Div([
+                    html.Div("P-Value", className="stat-label", style=label_style),
+                    html.Div(
+                        f"p < 0.05" if is_sig else f"p = {p:.3f}",
+                        className="stat-value",
+                        style={**value_style, 'fontSize': '14px', 'color': '#10B981' if is_sig else '#64748B'}
+                    )
+                ], className="stat-card", style=card_style)
+            ], className="stats-row"),
+            
+            # Description
+            html.Div([
+                html.Span(f"{strength} {direction} Correlation", style={
+                    'fontSize': '13px',
+                    'fontWeight': '600',
+                    'color': '#1E293B'
+                }),
+                html.Span(f" — {r_sq * 100:.1f}% of variance in {outcome['short_label'].lower()} is explained by {factor['short_label'].lower()}.", style={
+                    'fontSize': '12px',
+                    'color': '#64748B'
+                })
+            ], className="correlation-description", style={
+                'padding': '12px 14px',
+                'background': '#F8F7F4',
+                'borderRadius': '8px',
+                'borderLeft': f'4px solid {factor["color"]}'
             })
-        ], className="correlation-description", style={
-            'padding': '12px 14px',
-            'background': '#F8F7F4',
-            'borderRadius': '8px',
-            'borderLeft': f'4px solid {factor["color"]}'
-        })
-    ])
+        ])
+        
+        return fig, stats_cards
     
-    return fig, stats_cards
+    except Exception as e:
+        # Return empty figure and error message if something fails
+        import traceback
+        print(f"Error in update_scatter callback: {e}")
+        print(traceback.format_exc())
+        
+        empty_fig = go.Figure()
+        empty_fig.update_layout(
+            annotations=[dict(
+                text=f"Error loading data",
+                xref="paper", yref="paper",
+                x=0.5, y=0.5, showarrow=False,
+                font=dict(size=14, color='#64748B')
+            )],
+            plot_bgcolor='#FAFAF8',
+            paper_bgcolor='#FFFFFF'
+        )
+        error_card = html.Div("Unable to load correlation statistics", style={
+            'padding': '20px',
+            'color': '#EF4444',
+            'textAlign': 'center'
+        })
+        return empty_fig, error_card
 
 # ============================================================================
 # RUN SERVER

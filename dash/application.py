@@ -1793,7 +1793,7 @@ def update_map(factor_key, selected_column):
     factor_stats = [s for s in stats if s['factor'] == factor_key]
     
     quick_stats = []
-    for s in factor_stats[:3]:
+    for s in factor_stats[:4]:
         r = s['r']
         abs_r = abs(r)
         

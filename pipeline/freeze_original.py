@@ -4,7 +4,7 @@ One-off helper: freeze the January 2026 dashboard into a page that needs no serv
 The original was a Dash app, which only works while a Python server is running.
 This script asks the running app for every view it can show (4 factors, their
 "view by" choices, and 4 outcomes), saves the answers, and writes
-docs/original/index.html, which replays them with a few lines of script.
+archive/2026-01/saved-copy/index.html, which replays them with a few lines of script.
 
 What is kept exactly: the layout, the styles, the text, every number and every
 chart, as the app produced them.
@@ -33,7 +33,7 @@ import requests
 ROOT = Path(__file__).resolve().parents[1]
 APP = "http://127.0.0.1:8097"
 OLD = ROOT / "archive" / "2026-01" / "dash"
-OUT = ROOT / "docs" / "original"
+OUT = ROOT / "archive" / "2026-01" / "saved-copy"       # kept in the repo, not part of the live site
 
 UNITLESS = {"opacity", "zIndex", "flex", "flexGrow", "flexShrink", "fontWeight", "lineHeight", "order"}
 
@@ -138,7 +138,7 @@ def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     import dash
     shutil.copy(Path(dash.__file__).parent / "dcc" / "plotly.min.js", OUT / "plotly.min.js")     # the chart library that shipped with the app
-    # docs/original/bootstrap.min.css is Bootstrap 5.3.1 (MIT license), the style file the app loaded from a CDN. It is kept
+    # bootstrap.min.css in that folder is Bootstrap 5.3.1 (MIT license), the style file the app loaded from a CDN. It is kept
     # beside the page so the archived copy needs nothing from the old server or from anyone else's.
     styles = (OLD / "assets" / "styles.css").read_text(encoding="utf-8")
     page = (ROOT / "pipeline" / "freeze_template.html").read_text(encoding="utf-8")

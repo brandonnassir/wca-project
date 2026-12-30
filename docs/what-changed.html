@@ -4,47 +4,48 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>What changed in the rebuild</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230F2942'/%3E%3Ccircle cx='9' cy='22' r='3' fill='%232DD4BF'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%232DD4BF'/%3E%3Ccircle cx='23' cy='10' r='3' fill='%232DD4BF'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2310382c'/%3E%3Ccircle cx='9' cy='22' r='3.2' fill='%23ee6638'/%3E%3Ccircle cx='16' cy='16' r='3.2' fill='%23ee6638'/%3E%3Ccircle cx='23' cy='10' r='3.2' fill='%23ee6638'/%3E%3C/svg%3E">
 <meta name="description" content="What the December 2026 rebuild of the Income and schools dashboard changed, and why.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#10382c">
+<link rel="preload" href="fonts/rubik.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-/* Layout idea: one reading column on the dashboard's navy and white, with each change as a before-and-after pair. */
-:root { color-scheme: light; --navy: #0F2942; --teal: #2DD4BF; --ink: #1E293B; --ink-2: #475569; --line: #E2E8F0; --paper: #F4F5F7; --warm: #F8F7F4;
-  --display: "Fraunces", Georgia, serif; --text: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif; }
+/* Layout idea: one reading column in the dashboard's dark green, with each change as a before-and-after pair on a tile. */
+@font-face { font-family: Rubik; src: url(fonts/rubik.woff2) format("woff2"); font-weight: 300 900; font-display: swap; }
+:root { color-scheme: dark; --page: #10382c; --tile: #1d5443; --dark: #0b2a20; --grid: #23493b; --white: #f1f6f2; --soft: #c3d6ca; --orange: #ff7a4d; --peach: #ffb59b; }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 var(--text); }
-header { background: var(--navy); color: #fff; padding: 44px 0 36px; }
-.col { max-width: 780px; margin: 0 auto; padding: 0 22px; }
-header a { color: var(--teal); font-weight: 600; font-size: 15px; }
-h1 { font: 700 clamp(30px, 5vw, 42px)/1.15 var(--display); margin: 14px 0 12px; text-wrap: balance; }
-header p { color: rgba(255,255,255,.85); max-width: 60ch; margin: 0; }
-main { padding: 12px 0 56px; }
-h2 { font: 700 26px/1.25 var(--display); margin: 44px 0 10px; text-wrap: balance; }
-p { margin: 0 0 14px; max-width: 68ch; }
-a { color: var(--navy); font-weight: 600; }
-figure { margin: 22px 0; display: grid; gap: 14px; grid-template-columns: 1fr 1fr; }
-figure div { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 10px; }
-figure img { display: block; width: 100%; height: auto; border-radius: 6px; }
-figure span { display: block; font-size: 14px; color: var(--ink-2); margin-top: 8px; }
-.change { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 20px 22px; margin: 14px 0; }
-.change h3 { font: 700 18px/1.3 var(--text); margin: 0 0 12px; }
-.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
-.pair div { font-size: 15.5px; color: var(--ink-2); }
-.pair b { display: block; color: var(--ink); font-size: 14px; margin-bottom: 4px; }
-.pair div + div { border-left: 3px solid var(--teal); padding-left: 16px; }
-.tablewrap { overflow-x: auto; background: #fff; border: 1px solid var(--line); border-radius: 12px; margin: 16px 0; }
-table { border-collapse: collapse; width: 100%; font-size: 15px; }
-th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); }
-th { background: var(--warm); font-weight: 700; }
+body { margin: 0; background: var(--page); color: var(--white); font: 400 17px/1.6 Rubik, "Trebuchet MS", Arial, sans-serif; }
+.col { max-width: 880px; margin: 0 auto; padding: 0 22px; }
+a { color: var(--peach); text-underline-offset: 4px; }
+a:hover { color: var(--white); }
+header { padding: 14px 0 6px; }
+header a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; }
+h1 { margin: 8px 0 12px; font-size: clamp(32px, 5vw, 50px); font-weight: 800; line-height: 1.08; letter-spacing: -0.02em; text-wrap: balance; }
+header p { max-width: 60ch; margin: 0; color: var(--soft); font-size: 19px; line-height: 1.5; }
+main { padding: 8px 0 64px; }
+h2 { margin: 52px 0 12px; font-size: clamp(25px, 3vw, 32px); font-weight: 800; line-height: 1.1; letter-spacing: -0.015em; text-wrap: balance; }
+p { max-width: 68ch; margin: 0 0 14px; }
+figure { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 26px 0; }
+figure div { padding: 10px 10px 12px; border-radius: 16px; background: var(--dark); }
+figure img { display: block; width: 100%; height: auto; border-radius: 9px; }
+figure span { display: block; margin-top: 9px; padding: 0 4px; color: var(--soft); font-size: 15px; }
+.change { margin: 16px 0 23px; padding: 20px 22px 22px; border-radius: 16px; background: var(--tile); box-shadow: 0 7px 0 var(--dark); }
+.change h3 { margin: 0 0 12px; font-size: 19px; font-weight: 700; line-height: 1.25; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.pair div { color: #dbe8df; font-size: 16px; line-height: 1.5; }
+.pair b { display: block; margin-bottom: 4px; color: var(--soft); font-size: 14px; font-weight: 500; }
+.pair div + div { padding-left: 18px; border-left: 3px solid var(--orange); }
+.pair div + div b { color: var(--white); font-weight: 700; }
+.tablewrap { margin: 16px 0; overflow-x: auto; border-radius: 16px; background: var(--dark); }
+table { width: 100%; border-collapse: collapse; font-size: 16px; }
+th, td { padding: 10px 16px; border-bottom: 1px solid var(--grid); text-align: left; }
+th { color: var(--soft); font-size: 14px; font-weight: 500; }
 td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 tr:last-child td { border-bottom: 0; }
-td small { color: var(--ink-2); }
-ul { padding-left: 20px; max-width: 68ch; margin: 0 0 14px; }
+td small { color: var(--soft); }
+ul { max-width: 68ch; margin: 0 0 14px; padding-left: 20px; }
 li { margin-bottom: 8px; }
-:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
-@media (max-width: 640px) { figure, .pair { grid-template-columns: 1fr; } .pair div + div { border-left: 0; padding-left: 0; border-top: 3px solid var(--teal); padding-top: 12px; } }
+:focus-visible { outline: 3px solid var(--white); outline-offset: 3px; }
+@media (max-width: 640px) { figure, .pair { grid-template-columns: 1fr; } .pair div + div { padding: 12px 0 0; border-left: 0; border-top: 3px solid var(--orange); } }
 </style>
 </head>
 <body>
@@ -56,8 +57,8 @@ li { margin-bottom: 8px; }
 <main><div class="col">
 
 <figure>
-  <div><img src="images/original.webp" alt="The January 2026 dashboard: a map of towns shaded by income beside a chart of grade 3 scores" width="1440" height="900"><span>January 2026. <a href="original/index.html">Open the archived original</a></span></div>
-  <div><img src="images/rebuilt.webp" alt="The rebuilt dashboard: a map of school districts shaded by income beside a chart of grade 3 scores" width="1440" height="900"><span>December 2026. <a href="index.html">Open the current version</a></span></div>
+  <div><img src="images/original.webp" alt="The January 2026 dashboard: a map of towns shaded by income beside a chart of grade 3 scores" width="1440" height="900"><span>January 2026, the first version</span></div>
+  <div><img src="images/rebuilt.webp" alt="The rebuilt dashboard, in dark green: a map of school districts shaded by income beside a chart of grade 3 scores, with the controls on top" width="1440" height="900"><span>December 2026. <a href="index.html">Open the current version</a></span></div>
 </figure>
 
 <p>The question is the same: how do family income, child poverty, school spending and reported domestic violence line up with school results across Westchester? The main answer held up. Income and school results move together. Several other things on the page did not hold up, and those are below.</p>
@@ -91,7 +92,7 @@ li { margin-bottom: 8px; }
 
 <section class="change"><h3>The findings are written from the results</h3><div class="pair">
   <div><b>Before</b>The four &ldquo;key insights&rdquo; were typed in by hand and never changed when the data did. One said domestic violence went with lower results. Only one of four results showed that, and only because of Mount Vernon. Remove that one city and the link dropped from &minus;0.45 to 0.01.</div>
-  <div><b>Now</b>The findings are assembled from the numbers each time the page is built. Every clear link is also re-tested with each district left out in turn, and the page says when a link depends on a single district.</div>
+  <div><b>Now</b>The findings are assembled from the numbers each time the page is built. Every clear link is also re-tested with each district left out in turn, and the page says when a link leans on a single district.</div>
 </div></section>
 
 <section class="change"><h3>Views by race and ethnicity cover both sides</h3><div class="pair">
@@ -126,10 +127,13 @@ li { margin-bottom: 8px; }
 <h2>The page</h2>
 <ul>
   <li><b>It no longer needs a server.</b> The first version ran on a rented Amazon server. The rebuild is a single web page, so it costs nothing to keep online.</li>
-  <li><b>It loads faster.</b> Each click used to download 5.2 MB of map outlines. The whole page is now about 180 KB.</li>
+  <li><b>It loads faster.</b> Each click used to download 5.2 MB of map outlines. The whole page is now about 210 KB.</li>
   <li><b>The map does not depend on an outside service.</b> The old map&rsquo;s background came from a provider that began requiring a key in 2026, which stamped &ldquo;API key required&rdquo; across it.</li>
-  <li><b>You can look up one district</b> and see where it stands among the 40 on all eight measures.</li>
-  <li><b>It works on a phone</b>, and every chart has a table behind it.</li>
+  <li><b>The map and the chart work together.</b> Point at a district on one and it lights up on the other. Click to pin it and see where it stands among the 40 on all eight measures.</li>
+  <li><b>You can test a link yourself.</b> Leave any district out and the page works the link out again on the spot.</li>
+  <li><b>A guided tour</b> walks through the main findings, pressing the same controls a visitor can.</li>
+  <li><b>It works on a phone</b>, and the chart has a table behind it.</li>
+  <li><b>It looks different.</b> It now matches the portfolio it lives on.</li>
   <li><b>Anyone can rebuild it.</b> One script turns the public source files into the page, and every rule that hides a figure is written down in one place.</li>
 </ul>
 

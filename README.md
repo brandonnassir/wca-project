@@ -1,19 +1,20 @@
 # Income and schools in Westchester
 
-A dashboard that sets four facts about each of Westchester County's 40 school districts (household income, child poverty, reported domestic violence, spending per student) beside four school results (grade 3 English, graduation, suspensions, AP exam scores).
+An interactive dashboard that sets four facts about each of Westchester County's 40 school districts (household income, child poverty, reported domestic violence, spending per student) beside four school results (grade 3 English, graduation, suspensions, AP exam scores).
+
+The map and the chart are linked: point at a district on one and it lights up on the other. Click to pin a district, or to leave it out and watch the link recalculate. A guided tour walks through the main findings.
 
 - **Dashboard:** https://brandonnassir.github.io/income-and-schools/
 - **What changed in the rebuild, and why:** https://brandonnassir.github.io/income-and-schools/what-changed.html
-- **The original January 2026 version, archived:** https://brandonnassir.github.io/income-and-schools/original/
 - **Its page on the portfolio:** https://brandonnassir.github.io/projects/income-and-schools.html
 
-The first version was a Python (Dash) app on a rented server, built in January 2026. It was rebuilt in December 2026 as a single web page with newer data, school districts in place of towns, and corrected figures. The original code is in `archive/2026-01` and under the tag `v1.0-original`.
+The first version was a Python (Dash) app on a rented server, built in January 2026. It was rebuilt in December 2026 as a single web page with newer data, school districts in place of towns, and corrected figures. The original code is in `archive/2026-01` and under the tag `v1.0-original`. `archive/2026-01/saved-copy` holds a working copy of the original dashboard as plain files: download the folder and open its `index.html`. It is not part of the live site.
 
 ## Where things are
 
 | Folder | What it holds |
 | --- | --- |
-| `docs/` | The finished site: plain files that need no server. `index.html` is the dashboard, `what-changed.html` the write-up, `original/` the archived first version. The live copy is this folder, copied into the `income-and-schools` folder of the portfolio repo (`brandonnassir/brandonnassir.github.io`). |
+| `docs/` | The finished site: plain files that need no server. `index.html` is the dashboard and `what-changed.html` the write-up. `fonts/rubik.woff2` is the Rubik typeface (SIL Open Font License). The live copy is this folder, copied into the `income-and-schools` folder of the portfolio repo (`brandonnassir/brandonnassir.github.io`). |
 | `pipeline/` | The scripts and templates that build the site. |
 | `data/raw/` | Small extracts of the public source files, Westchester rows only. `data/raw/README.md` says where each came from. |
 | `data/processed/` | What the build produces: one row per district, every link, and the data the page reads. |
@@ -31,6 +32,8 @@ python -m pytest tests
 ```
 
 `build.py` writes `docs/index.html`, `docs/what-changed.html` and the files in `data/processed`. The page is one file with its data inside it, so it opens straight from disk.
+
+The page works out each link again in the browser when a district is left out. One test runs that JavaScript with Node.js and compares it with scipy. Without Node.js installed, that test is skipped.
 
 To change how the page looks or reads, edit `pipeline/template.html` and run `build.py` again. Do not edit `docs/index.html` by hand: the next build replaces it.
 

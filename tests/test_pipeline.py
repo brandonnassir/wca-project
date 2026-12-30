@@ -10,6 +10,8 @@ import csv
 import json
 import math
 import re
+import shutil
+import subprocess
 import sys
 from pathlib import Path
 
@@ -150,3 +152,56 @@ def test_page_was_built_with_the_data():
 def test_what_changed_page_has_no_blanks():
     page = (ROOT / "docs" / "what-changed.html").read_text(encoding="utf-8")
     assert "{{" not in page
+
+
+def test_the_pages_own_statistics_agree_with_scipy(data):
+    """The page recalculates a link when a district is left out. Its arithmetic, written in JavaScript, has to match scipy's."""
+    node = shutil.which("node")
+    if node is None:
+        pytest.skip("needs Node.js to run the page's own code")
+    from scipy import stats
+    page = (ROOT / "pipeline" / "template.html").read_text(encoding="utf-8")
+    code = page[page.index("function lgamma(x)"):page.index("function usable(")]
+    cases = []
+    for key, link in data["links"].items():
+        if "r" not in link:
+            continue
+        f, o, g = key.split("|")
+        fg = g if build.FACTORS[f]["by_group"] else "all"
+        og = g if build.OUTCOMES[o]["by_group"] else "all"
+        pairs = [(d["m"][f][fg]["v"], d["m"][o][og]["v"]) for d in data["districts"]]
+        pairs = [[x, y] for x, y in pairs if x is not None and y is not None]
+        cases.append(pairs)
+        cases.append(pairs[1:])              # and with one district left out
+        cases.append(pairs[:-3])             # and with three
+    script = (f"const ALPHA = {build.RULES['significance_level']};\n{code}\n"
+              "const cases = JSON.parse(require('fs').readFileSync(0, 'utf8'));\n"
+              "console.log(JSON.stringify(cases.map(c => corr(c))));")
+    answers = json.loads(subprocess.run([node, "-e", script], input=json.dumps(cases), capture_output=True, text=True, check=True).stdout)
+    assert len(answers) == len(cases) > 100
+    for pairs, got in zip(cases, answers):
+        x, y = np.array(pairs).T
+        r, p = stats.pearsonr(x, y)
+        fit = stats.linregress(x, y)
+        assert got["r"] == pytest.approx(r, abs=1e-9)
+        assert got["p"] == pytest.approx(p, rel=1e-4, abs=1e-12)
+        assert got["slope"] == pytest.approx(fit.slope, rel=1e-9)
+        assert got["intercept"] == pytest.approx(fit.intercept, rel=1e-7, abs=1e-9)
+        assert got["clear"] == (p < build.RULES["significance_level"])
+
+
+def test_the_site_stands_alone():
+    """Nothing on the live pages is fetched from another server, and nothing points at the old one."""
+    for name in ("index.html", "what-changed.html"):
+        page = (ROOT / "docs" / name).read_text(encoding="utf-8")
+        loaded = re.findall(r'<(?:script|link|img|iframe|source)[^>]+(?:src|href)="(https?://[^"]+)"', page)
+        assert loaded == [], f"{name} loads {loaded}"
+        assert "elasticbeanstalk" not in page and "amazonaws" not in page
+        for target in re.findall(r'(?:href|src)="([^"#:]+)"', page):          # every relative link has a file behind it
+            assert (ROOT / "docs" / target).is_file(), f"{name} points to {target}, which is missing"
+
+
+def test_the_original_is_kept_but_not_online():
+    assert not (ROOT / "docs" / "original").exists()
+    assert (ROOT / "archive" / "2026-01" / "saved-copy" / "index.html").is_file()
+    assert (ROOT / "archive" / "2026-01" / "dash" / "application.py").is_file()

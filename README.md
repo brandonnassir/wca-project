@@ -8,7 +8,7 @@ The map and the chart are linked: point at a district on one and it lights up on
 - **What changed in the rebuild, and why:** https://brandonnassir.github.io/income-and-schools/what-changed.html
 - **Its page on the portfolio:** https://brandonnassir.github.io/projects/income-and-schools.html
 
-The first version was a Python (Dash) app on a rented server, built in January 2026. It was rebuilt in December 2026 as a single web page with newer data, school districts in place of towns, and corrected figures. The original code is in `archive/2026-01` and under the tag `v1.0-original`. `archive/2026-01/saved-copy` holds a working copy of the original dashboard as plain files: download the folder and open its `index.html`. It is not part of the live site.
+The first version was a Python (Dash) app on a rented server, built in January 2026. It was rebuilt in December 2026 as a single web page with newer data, school districts in place of towns, and corrected figures. The original code is in `archive/2026-01` and on the branch `saved-2026-12-21`, which stops at the last commit of the original. `archive/2026-01/saved-copy` holds a working copy of the original dashboard as plain files: download the folder and open its `index.html`. It is not part of the live site.
 
 ## Where things are
 

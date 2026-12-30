@@ -93,7 +93,7 @@ select { min-height: 44px; max-width: 100%; padding: 0 40px 0 14px; border: 1.5p
 .groupnote:empty { display: none; }
 
 /* the two panels */
-.duo { display: grid; grid-template-columns: minmax(300px, .66fr) minmax(0, 1.34fr); gap: 16px; height: clamp(500px, calc(100vh - 300px), 760px); margin-top: 16px; }
+.duo { display: grid; grid-template-columns: minmax(300px, .66fr) minmax(0, 1.34fr); gap: 16px; min-height: clamp(500px, calc(100vh - 300px), 760px); margin-top: 16px; }   /* as tall as the window allows, and taller if the words under the chart need it */
 .panel { display: flex; flex-direction: column; min-width: 0; min-height: 0; padding: 16px clamp(14px, 1.6vw, 22px) 14px; border-radius: 18px; background: var(--dark); }
 .panel h2 { font-size: 19px; font-weight: 700; line-height: 1.25; letter-spacing: 0; }
 .panel .meta { margin-top: 3px; color: var(--soft); font-size: 14px; }
@@ -110,7 +110,7 @@ select { min-height: 44px; max-width: 100%; padding: 0 40px 0 14px; border: 1.5p
 .scale .steps span:first-child b { margin-left: 0; }
 .scale .nofig { display: inline-flex; align-items: center; gap: 7px; }
 
-#map, #chart { position: relative; flex: 1; min-height: 0; }
+#map, #chart { position: relative; flex: 1; min-height: 250px; }
 #map { margin-top: 10px; }
 #map svg, #chart svg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; overflow: visible; font-family: Rubik, Arial, sans-serif; }
 #map path.d { stroke: var(--dark); stroke-width: 1.5; stroke-linejoin: round; cursor: pointer; transition: fill .45s ease, opacity .3s ease; }
@@ -226,7 +226,7 @@ tbody tr:last-child td { border-bottom: 0; }
   .tour p { min-height: 0; font-size: 16px; }
   .tour .btns { justify-content: flex-start; flex-wrap: wrap; }
   body.touring .page { padding-bottom: 240px; }
-  .duo { grid-template-columns: minmax(0, 1fr); height: auto; }
+  .duo { grid-template-columns: minmax(0, 1fr); min-height: 0; }
   #map { flex: none; height: min(112vw, 600px); }
   #chart { flex: none; height: clamp(300px, 74vw, 440px); }
   .story > section { grid-template-columns: minmax(0, 1fr); }
@@ -586,7 +586,8 @@ function sizeDot(id) {
 }
 function drawChart(animate) {
   const box = $("chart"), svg = box.firstElementChild, f = F[state.f], o = O[state.o], L = liveLink(state.f, state.o, state.g);
-  const W = Math.max(280, box.clientWidth), H = Math.max(230, box.clientHeight), small = W < 440;
+  chart.w = box.clientWidth; chart.h = box.clientHeight;
+  const W = Math.max(280, chart.w), H = Math.max(230, chart.h), small = W < 440;
   const m = { l: small ? 48 : 58, r: 22, t: 12, b: 48 };
   chart.r = small ? 5.5 : 7;
   svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
@@ -863,7 +864,8 @@ function fromHash() {
 }
 
 function render(animate) {
-  drawControls(); paintMap(); drawChart(animate); drawResult(); drawBars(); drawProfile(); drawTable(); toHash();
+  drawControls(); paintMap(); drawResult(); drawBars();   // the words first: they set how much room the chart has
+  drawChart(animate); drawProfile(); drawTable(); toHash();
 }
 
 /* ---------- start ---------- */
@@ -900,8 +902,11 @@ addEventListener("keydown", e => { if (e.key === "Escape" && tour.on) endTour();
 wire($("map")); wire($("chart"));
 addEventListener("hashchange", () => { if (fromHash()) render(true); });
 addEventListener("scroll", hideTip, { passive: true });
-let resizing; addEventListener("resize", () => { clearTimeout(resizing); resizing = setTimeout(() => drawChart(false), 150); });
 render(false);
+// the chart is drawn at the size of its box, so it is drawn again whenever that box changes size
+const refit = () => { const b = $("chart"); if (Math.abs(b.clientWidth - chart.w) > 1 || Math.abs(b.clientHeight - chart.h) > 1) drawChart(false); };
+if (window.ResizeObserver) new ResizeObserver(refit).observe($("chart"));
+else { let resizing; addEventListener("resize", () => { clearTimeout(resizing); resizing = setTimeout(refit, 150); }); }
 </script>
 </body>
 </html>

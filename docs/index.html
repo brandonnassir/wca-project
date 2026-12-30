@@ -40,6 +40,8 @@ a { color: inherit; }
 <style>
 .hero { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 55%, #2A5478 100%); color: #fff; padding: 56px 0 40px; }
 .hero .place { font-size: 14px; font-weight: 600; color: var(--teal); margin-bottom: 14px; }
+.hero .home { display: inline-block; margin-bottom: 30px; font-size: 14px; font-weight: 600; color: #fff; text-underline-offset: 4px; }
+.hero .home:hover { color: var(--teal); }
 .hero h1 { font-size: clamp(30px, 4.4vw, 46px); line-height: 1.12; max-width: 19ch; }
 .hero .lede { margin-top: 18px; max-width: 62ch; font-size: 18px; color: rgba(255,255,255,.86); }
 .hero .caution { margin-top: 14px; max-width: 62ch; font-size: 15px; color: rgba(255,255,255,.7); }
@@ -56,6 +58,7 @@ a { color: inherit; }
 </style>
 <header class="hero">
   <div class="wrap">
+    <a class="home" href="https://brandonnassir.github.io/projects/income-and-schools.html">Brandon Washington&rsquo;s portfolio</a>
     <p class="place">Westchester County, New York</p>
     <h1>How income and school results line up across Westchester</h1>
     <p class="lede">Four facts about each of the county&rsquo;s 40 school districts, set beside four school results. See where they move together, and look up your own district.</p>
@@ -234,7 +237,7 @@ th button { background: none; border: 0; font-weight: 700; cursor: pointer; padd
     </div>
     <div>
       <h2>About this project</h2>
-      <p>Built by Brandon Washington in January 2026 and rebuilt in December 2026 with newer data, school districts in place of towns, and corrected figures.</p>
+      <p>Built by <a href="https://brandonnassir.github.io/projects/income-and-schools.html">Brandon Washington</a> in January 2026 and rebuilt in December 2026 with newer data, school districts in place of towns, and corrected figures.</p>
       <ul style="margin-top:8px">
         <li><a href="what-changed.html">What changed in the rebuild, and why</a></li>
         <li><a href="original/index.html">The original January 2026 version</a></li>

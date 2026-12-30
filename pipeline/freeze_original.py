@@ -138,6 +138,8 @@ def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     import dash
     shutil.copy(Path(dash.__file__).parent / "dcc" / "plotly.min.js", OUT / "plotly.min.js")     # the chart library that shipped with the app
+    # docs/original/bootstrap.min.css is Bootstrap 5.3.1 (MIT license), the style file the app loaded from a CDN. It is kept
+    # beside the page so the archived copy needs nothing from the old server or from anyone else's.
     styles = (OLD / "assets" / "styles.css").read_text(encoding="utf-8")
     page = (ROOT / "pipeline" / "freeze_template.html").read_text(encoding="utf-8")
     page = page.replace("/*__STYLES__*/", styles).replace("<!--__BODY__-->", body)

@@ -1,0 +1,13 @@
+# To rebuild the dashboard from the files in data/raw (pipeline/build.py)
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+
+# To run the checks (python -m pytest tests)
+pytest>=8
+
+# Only for refreshing the source extracts or the map (pipeline/extract_sources.py, pipeline/make_map.py)
+openpyxl>=3.1
+xlrd>=2.0
+geopandas>=1.0
+shapely>=2.1

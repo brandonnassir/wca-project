@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Income and schools in Westchester</title>
+<meta name="description" content="Compares household income, child poverty, spending and reported domestic violence with school results across Westchester County's 40 school districts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: the original's navy opening, then one white work surface per job (look up, explore), each full width. */
+:root {
+  color-scheme: light;
+  --navy: #0F2942; --navy-2: #1A3D5C; --teal: #2DD4BF;
+  --ink: #1E293B; --ink-2: #475569; --muted: #64748B;
+  --line: #E2E8F0; --line-2: #CBD5E1; --paper: #F4F5F7; --warm: #F8F7F4; --white: #FFFFFF;
+  --pick: #F59E0B;                         /* the district you selected, everywhere */
+  --hue: #2A5478; --hue-soft: #E8EEF4;     /* set by script to the current factor's color */
+  --display: "Fraunces", Georgia, "Times New Roman", serif;
+  --text: "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mono: "Space Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.55 var(--text); }
+h1, h2, h3 { font-family: var(--display); letter-spacing: -0.01em; text-wrap: balance; margin: 0; }
+p { margin: 0; }
+button, select { font: inherit; color: inherit; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; border-radius: 4px; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 0 24px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+
+<style>
+.hero { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 55%, #2A5478 100%); color: #fff; padding: 56px 0 40px; }
+.hero .place { font-size: 14px; font-weight: 600; color: var(--teal); margin-bottom: 14px; }
+.hero h1 { font-size: clamp(30px, 4.4vw, 46px); line-height: 1.12; max-width: 19ch; }
+.hero .lede { margin-top: 18px; max-width: 62ch; font-size: 18px; color: rgba(255,255,255,.86); }
+.hero .caution { margin-top: 14px; max-width: 62ch; font-size: 15px; color: rgba(255,255,255,.7); }
+.findings { background: var(--navy); padding: 8px 0 44px; }
+.findings h2 { color: #fff; font-size: 22px; padding: 28px 0 18px; }
+.cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.card { background: #fff; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 10px; border-top: 4px solid var(--teal); }
+.card h3 { font-family: var(--text); font-size: 16px; font-weight: 700; line-height: 1.3; letter-spacing: 0; }
+.card p { font-size: 14px; color: var(--ink-2); flex: 1; }
+.card button { align-self: flex-start; background: none; border: 1px solid var(--line-2); border-radius: 8px; padding: 7px 12px; font-size: 13px; font-weight: 600; color: var(--navy); cursor: pointer; }
+.card button:hover { background: var(--warm); border-color: var(--navy); }
+@media (max-width: 980px) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .cards { grid-template-columns: 1fr; } .hero { padding: 40px 0 28px; } }
+</style>
+<header class="hero">
+  <div class="wrap">
+    <p class="place">Westchester County, New York</p>
+    <h1>How income and school results line up across Westchester</h1>
+    <p class="lede">Four facts about each of the county&rsquo;s 40 school districts, set beside four school results. See where they move together, and look up your own district.</p>
+    <p class="caution">A link between two things does not prove that one causes the other. Richer districts also have less child poverty, so these patterns overlap.</p>
+  </div>
+</header>
+<section class="findings" aria-labelledby="findings-title">
+  <div class="wrap">
+    <h2 id="findings-title">What the data shows</h2>
+    <div class="cards" id="cards"></div>
+  </div>
+</section>
+
+<style>
+.band { padding: 40px 0 8px; }
+.band > .wrap > h2 { font-size: 26px; }
+.band > .wrap > .sub { color: var(--ink-2); margin-top: 6px; max-width: 70ch; }
+.panel { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 22px; margin-top: 18px; }
+.pickrow { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.pickrow label { font-weight: 600; }
+select { background: #fff; border: 1px solid var(--line-2); border-radius: 8px; padding: 9px 34px 9px 12px; min-width: 0; max-width: 100%; appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23475569' stroke-width='2'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 12px center; }
+.linkbtn { background: none; border: 0; padding: 4px 2px; color: var(--navy); font-weight: 600; text-decoration: underline; cursor: pointer; }
+#profile { margin-top: 18px; }
+#profile .empty { color: var(--ink-2); }
+#profile .who h3 { font-family: var(--display); font-size: 26px; letter-spacing: -0.01em; }
+.who p { color: var(--ink-2); font-size: 15px; margin-top: 4px; }
+.facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 40px; margin-top: 18px; }
+.facts h4 { font: 700 14px var(--text); color: var(--muted); margin: 6px 0 2px; }
+.fact { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(86px, auto) 150px; gap: 4px 14px; align-items: center; padding: 10px 0; border-top: 1px solid var(--line); }
+.fact .what { font-size: 14px; font-weight: 600; }
+.fact .what small { display: block; font-weight: 400; color: var(--muted); font-size: 12.5px; }
+.fact .val { font: 700 15px var(--mono); text-align: right; }
+.fact .val.none { font: 400 13px var(--text); color: var(--muted); text-align: left; grid-column: 2 / 4; }
+.fact .rank { grid-column: 1 / 4; font-size: 13px; color: var(--ink-2); }
+.strip { display: block; width: 150px; height: 24px; }
+.stripkey { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 14px; font-size: 13px; color: var(--ink-2); align-items: center; }
+.stripkey span { display: inline-flex; align-items: center; gap: 6px; }
+@media (max-width: 860px) { .facts { grid-template-columns: 1fr; } }
+@media (max-width: 480px) { .fact { grid-template-columns: minmax(0, 1fr) auto; } .fact .strip { grid-column: 1 / 3; width: 100%; } .fact .val.none { grid-column: 1 / 3; } .fact .rank { grid-column: 1 / 3; } }
+</style>
+<section class="band" aria-labelledby="lookup-title">
+  <div class="wrap">
+    <h2 id="lookup-title">Look up a district</h2>
+    <p class="sub">Pick a district to see its figures and where it stands among the 40. It stays highlighted on the map and chart below.</p>
+    <div class="panel">
+      <div class="pickrow">
+        <label for="district">School district</label>
+        <select id="district"><option value="">Choose a district</option></select>
+        <button class="linkbtn" id="clear" hidden>Clear</button>
+      </div>
+      <div id="profile"><p class="empty">Nothing selected yet. You can also select a district by pressing it on the map or the chart.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.controls { display: grid; gap: 16px; }
+.ctl > span, .ctl > label { display: block; font-size: 14px; font-weight: 700; margin-bottom: 8px; }
+.seg { display: flex; flex-wrap: wrap; gap: 8px; }
+.seg button { background: #fff; border: 1px solid var(--line-2); border-radius: 999px; padding: 8px 16px; font-size: 14px; font-weight: 600; color: var(--ink-2); cursor: pointer; display: inline-flex; align-items: center; gap: 8px; }
+.seg button:hover { border-color: var(--ink-2); }
+.seg button[aria-pressed="true"] { background: var(--hue); border-color: var(--hue); color: #fff; }
+.seg button .tag { font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 999px; background: var(--paper); color: var(--ink-2); }
+.seg button[aria-pressed="true"] .tag { background: rgba(255,255,255,.2); color: #fff; }
+.groupnote { font-size: 13.5px; color: var(--ink-2); margin-top: 8px; max-width: 80ch; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 18px; margin-top: 18px; align-items: start; }
+.duo .panel { margin-top: 0; }
+.panel h3 { font-family: var(--text); font-size: 17px; font-weight: 700; letter-spacing: 0; }
+.panel .meta { font-size: 13px; color: var(--muted); margin-top: 2px; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 14px 0 6px; font-size: 13px; color: var(--ink-2); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.sw { width: 14px; height: 14px; border-radius: 3px; border: 1px solid rgba(15,41,66,.18); flex: none; }
+svg { display: block; max-width: 100%; height: auto; }
+#map svg { max-height: 640px; margin: 0 auto; }
+#map path.d { stroke: #fff; stroke-width: 1.2; cursor: pointer; }
+#map path.d:hover { stroke: var(--ink); stroke-width: 2; }
+#map path.other { fill: #EEF0F3; stroke: #fff; stroke-width: 1.2; }
+#chart .dot { cursor: pointer; }
+#chart text, #map text, .strip text { font-family: var(--text); fill: var(--ink-2); }
+.hint { font-size: 13px; color: var(--muted); margin-top: 8px; }
+.result { margin-top: 14px; padding: 16px; background: var(--warm); border-radius: 10px; border-left: 4px solid var(--hue); }
+.result .badge { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 15px; }
+.bars { display: inline-flex; gap: 2px; align-items: flex-end; height: 14px; }
+.bars i { width: 4px; background: var(--line-2); border-radius: 1px; }
+.bars i.on { background: var(--hue); }
+.result p { margin-top: 6px; font-size: 15px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.chip { font: 400 12.5px var(--mono); background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 4px 9px; color: var(--ink); }
+.chip.warn { border-color: #D97706; }
+.result .fine { font-size: 13px; color: var(--ink-2); }
+details { margin-top: 14px; }
+details summary { cursor: pointer; font-weight: 600; font-size: 14.5px; color: var(--navy); }
+details .body { margin-top: 10px; font-size: 14.5px; color: var(--ink-2); max-width: 72ch; display: grid; gap: 8px; }
+.tablewrap { overflow-x: auto; margin-top: 12px; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--line); }
+th { font-weight: 700; background: var(--warm); white-space: nowrap; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+td.none { color: var(--muted); }
+tr.picked td { background: #FEF3C7; font-weight: 600; }
+th button { background: none; border: 0; font-weight: 700; cursor: pointer; padding: 0; }
+#tip { position: fixed; z-index: 10; pointer-events: none; background: #fff; border: 1px solid var(--line-2); border-radius: 8px; box-shadow: 0 6px 20px rgba(15,41,66,.16); padding: 9px 12px; font-size: 13px; max-width: 260px; display: none; }
+#tip b { display: block; font-size: 14px; margin-bottom: 2px; }
+#tip span { display: block; color: var(--ink-2); }
+@media (max-width: 900px) { .duo { grid-template-columns: 1fr; } }
+</style>
+<section class="band" id="explore" aria-labelledby="explore-title">
+  <div class="wrap">
+    <h2 id="explore-title">Explore the links</h2>
+    <p class="sub">Choose one community factor and one school result. The map shows the factor. The chart shows whether the two move together.</p>
+    <div class="panel controls">
+      <div class="ctl"><span id="f-label">Community factor</span><div class="seg" id="factors" role="group" aria-labelledby="f-label"></div></div>
+      <div class="ctl"><span id="o-label">School result</span><div class="seg" id="outcomes" role="group" aria-labelledby="o-label"></div></div>
+      <div class="ctl"><label for="group">Show figures for</label>
+        <select id="group"></select>
+        <p class="groupnote" id="groupnote"></p>
+      </div>
+    </div>
+    <div class="duo">
+      <div class="panel">
+        <h3 id="map-title"></h3>
+        <p class="meta" id="map-meta"></p>
+        <div class="legend" id="legend"></div>
+        <div id="map"></div>
+        <p class="hint">Press a district to select it.</p>
+      </div>
+      <div class="panel">
+        <h3 id="chart-title"></h3>
+        <p class="meta" id="chart-meta"></p>
+        <div id="chart"></div>
+        <div class="result" id="result" aria-live="polite"></div>
+        <details>
+          <summary>How to read this</summary>
+          <div class="body">
+            <p>Each dot is one school district. If the dots climb from left to right, the two things rise together. If they fall, one rises as the other drops. A shapeless cloud means no link.</p>
+            <p><b>r</b> measures how tightly the dots follow a straight line, from &minus;1 to 1. Here, 0.7 or more in size is called very strong, 0.5 strong, 0.3 moderate and 0.1 weak.</p>
+            <p>A link is called <b>clear</b> when a pattern that tight would turn up by chance less than 1 time in 20. With only 40 districts, one unusual district can create a pattern, so each clear link is also checked with every district left out in turn.</p>
+            <p>Every district counts the same, whether it has 250 students or 22,000.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+    <div class="panel">
+      <button class="linkbtn" id="table-toggle" aria-expanded="false" aria-controls="table-box">Show these figures as a table</button>
+      <div class="tablewrap" id="table-box" hidden></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.defs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 16px; }
+.def { background: var(--warm); border-left: 4px solid var(--teal); border-radius: 8px; padding: 14px 16px; }
+.def b { display: block; font-size: 15px; }
+.def p { font-size: 14px; color: var(--ink-2); margin-top: 4px; }
+.def small { display: block; margin-top: 6px; font-size: 12.5px; color: var(--muted); }
+.foot { background: #fff; border-top: 1px solid var(--line); margin-top: 40px; padding: 28px 0 40px; font-size: 14px; color: var(--ink-2); }
+.foot .cols { display: grid; grid-template-columns: 1.3fr 1fr; gap: 32px; }
+.foot h2 { font: 700 14px var(--text); color: var(--ink); margin-bottom: 8px; letter-spacing: 0; }
+.foot ul { margin: 0; padding-left: 18px; display: grid; gap: 4px; }
+.foot a { color: var(--navy); font-weight: 600; }
+@media (max-width: 760px) { .defs, .foot .cols { grid-template-columns: 1fr; } }
+</style>
+<section class="band" aria-labelledby="defs-title">
+  <div class="wrap">
+    <h2 id="defs-title">What each measure means</h2>
+    <div class="defs" id="defs"></div>
+  </div>
+</section>
+<footer class="foot">
+  <div class="wrap cols">
+    <div>
+      <h2>Where the figures come from</h2>
+      <ul id="sources"></ul>
+      <p style="margin-top:10px">Figures for one racial or ethnic group are left out where the group is too small in a district to measure reliably. District outlines are from Westchester County GIS.</p>
+    </div>
+    <div>
+      <h2>About this project</h2>
+      <p>Built by Brandon Washington in January 2026 and rebuilt in December 2026 with newer data, school districts in place of towns, and corrected figures.</p>
+      <ul style="margin-top:8px">
+        <li><a href="what-changed.html">What changed in the rebuild, and why</a></li>
+        <li><a href="original/">The original January 2026 version</a></li>
+        <li><a href="https://github.com/brandonnassir/wca-project">Code and data on GitHub</a></li>
+      </ul>
+      <p style="margin-top:10px" id="built"></p>
+    </div>
+  </div>
+</footer>
+<div id="tip" role="status"></div>
+
+<script>
+const DATA = /*__DATA__*/null;
+</script>
+<script>
+"use strict";
+/* ---------- setup ---------- */
+const F = DATA.factors, O = DATA.outcomes, G = DATA.groups, D = DATA.districts, LINKS = DATA.links;
+const byId = Object.fromEntries(D.map(d => [d.id, d]));
+const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const bySlug = Object.fromEntries(D.map(d => [slug(d.name), d.id]));
+const URLWORD = { income: "income", child_poverty: "poverty", domestic_violence: "violence", spending: "spending" };
+const FROMURL = Object.fromEntries(Object.entries(URLWORD).map(([k, v]) => [v, k]));
+// one hue per factor, light to dark, for the map; the fourth step colors the dots
+const RAMP = {
+  income: ["#DDE8F3", "#A9C4DE", "#6B9DC4", "#2A5478", "#0F2942"],
+  child_poverty: ["#FBE0E0", "#F4B0B0", "#E57878", "#C53F3F", "#8F1D1D"],
+  domestic_violence: ["#EAE4FB", "#CDBFF5", "#A78BFA", "#7446D6", "#47208F"],
+  spending: ["#D8F1EA", "#A3DECD", "#55BFA4", "#14917A", "#0B5A4D"],
+};
+const state = { f: "income", o: "grade3", g: "all", d: null, sort: "x", table: false };
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+/* ---------- words and numbers ---------- */
+function fmt(v, unit, cell) {
+  if (v == null) return "";
+  if (unit === "dollars") return cell && cell.topcoded ? "$250,000 or more" : "$" + Math.round(v).toLocaleString("en-US");
+  if (unit === "percent") return v.toFixed(1) + "%";
+  if (unit === "per10k") return v.toFixed(1);
+  return v.toFixed(2);
+}
+function axisFmt(v, unit) {
+  if (unit === "dollars") return "$" + Math.round(v / 1000) + "k";
+  if (unit === "percent") return (Math.abs(v) < 10 && v % 1 ? v.toFixed(1) : Math.round(v)) + "%";
+  if (unit === "score") return v.toFixed(1);
+  return String(Math.round(v));
+}
+const WHY = {
+  too_few: "Too few people in this group for a reliable figure",
+  no_high_school: "This district has no high school",
+  not_reported: "Not reported to the state for this year",
+  low_coverage: "No estimate. State or County police cover much of this district and report one countywide number",
+};
+const groupOf = (m, g) => (m.by_group ? g : "all");
+const cellOf = (d, key, g) => d.m[key][groupOf(F[key] || O[key], g)];
+function ordinal(n) { const s = ["th", "st", "nd", "rd"], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); }
+function linkFor(f, o, g) { return LINKS[f + "|" + o + "|" + g] || LINKS[f + "|" + o + "|all"]; }
+function strengthTag(L) { return !L || L.n < 8 ? "Too little data" : L.clear ? L.strength : "No clear link"; }
+
+/* ---------- findings ---------- */
+function drawCards() {
+  $("cards").innerHTML = DATA.insights.map((c, i) =>
+    `<article class="card"><h3>${esc(c.title)}</h3><p>${esc(c.text)}</p><button data-i="${i}">Show on the chart</button></article>`).join("");
+  $("cards").addEventListener("click", e => {
+    const b = e.target.closest("button"); if (!b) return;
+    const c = DATA.insights[+b.dataset.i];
+    Object.assign(state, { f: c.factor, o: c.outcome, g: "all" }); render();
+    $("explore").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+  });
+}
+
+/* ---------- look up a district ---------- */
+function strip(key, d) {
+  const m = F[key] || O[key], vals = D.map(x => x.m[key].all.v).filter(v => v != null);
+  const lo = Math.min(...vals), hi = Math.max(...vals), W = 150, x = v => 6 + (v - lo) / (hi - lo || 1) * (W - 12);
+  const mine = d.m[key].all.v, county = DATA.county.m[key].all.v;
+  let s = `<svg class="strip" viewBox="0 0 ${W} 24" role="img" aria-label="Where this district sits among all districts"><line x1="6" x2="${W - 6}" y1="14" y2="14" stroke="#CBD5E1"/>`;
+  s += vals.map(v => `<line x1="${x(v).toFixed(1)}" x2="${x(v).toFixed(1)}" y1="9" y2="19" stroke="#94A3B8" stroke-width="1"/>`).join("");
+  if (county != null && county >= lo && county <= hi) s += `<path d="M${x(county) - 4},3 h8 l-4,6z" fill="#1E293B"/>`;
+  if (mine != null) s += `<circle cx="${x(mine).toFixed(1)}" cy="14" r="6" fill="#F59E0B" stroke="#1E293B" stroke-width="1.5"/>`;
+  return s + "</svg>";
+}
+function rankText(key, d) {
+  const mine = d.m[key].all.v; if (mine == null) return "";
+  const vals = D.map(x => x.m[key].all.v).filter(v => v != null).sort((a, b) => b - a), n = vals.length;
+  const fromTop = vals.indexOf(mine) + 1, fromBottom = n - vals.lastIndexOf(mine);
+  const place = fromTop <= n / 2 ? (fromTop === 1 ? "Highest" : ordinal(fromTop) + " highest") : (fromBottom === 1 ? "Lowest" : ordinal(fromBottom) + " lowest");
+  const m = F[key] || O[key], c = DATA.county.m[key].all;
+  return `${place} of ${n}` + (c.v != null ? `. Westchester overall: ${fmt(c.v, m.unit, c)}` : "");
+}
+function factRow(key, d) {
+  const m = F[key] || O[key], c = d.m[key].all;
+  const val = c.v != null ? `<span class="val">${fmt(c.v, m.unit, c)}</span>${strip(key, d)}` : `<span class="val none">${WHY[c.why] || "No figure"}</span>`;
+  return `<div class="fact"><span class="what">${esc(m.long || m.label)}<small>${esc(m.period)}</small></span>${val}<span class="rank">${rankText(key, d)}</span></div>`;
+}
+function drawProfile() {
+  const d = byId[state.d]; $("clear").hidden = !d; $("district").value = state.d || "";
+  if (!d) { $("profile").innerHTML = `<p class="empty">Nothing selected yet. You can also select a district by pressing it on the map or the chart.</p>`; return; }
+  const live = d.lives_in.map(([n, p]) => `${esc(n)} (${p}%)`).join(", ");
+  $("profile").innerHTML = `<div class="who"><h3>${esc(d.name)}</h3><p>${esc(d.full_name)}. ${d.students.toLocaleString("en-US")} students in 2025\u201326. Its residents live in ${live}.</p></div>
+    <div class="facts"><div><h4>Community</h4>${Object.keys(F).map(k => factRow(k, d)).join("")}</div>
+    <div><h4>School results</h4>${Object.keys(O).map(k => factRow(k, d)).join("")}</div></div>
+    <div class="stripkey"><span><svg width="14" height="14"><circle cx="7" cy="7" r="5.5" fill="#F59E0B" stroke="#1E293B" stroke-width="1.5"/></svg>${esc(d.name)}</span>
+    <span><svg width="10" height="14"><line x1="5" x2="5" y1="2" y2="12" stroke="#94A3B8"/></svg>Each other district</span>
+    <span><svg width="12" height="14"><path d="M2,3 h8 l-4,6z" fill="#1E293B"/></svg>Westchester overall</span></div>`;
+}
+
+/* ---------- controls ---------- */
+function drawControls() {
+  $("factors").innerHTML = Object.entries(F).map(([k, m]) => `<button data-k="${k}" aria-pressed="${k === state.f}">${esc(m.short)}</button>`).join("");
+  $("outcomes").innerHTML = Object.entries(O).map(([k, m]) =>
+    `<button data-k="${k}" aria-pressed="${k === state.o}">${esc(m.short)}<span class="tag">${strengthTag(linkFor(state.f, k, state.g))}</span></button>`).join("");
+  $("group").innerHTML = Object.entries(G).map(([k, v]) => `<option value="${k}"${k === state.g ? " selected" : ""}>${esc(v)}</option>`).join("");
+  const f = F[state.f], o = O[state.o];
+  let note = "";
+  if (state.g !== "all") {
+    const off = [!f.by_group && f.short.toLowerCase(), !o.by_group && o.short.toLowerCase()].filter(Boolean);
+    note = off.length === 2 ? `Neither of these is reported by group, so the figures below are for everyone.`
+      : off.length ? `${off[0][0].toUpperCase() + off[0].slice(1)} is not reported by group, so that side shows everyone.`
+      : `Both sides show ${G[state.g]} residents and students only. Districts where the group is too small are left out.`;
+  }
+  $("groupnote").textContent = note;
+}
+
+/* ---------- map ---------- */
+function classes(vals, unit) {
+  const s = [...vals].sort((a, b) => a - b), distinct = new Set(s).size, k = Math.min(5, distinct);
+  if (k < 2) return [];
+  const spread = s[s.length - 1] - s[0];
+  const step = unit === "dollars" ? (spread > 100000 ? 5000 : 1000) : unit === "percent" ? (spread > 30 ? 5 : 1) : unit === "score" ? 0.1 : 1;
+  const cuts = [];
+  for (let i = 1; i < k; i++) {
+    const q = s[Math.min(s.length - 1, Math.round(i * s.length / k))];
+    const c = Math.round(q / step) * step;
+    if (c > s[0] && c <= s[s.length - 1] && !cuts.includes(c)) cuts.push(c);
+  }
+  return cuts;
+}
+function drawMap() {
+  const f = F[state.f], g = groupOf(f, state.g), M = DATA.map, ramp = RAMP[state.f];
+  const cells = D.map(d => d.m[state.f][g]), vals = cells.map(c => c.v).filter(v => v != null);
+  const cuts = classes(vals, f.unit), n = cuts.length + 1;
+  const shade = i => ramp[n <= 1 ? 3 : Math.round(i * 4 / (n - 1))];
+  const classOf = v => cuts.filter(c => v >= c).length;
+  const whose = g === "all" ? "" : `, ${G[g]} ${state.f === "child_poverty" ? "children" : "households"},`;
+  $("map-title").textContent = `${f.label}${whose} by school district`;
+  $("map-meta").textContent = `${f.period}. ${f.source}.`;
+  const edge = v => fmt(v, f.unit).replace(".0", "");
+  let lg = "";
+  for (let i = 0; i < n; i++) {
+    const text = n === 1 ? "All districts with a figure" : i === 0 ? `Under ${edge(cuts[0])}` : i === n - 1 ? `${edge(cuts[i - 1])} or more` : `${edge(cuts[i - 1])} to ${edge(cuts[i])}`;
+    lg += `<span><i class="sw" style="background:${shade(i)}"></i>${text}</span>`;
+  }
+  if (vals.length < D.length) lg += `<span><svg class="sw" width="14" height="14"><rect width="14" height="14" fill="url(#hatch)"/></svg>No figure</span>`;
+  $("legend").innerHTML = lg;
+  let s = `<svg viewBox="-6 -6 ${M.width + 12} ${M.height + 12}" role="img" aria-label="Map of ${esc(f.label)} by school district. The same figures are in the table below.">
+    <defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#F1F5F9"/><line x1="0" y1="0" x2="0" y2="6" stroke="#B6C0CE" stroke-width="2"/></pattern></defs>`;
+  for (const [key, path] of Object.entries(M.paths)) if (key.startsWith("other:")) s += `<path class="other" d="${path}"><title>${esc(key.slice(6))} (a Putnam County district)</title></path>`;
+  D.forEach((d, i) => {
+    const c = cells[i];
+    s += `<path class="d" data-id="${d.id}" d="${M.paths[d.id]}" fill="${c.v == null ? "url(#hatch)" : shade(classOf(c.v))}"/>`;
+  });
+  if (state.d) s += `<path d="${M.paths[state.d]}" fill="none" stroke="#fff" stroke-width="5" pointer-events="none"/><path d="${M.paths[state.d]}" fill="none" stroke="#F59E0B" stroke-width="3" pointer-events="none"/><path d="${M.paths[state.d]}" fill="none" stroke="#1E293B" stroke-width="1" pointer-events="none"/>`;
+  $("map").innerHTML = s + "</svg>";
+}
+
+/* ---------- chart ---------- */
+function ticks(lo, hi, want) {
+  const span = hi - lo || 1, raw = span / want, mag = Math.pow(10, Math.floor(Math.log10(raw)));
+  const step = [1, 2, 2.5, 5, 10].map(m => m * mag).find(s => span / s <= want) || mag * 10;
+  const slack = span * 0.01;                       // a value a hair past a tick does not earn a whole extra step
+  const a = Math.floor((lo + slack) / step) * step, b = Math.ceil((hi - slack) / step) * step, out = [];
+  for (let v = a; v <= b + step / 2; v += step) out.push(+v.toFixed(6));
+  return out;
+}
+function drawChart() {
+  const f = F[state.f], o = O[state.o], fg = groupOf(f, state.g), og = groupOf(o, state.g), L = linkFor(state.f, state.o, state.g);
+  const pts = D.map(d => ({ d, x: d.m[state.f][fg], y: d.m[state.o][og] })).filter(p => p.x.v != null && p.y.v != null);
+  $("chart-title").textContent = `${f.short} and ${o.noun}`;
+  $("chart-meta").textContent = `${pts.length} of ${D.length} districts have both figures.`;
+  // drawn at the width it is shown, so the labels stay readable on a phone
+  const W = Math.max(300, Math.min(600, $("chart").clientWidth || 600)), small = W < 440;
+  const H = Math.round(Math.max(300, W * 0.66)), m = { l: small ? 50 : 62, r: small ? 26 : 20, t: 14, b: 54 };
+  if (pts.length < 2) { $("chart").innerHTML = `<svg viewBox="0 0 ${W} 120" role="img" aria-label="No chart"><text x="${W / 2}" y="64" text-anchor="middle" font-size="15">Not enough districts have both figures to draw a chart.</text></svg>`; return; }
+  const xs = pts.map(p => p.x.v), ys = pts.map(p => p.y.v);
+  const xt = ticks(Math.min(...xs), Math.max(...xs), small ? 4 : 6), yt = ticks(Math.min(...ys), Math.max(...ys), 6);
+  const X = v => m.l + (v - xt[0]) / (xt[xt.length - 1] - xt[0]) * (W - m.l - m.r), Y = v => H - m.b - (v - yt[0]) / (yt[yt.length - 1] - yt[0]) * (H - m.t - m.b);
+  const color = RAMP[state.f][3];
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Chart of ${esc(f.short)} against ${esc(o.short)} for ${pts.length} districts. The same figures are in the table below.">`;
+  yt.forEach(v => { s += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="#EEF1F5"/><text x="${m.l - 8}" y="${Y(v) + 4}" text-anchor="end" font-size="12">${axisFmt(v, o.unit)}</text>`; });
+  xt.forEach(v => { s += `<line x1="${X(v)}" x2="${X(v)}" y1="${m.t}" y2="${H - m.b}" stroke="#EEF1F5"/><text x="${X(v)}" y="${H - m.b + 18}" text-anchor="middle" font-size="12">${axisFmt(v, f.unit)}</text>`; });
+  s += `<text x="${(m.l + W - m.r) / 2}" y="${H - 8}" text-anchor="middle" font-size="13" font-weight="600" style="fill:#1E293B">${esc(f.label)}</text>`;
+  s += `<text transform="translate(16 ${(m.t + H - m.b) / 2}) rotate(-90)" text-anchor="middle" font-size="${small ? 12 : 13}" font-weight="600" style="fill:#1E293B">${esc(small ? o.short : o.long)}</text>`;
+  if (L && L.clear) {                                   // a trend line only where there is a clear trend
+    const x0 = Math.min(...xs), x1 = Math.max(...xs);
+    s += `<line x1="${X(x0)}" y1="${Y(L.slope * x0 + L.intercept)}" x2="${X(x1)}" y2="${Y(L.slope * x1 + L.intercept)}" stroke="${color}" stroke-width="2" opacity=".55"/>`;
+  }
+  const rest = pts.filter(p => p.d.id !== state.d), mine = pts.find(p => p.d.id === state.d);
+  rest.forEach(p => { s += `<circle class="dot" data-id="${p.d.id}" cx="${X(p.x.v).toFixed(1)}" cy="${Y(p.y.v).toFixed(1)}" r="6" fill="${color}" fill-opacity=".85" stroke="#fff" stroke-width="2"/>`; });
+  if (mine) {
+    const cx = X(mine.x.v), cy = Y(mine.y.v), right = cx < W - 150;
+    s += `<circle class="dot" data-id="${mine.d.id}" cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="9" fill="#F59E0B" stroke="#1E293B" stroke-width="2"/>`;
+    s += `<text x="${cx + (right ? 14 : -14)}" y="${cy + 5}" text-anchor="${right ? "start" : "end"}" font-size="13" font-weight="700" style="fill:#1E293B;paint-order:stroke;stroke:#fff;stroke-width:4px">${esc(mine.d.name)}</text>`;
+  }
+  $("chart").innerHTML = s + "</svg>";
+}
+function drawResult() {
+  const f = F[state.f], o = O[state.o], L = linkFor(state.f, state.o, state.g), box = $("result");
+  const who = state.g !== "all" && (f.by_group || o.by_group) ? `<p class="fine">Figures for ${esc(G[state.g])} residents and students where reported.</p>` : "";
+  if (!L || L.n < 8 || L.r == null) {
+    box.innerHTML = `<span class="badge">Too little data</span><p>Only ${L ? L.n : 0} of ${D.length} districts have both figures, which is too few to look for a link.</p>${who}`; return;
+  }
+  const level = L.clear ? ["Weak", "Moderate", "Strong", "Very strong"].indexOf(L.strength) + 1 : 0;
+  const bars = `<span class="bars" aria-hidden="true">${[5, 8, 11, 14].map((h, i) => `<i style="height:${h}px" class="${i < level ? "on" : ""}"></i>`).join("")}</span>`;
+  let text, check = "";
+  if (L.clear) {
+    text = `Districts with higher ${f.noun} tend to have ${L.r > 0 ? "higher" : "lower"} ${o.noun}.`;
+    check = L.holds_without_any_one ? `<span class="chip">Holds with any one district left out</span>`
+      : `<span class="chip warn">Depends on ${esc(L.most_influential)}: without it, r = ${L.r_without_it.toFixed(2)}</span>`;
+  } else text = `The dots show no clear pattern. A link this weak could easily be chance.`;
+  const extra = state.f === "domestic_violence" ? `<p class="fine">These are estimates, and police departments count differently, so read this link with care.</p>` : "";
+  box.innerHTML = `<span class="badge">${bars}${L.clear ? L.strength + " link" : "No clear link"}</span><p>${text}</p>${who}${extra}
+    <div class="chips"><span class="chip">r = ${L.r.toFixed(2)}</span><span class="chip">${L.n} districts</span>${check}</div>`;
+}
+
+/* ---------- table ---------- */
+function drawTable() {
+  const box = $("table-box"); box.hidden = !state.table;
+  $("table-toggle").textContent = state.table ? "Hide the table" : "Show these figures as a table";
+  $("table-toggle").setAttribute("aria-expanded", state.table);
+  if (!state.table) return;
+  const f = F[state.f], o = O[state.o];
+  const rows = D.map(d => ({ d, x: cellOf(d, state.f, state.g), y: cellOf(d, state.o, state.g) }));
+  const key = state.sort;
+  rows.sort((a, b) => key === "name" ? a.d.name.localeCompare(b.d.name) : ((b[key].v ?? -Infinity) - (a[key].v ?? -Infinity)));
+  const td = (c, m) => c.v != null ? `<td class="num">${fmt(c.v, m.unit, c)}</td>` : `<td class="none">${WHY[c.why] || "No figure"}</td>`;
+  const group = state.g !== "all" ? `, ${G[state.g]}` : "";
+  box.innerHTML = `<table><caption class="sr">${esc(f.label)} and ${esc(o.long)} for each district</caption><thead><tr>
+    <th><button data-s="name">District</button></th>
+    <th class="num"><button data-s="x">${esc(f.short)}${f.by_group ? group : ""}</button></th>
+    <th class="num"><button data-s="y">${esc(o.short)}${o.by_group ? group : ""}</button></th></tr></thead><tbody>` +
+    rows.map(r => `<tr class="${r.d.id === state.d ? "picked" : ""}"><td>${esc(r.d.name)}</td>${td(r.x, f)}${td(r.y, o)}</tr>`).join("") + "</tbody></table>";
+}
+
+/* ---------- definitions and sources ---------- */
+function drawStatic() {
+  $("district").insertAdjacentHTML("beforeend", D.map(d => `<option value="${d.id}">${esc(d.name)}</option>`).join(""));
+  $("defs").innerHTML = Object.values({ ...F, ...O }).map(m => `<div class="def"><b>${esc(m.long || m.label)}</b><p>${esc(m.definition)}</p><small>${esc(m.period)}. ${esc(m.source)}.</small></div>`).join("");
+  const src = {};
+  Object.values({ ...F, ...O }).forEach(m => (src[m.source] = src[m.source] || []).push(`${m.noun} (${m.period})`));
+  $("sources").innerHTML = Object.entries(src).map(([s, list]) => `<li><b>${esc(s)}:</b> ${esc(list.join(", "))}</li>`).join("");
+  $("built").textContent = `Last built ${DATA.built}.`;
+}
+
+/* ---------- tooltip ---------- */
+const tip = $("tip");
+function showTip(e, id) {
+  const d = byId[id]; if (!d) return hideTip();
+  const f = F[state.f], o = O[state.o], x = cellOf(d, state.f, state.g), y = cellOf(d, state.o, state.g);
+  const line = (m, c) => `<span>${esc(m.short)}: ${c.v != null ? `<b style="display:inline;font-size:13px">${fmt(c.v, m.unit, c)}</b>` : (WHY[c.why] || "no figure").toLowerCase()}</span>`;
+  tip.innerHTML = `<b>${esc(d.name)}</b>${line(f, x)}${line(o, y)}`;
+  tip.style.display = "block";
+  const w = tip.offsetWidth, h = tip.offsetHeight;
+  tip.style.left = Math.max(8, Math.min(innerWidth - w - 8, e.clientX + 14)) + "px";
+  tip.style.top = Math.max(8, e.clientY - h - 12 < 8 ? e.clientY + 18 : e.clientY - h - 12) + "px";
+}
+function hideTip() { tip.style.display = "none"; }
+function wire(el) {
+  el.addEventListener("pointermove", e => { const t = e.target.closest("[data-id]"); t ? showTip(e, t.dataset.id) : hideTip(); });
+  el.addEventListener("pointerleave", hideTip);
+  el.addEventListener("click", e => { const t = e.target.closest("[data-id]"); if (t) { state.d = state.d === t.dataset.id ? null : t.dataset.id; hideTip(); render(); } });
+}
+
+/* ---------- state in the address, so a view can be shared ---------- */
+function toHash() {
+  const h = [URLWORD[state.f], state.o, state.g].concat(state.d ? [slug(byId[state.d].name)] : []).join("-");
+  try { if ("#" + h !== location.hash) history.replaceState(null, "", "#" + h); } catch (e) { /* some viewers do not allow it */ }
+}
+function fromHash() {
+  const p = location.hash.slice(1).split("-"); if (p.length < 3) return;
+  if (FROMURL[p[0]] && O[p[1]] && G[p[2]]) Object.assign(state, { f: FROMURL[p[0]], o: p[1], g: p[2], d: bySlug[p.slice(3).join("-")] || null });
+}
+
+function render() {
+  const ramp = RAMP[state.f];
+  document.documentElement.style.setProperty("--hue", ramp[3]);
+  drawControls(); drawProfile(); drawMap(); drawChart(); drawResult(); drawTable(); toHash();
+}
+fromHash(); drawStatic(); drawCards();
+$("factors").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { state.f = b.dataset.k; render(); } });
+$("outcomes").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { state.o = b.dataset.k; render(); } });
+$("group").addEventListener("change", e => { state.g = e.target.value; render(); });
+$("district").addEventListener("change", e => { state.d = e.target.value || null; render(); });
+$("clear").addEventListener("click", () => { state.d = null; render(); $("district").focus(); });
+$("table-toggle").addEventListener("click", () => { state.table = !state.table; drawTable(); });
+$("table-box").addEventListener("click", e => { const b = e.target.closest("button[data-s]"); if (b) { state.sort = b.dataset.s; drawTable(); } });
+wire($("map")); wire($("chart"));
+addEventListener("hashchange", () => { fromHash(); render(); });
+addEventListener("scroll", hideTip, { passive: true });
+let resizing; addEventListener("resize", () => { clearTimeout(resizing); resizing = setTimeout(drawChart, 150); });
+render();
+</script>
+</body>
+</html>

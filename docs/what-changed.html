@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What changed in the rebuild</title>
+<meta name="description" content="What the December 2026 rebuild of the Income and schools dashboard changed, and why.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: one reading column on the dashboard's navy and white, with each change as a before-and-after pair. */
+:root { color-scheme: light; --navy: #0F2942; --teal: #2DD4BF; --ink: #1E293B; --ink-2: #475569; --line: #E2E8F0; --paper: #F4F5F7; --warm: #F8F7F4;
+  --display: "Fraunces", Georgia, serif; --text: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 var(--text); }
+header { background: var(--navy); color: #fff; padding: 44px 0 36px; }
+.col { max-width: 780px; margin: 0 auto; padding: 0 22px; }
+header a { color: var(--teal); font-weight: 600; font-size: 15px; }
+h1 { font: 700 clamp(30px, 5vw, 42px)/1.15 var(--display); margin: 14px 0 12px; text-wrap: balance; }
+header p { color: rgba(255,255,255,.85); max-width: 60ch; margin: 0; }
+main { padding: 12px 0 56px; }
+h2 { font: 700 26px/1.25 var(--display); margin: 44px 0 10px; text-wrap: balance; }
+p { margin: 0 0 14px; max-width: 68ch; }
+a { color: var(--navy); font-weight: 600; }
+figure { margin: 22px 0; display: grid; gap: 14px; grid-template-columns: 1fr 1fr; }
+figure div { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 10px; }
+figure img { display: block; width: 100%; height: auto; border-radius: 6px; }
+figure span { display: block; font-size: 14px; color: var(--ink-2); margin-top: 8px; }
+.change { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 20px 22px; margin: 14px 0; }
+.change h3 { font: 700 18px/1.3 var(--text); margin: 0 0 12px; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.pair div { font-size: 15.5px; color: var(--ink-2); }
+.pair b { display: block; color: var(--ink); font-size: 14px; margin-bottom: 4px; }
+.pair div + div { border-left: 3px solid var(--teal); padding-left: 16px; }
+.tablewrap { overflow-x: auto; background: #fff; border: 1px solid var(--line); border-radius: 12px; margin: 16px 0; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+th { background: var(--warm); font-weight: 700; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+td small { color: var(--ink-2); }
+ul { padding-left: 20px; max-width: 68ch; margin: 0 0 14px; }
+li { margin-bottom: 8px; }
+:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+@media (max-width: 640px) { figure, .pair { grid-template-columns: 1fr; } .pair div + div { border-left: 0; padding-left: 0; border-top: 3px solid var(--teal); padding-top: 12px; } }
+</style>
+</head>
+<body>
+<header><div class="col">
+  <a href="./">Back to the dashboard</a>
+  <h1>What changed in the rebuild, and why</h1>
+  <p>The first version of this dashboard was built in January 2026. In December 2026 it was checked line by line against its sources, which turned up real problems, and then rebuilt. This page lists what changed.</p>
+</div></header>
+<main><div class="col">
+
+<figure>
+  <div><img src="images/original.webp" alt="The January 2026 dashboard: a map of towns shaded by income beside a chart of grade 3 scores" width="1440" height="900"><span>January 2026. <a href="original/">Open the archived original</a></span></div>
+  <div><img src="images/rebuilt.webp" alt="The rebuilt dashboard: a map of school districts shaded by income beside a chart of grade 3 scores" width="1440" height="900"><span>December 2026. <a href="./">Open the current version</a></span></div>
+</figure>
+
+<p>The question is the same: how do family income, child poverty, school spending and reported domestic violence line up with school results across Westchester? The main answer held up. Income and school results move together. Several other things on the page did not hold up, and those are below.</p>
+
+<h2>The numbers</h2>
+
+<section class="change"><h3>Towns became school districts</h3><div class="pair">
+  <div><b>Before</b>The map showed 45 towns, villages and cities. School results come by school district, so each town was matched to a district by hand. Some matches were wrong: Sleepy Hollow used only Pocantico Hills, though 97% of its residents live in the Tarrytowns district. Towns that share a district counted the same schools more than once, so 45 rows held only 38 different sets of results.</div>
+  <div><b>Now</b>The map shows the county&rsquo;s 40 school districts. The Census publishes income and poverty for school districts directly, so nothing is matched by hand and nothing is counted twice.</div>
+</div></section>
+
+<section class="change"><h3>&ldquo;Overall average&rdquo; became the real overall figure</h3><div class="pair">
+  <div><b>Before</b>For income and poverty, the overall number was the plain average of four racial and ethnic groups, however few people were in each. Mount Vernon&rsquo;s median income showed as $105,241 when the Census figure was $75,511. Harrison&rsquo;s child poverty showed as 16.5% when it was 3.6%. Income was more than 10% off in 21 of 45 places.</div>
+  <div><b>Now</b>Each overall figure is the one the Census or the state publishes for everyone in the district.</div>
+</div></section>
+
+<section class="change"><h3>A missing report is no longer read as zero</h3><div class="pair">
+  <div><b>Before</b>The state&rsquo;s file showed Mount Vernon suspending 0 students in 2021&ndash;22. It suspended 415 the year after. That one zero erased the link between child poverty and suspensions on the page, while the page&rsquo;s summary still claimed it.</div>
+  <div><b>Now</b>A zero that follows 20 or more suspensions the year before is treated as not reported. The data is also newer. Mount Vernon reported 427 suspensions for 2024&ndash;25.</div>
+</div></section>
+
+<section class="change"><h3>AP scores are counted once</h3><div class="pair">
+  <div><b>Before</b>The state&rsquo;s AP file repeats every exam under each student group it belongs to, and includes IB exams. The first version added all of it together: 260,216 exams, when 24,879 AP exams were taken in the county that year. The averages came out close anyway, but the counts were ten times too high.</div>
+  <div><b>Now</b>Only the &ldquo;all students&rdquo; rows for AP exams are used: 25,191 exams in 2024&ndash;25. Two districts with high schools, Briarcliff Manor and Yonkers, have no AP results in the state&rsquo;s file for that year and show as not reported.</div>
+</div></section>
+
+<section class="change"><h3>Domestic violence is an estimate, and says so</h3><div class="pair">
+  <div><b>Before</b>The page called it a count. It was a rate per 10,000 residents, by town, with 10 towns blank.</div>
+  <div><b>Now</b>It is labeled as a rate. Police departments report it, and their areas do not match school districts, so each district&rsquo;s figure is built from its departments&rsquo; rates, weighted by where the district&rsquo;s residents live. Districts mostly covered by State or County police get no estimate. The page also warns that departments count differently: New Rochelle reported 7 victims in 2022 and 248 in 2025.</div>
+</div></section>
+
+<section class="change"><h3>The findings are written from the results</h3><div class="pair">
+  <div><b>Before</b>The four &ldquo;key insights&rdquo; were typed in by hand and never changed when the data did. One said domestic violence went with lower results. Only one of four results showed that, and only because of Mount Vernon. Remove that one city and the link dropped from &minus;0.45 to 0.01.</div>
+  <div><b>Now</b>The findings are assembled from the numbers each time the page is built. Every clear link is also re-tested with each district left out in turn, and the page says when a link depends on a single district.</div>
+</div></section>
+
+<section class="change"><h3>Views by race and ethnicity cover both sides</h3><div class="pair">
+  <div><b>Before</b>Choosing a group changed the map but not the chart or the results.</div>
+  <div><b>Now</b>Choosing a group changes the map, the chart and the school result together. Where a group is too small in a district to measure reliably, that district is left out instead of shown with a misleading number.</div>
+</div></section>
+
+<h2>How the results compare</h2>
+<p>These are the links between each factor and each school result, measured by r, which runs from &minus;1 to 1. The two columns are not a clean before-and-after: the rebuild uses newer years, districts in place of towns, and corrected figures all at once.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Link</th><th class="n">January 2026</th><th class="n">December 2026</th></tr></thead>
+<tbody>
+<tr><td>Income and grade 3 English scores</td><td class="n">0.70</td><td class="n">0.72</td></tr>
+<tr><td>Income and graduation rates</td><td class="n">0.34</td><td class="n">0.75</td></tr>
+<tr><td>Income and suspension rates</td><td class="n">−0.49</td><td class="n">−0.66</td></tr>
+<tr><td>Income and AP exam scores</td><td class="n">0.62</td><td class="n">0.76</td></tr>
+<tr><td>Child poverty and grade 3 English scores</td><td class="n">−0.41</td><td class="n">−0.58</td></tr>
+<tr><td>Child poverty and graduation rates</td><td class="n">−0.19 <small>not clear</small></td><td class="n">−0.63</td></tr>
+<tr><td>Child poverty and suspension rates</td><td class="n">0.17 <small>not clear</small></td><td class="n">0.63</td></tr>
+<tr><td>Child poverty and AP exam scores</td><td class="n">−0.45</td><td class="n">−0.60</td></tr>
+<tr><td>Domestic violence and grade 3 English scores</td><td class="n">−0.24 <small>not clear</small></td><td class="n">−0.49</td></tr>
+<tr><td>Domestic violence and graduation rates</td><td class="n">−0.24 <small>not clear</small></td><td class="n">−0.62</td></tr>
+<tr><td>Domestic violence and suspension rates</td><td class="n">0.02 <small>not clear</small></td><td class="n">0.68</td></tr>
+<tr><td>Domestic violence and AP exam scores</td><td class="n">−0.45</td><td class="n">−0.43</td></tr>
+<tr><td>Spending per student and grade 3 English scores</td><td class="n">0.06 <small>not clear</small></td><td class="n">0.09 <small>not clear</small></td></tr>
+<tr><td>Spending per student and graduation rates</td><td class="n">−0.17 <small>not clear</small></td><td class="n">0.11 <small>not clear</small></td></tr>
+<tr><td>Spending per student and suspension rates</td><td class="n">−0.19 <small>not clear</small></td><td class="n">−0.21 <small>not clear</small></td></tr>
+<tr><td>Spending per student and AP exam scores</td><td class="n">0.05 <small>not clear</small></td><td class="n">−0.01 <small>not clear</small></td></tr>
+</tbody></table></div>
+<p>Income had a clear link with 4 of 4 results then and 4 of 4 now. Child poverty had a clear link with 2 of 4 results then and 4 of 4 now. Domestic violence had a clear link with 1 of 4 results then and 4 of 4 now. Spending per student had a clear link with 0 of 4 results then and 0 of 4 now.</p>
+
+<h2>The page</h2>
+<ul>
+  <li><b>It no longer needs a server.</b> The first version ran on a rented Amazon server. The rebuild is a single web page, so it costs nothing to keep online.</li>
+  <li><b>It loads faster.</b> Each click used to download 5.2 MB of map outlines. The whole page is now about 180 KB.</li>
+  <li><b>The map does not depend on an outside service.</b> The old map&rsquo;s background came from a provider that began requiring a key in 2026, which stamped &ldquo;API key required&rdquo; across it.</li>
+  <li><b>You can look up one district</b> and see where it stands among the 40 on all eight measures.</li>
+  <li><b>It works on a phone</b>, and every chart has a table behind it.</li>
+  <li><b>Anyone can rebuild it.</b> One script turns the public source files into the page, and every rule that hides a figure is written down in one place.</li>
+</ul>
+
+<h2>What it still cannot tell you</h2>
+<ul>
+  <li>A link between two things does not show that one causes the other. Income, child poverty and reported violence overlap heavily, and the dashboard looks at them one at a time.</li>
+  <li>There are only 40 districts, and each counts the same whether it has 250 students or 22,000.</li>
+  <li>Census figures come from a survey and carry a margin of error, which is large in small districts.</li>
+  <li>AP scores cover only students who took an exam, and districts differ in how many do.</li>
+</ul>
+
+<p style="margin-top:28px"><a href="./">Back to the dashboard</a> &nbsp; <a href="https://github.com/brandonnassir/wca-project">Code and data on GitHub</a></p>
+</div></main>
+</body>
+</html>

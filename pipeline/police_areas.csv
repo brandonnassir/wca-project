@@ -1,0 +1,46 @@
+agency,covers,fips,note
+Ardsley Vg PD,village,02506,
+Bedford Town PD,town_outside_villages,05320,Bedford has no villages so this is the whole town
+Briarcliff Manor Vg PD,village,08103,
+Bronxville Vg PD,village,08532,
+Buchanan Vg PD,village,10341,
+Croton-On-Hudson Vg PD,village,19213,
+Dobbs Ferry Vg PD,village,20698,
+Eastchester Town PD,town_outside_villages,21820,
+Elmsford Vg PD,village,24295,
+Greenburgh Town PD,town_outside_villages,30367,
+Harrison Town PD,village,32402,The town and village of Harrison are the same place
+Hastings-on-Hudson Vg PD,village,32710,
+Irvington Vg PD,village,37803,
+Larchmont Vg PD,village,41333,
+Mamaroneck Town PD,town_outside_villages,44842,
+Mamaroneck Vg PD,village,44831,
+Mount Pleasant Town PD,town_outside_villages,49011,
+Mount Vernon City PD,city,49121,
+New Castle Town PD,town_outside_villages,50078,
+New Rochelle City PD,city,50617,
+North Castle Town PD,town_outside_villages,51693,
+Ossining Vg PD,village,55530,
+Peekskill City PD,city,56979,
+Pelham Manor Vg PD,village,57023,
+Pelham Vg PD,village,57001,
+Pleasantville Vg PD,village,58728,
+Port Chester Vg PD,village,59223,
+Pound Ridge Town PD,town_outside_villages,59685,
+Rye Brook Vg PD,village,64325,
+Rye City PD,city,64309,
+Scarsdale Vg PD,village,65431,
+Sleepy Hollow Vg PD,village,67638,
+Tarrytown Vg PD,village,73176,
+Tuckahoe Vg PD,village,75583,
+White Plains City PD,city,81677,
+Yonkers City PD,city,84000,
+Yorktown Town PD,town_outside_villages,84077,
+Lewisboro Town PD,not_used,,"Part-time department that reported 0 or 1 victims a year. State Police do most of the policing in Lewisboro and report one countywide figure, so the town is treated as not covered"
+Westchester Co Dept Pub Safety,not_used,,County police. Covers Mount Kisco and other areas under contract but reports one countywide figure
+Westchester County State Police,not_used,,"State Police. Covers Cortlandt, Somers, North Salem, Lewisboro and others but reports one countywide figure"
+SUNY Police - Purchase,not_used,,Campus police
+NYC DEPP - Eastview PCT,not_used,,New York City reservoir police
+NYC-DEPP - Hillview PCT,not_used,,New York City reservoir police
+Westchester County Park PD,not_used,,Parks police
+Ossining Vg PD,town_outside_villages,55541,The village department has policed the unincorporated town under contract since 2015

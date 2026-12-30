@@ -1,0 +1,60 @@
+# Income and schools in Westchester
+
+A dashboard that sets four facts about each of Westchester County's 40 school districts (household income, child poverty, reported domestic violence, spending per student) beside four school results (grade 3 English, graduation, suspensions, AP exam scores).
+
+- **Dashboard:** https://brandonnassir.github.io/wca-project/
+- **What changed in the rebuild, and why:** https://brandonnassir.github.io/wca-project/what-changed.html
+- **The original January 2026 version, archived:** https://brandonnassir.github.io/wca-project/original/
+
+The first version was a Python (Dash) app on a rented server, built in January 2026. It was rebuilt in December 2026 as a single web page with newer data, school districts in place of towns, and corrected figures. The original code is in `archive/2026-01` and under the tag `v1.0-original`.
+
+## Where things are
+
+| Folder | What it holds |
+| --- | --- |
+| `docs/` | The finished site. GitHub Pages serves this folder. `index.html` is the dashboard, `what-changed.html` the write-up, `original/` the archived first version. |
+| `pipeline/` | The scripts and templates that build the site. |
+| `data/raw/` | Small extracts of the public source files, Westchester rows only. `data/raw/README.md` says where each came from. |
+| `data/processed/` | What the build produces: one row per district, every link, and the data the page reads. |
+| `tests/` | Checks that recompute the numbers a second way from `data/raw`. |
+| `archive/2026-01/` | The January 2026 project, unchanged. |
+
+## Rebuild the dashboard
+
+Nothing needs downloading. The extracts in `data/raw` are enough.
+
+```
+pip install pandas numpy scipy pytest
+python pipeline/build.py
+python -m pytest tests
+```
+
+`build.py` writes `docs/index.html`, `docs/what-changed.html` and the files in `data/processed`. The page is one file with its data inside it, so it opens straight from disk.
+
+To change how the page looks or reads, edit `pipeline/template.html` and run `build.py` again. Do not edit `docs/index.html` by hand: the next build replaces it.
+
+## Update the data for a new year
+
+1. Change the addresses and year filters at the top of `pipeline/extract_sources.py` to the new files. The state lists them at https://data.nysed.gov/downloads.php.
+2. Download the new domestic violence workbook by hand into `data/raw/dcjs/` (steps in `data/raw/README.md`).
+3. Install [mdbtools](https://github.com/mdbtools/mdbtools) (`brew install mdbtools`), then run `python pipeline/extract_sources.py --download`. It fetches about 2 GB into `downloads/`, which is not saved to GitHub.
+4. Update the years in the `FACTORS` and `OUTCOMES` blocks of `pipeline/build.py`, run `build.py`, then run the tests.
+
+## The rules that decide what is shown
+
+They are all in the `RULES` block at the top of `pipeline/build.py`, each with its reason. In short:
+
+- A figure for one racial or ethnic group is left out where the group is too small in that district to measure reliably.
+- A district that reports zero suspensions right after reporting 20 or more is treated as not reported.
+- A district gets a domestic violence estimate only when police departments that publish their own numbers cover at least 75% of its residents.
+- A link is called clear when a pattern that tight would turn up by chance less than 1 time in 20. Each clear link is also re-tested with every district left out in turn.
+
+`pipeline/districts.csv` matches each district's state code to its Census code. `pipeline/police_areas.csv` says which town, village or city each police department covers.
+
+## What it cannot tell you
+
+- A link between two things does not show that one causes the other. Income, child poverty and reported violence overlap heavily.
+- There are only 40 districts, and each counts the same whatever its size.
+- Census figures come from a survey and carry a margin of error, which is large in small districts. Medians above $250,000 are reported as $250,001.
+- AP scores cover only students who took an exam. Two districts have no AP results in the state's 2024-25 file.
+- Domestic violence figures depend on what each police department reports, which varies a lot from one department and year to the next.

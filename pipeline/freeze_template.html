@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Education Outcomes Project, original January 2026 version</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Space+Mono:wght@400;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&display=swap">
+<style>
+/* ---- the original app's stylesheet, unchanged ---- */
+/*__STYLES__*/
+</style>
+<style>
+/* ---- added for the archive: the banner and the stand-in dropdown ---- */
+.archive-note { background: #FEF3C7; color: #1E293B; border-bottom: 2px solid #D97706; padding: 12px 20px; font: 15px/1.5 "DM Sans", system-ui, sans-serif; }
+.archive-note div { max-width: 1600px; margin: 0 auto; }
+.archive-note a { color: #0F2942; font-weight: 600; }
+.frozen-select { width: 100%; font-size: 12px; color: #212529; padding: 7px 10px; border: 1px solid #DEE2E6; border-radius: 6px; background: #fff; }
+</style>
+</head>
+<body>
+<div class="archive-note" role="note"><div>
+  <b>Archived.</b> This is the dashboard as it stood in January 2026, kept as a record of the original work. Several of its figures were later found to be wrong.
+  <a href="../">See the current version</a> or <a href="../what-changed.html">read what changed</a>.
+</div></div>
+<div id="react-entry-point"><!--__BODY__--></div>
+
+<script src="plotly.min.js"></script>
+<script>
+const SNAP = /*__SNAPSHOT__*/null;
+</script>
+<script>
+"use strict";
+// The original app asked a server for each view. Here every view is already saved in SNAP.
+const view = { factor: "median_income", column: SNAP.factors.median_income.default, outcome: "grade3_performance" };
+const $ = id => document.getElementById(id);
+const TAB = { "tab-median-income": "median_income", "tab-children-poverty": "children_poverty", "tab-domestic-violence": "domestic_violence", "tab-per-student-spending": "per_student_spending" };
+const tabStyle = color => `padding:12px 18px;border:none;border-bottom:3px solid ${color || "transparent"};font-weight:${color ? 600 : 500};font-size:13px;background-color:transparent;color:${color || "#64748B"};cursor:pointer;white-space:nowrap`;
+
+function plot(holderId, figure, config) {
+  const target = $(holderId).querySelector(".js-plotly-plot");
+  Plotly.react(target, figure.data, figure.layout, Object.assign({ responsive: true }, config));
+}
+function show() {
+  const map = SNAP.maps[view.factor + "|" + view.column], chart = SNAP.charts[view.factor + "|" + view.outcome];
+  for (const [id, key] of Object.entries(TAB)) $(id).style.cssText = tabStyle(key === view.factor ? SNAP.tab_colors[key] : null);
+  $("column-selector").innerHTML = SNAP.factors[view.factor].columns.map(c => `<option value="${c.value}"${c.value === view.column ? " selected" : ""}>${c.label}</option>`).join("");
+  $("map-title").textContent = map.title;
+  $("legend-container").innerHTML = map.legend;
+  $("quick-stats").innerHTML = map.quick;
+  $("insight-card").innerHTML = map.insight;
+  $("stats-cards").innerHTML = chart.cards;
+  document.querySelectorAll('input[name="outcome"]').forEach(r => { r.checked = r.value === view.outcome; });
+  const figure = JSON.parse(JSON.stringify(map.figure));
+  figure.data[0].geojson = SNAP.geojson;
+  plot("choropleth-map", figure, { displayModeBar: false, scrollZoom: true });
+  plot("scatter-plot", chart.figure, { displayModeBar: false });
+}
+for (const [id, key] of Object.entries(TAB)) $(id).addEventListener("click", () => { view.factor = key; view.column = SNAP.factors[key].default; show(); });
+$("column-selector").addEventListener("change", e => { view.column = e.target.value; show(); });
+document.querySelectorAll('input[name="outcome"]').forEach(r => r.addEventListener("change", () => { view.outcome = r.value; show(); }));
+$("glossary-toggle").addEventListener("click", () => {
+  const box = $("glossary-content"), open = box.style.display === "none";
+  box.style.display = open ? "block" : "none";
+  $("glossary-toggle-text").textContent = open ? "Hide Definitions" : "Show Definitions";
+});
+for (const [id, text] of Object.entries(SNAP.tooltips)) { const el = $(id); if (el) el.title = text; }
+show();
+</script>
+</body>
+</html>

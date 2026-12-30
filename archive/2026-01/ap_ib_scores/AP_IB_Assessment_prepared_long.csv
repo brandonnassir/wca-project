@@ -1,0 +1,359 @@
+COUNTY_NAME,ITEM_DESC,GRADE_LEVEL,grouping,level1_cnt,level2_cnt,level3_cnt,level4_cnt,level5_cnt,avg_score
+WESTCHESTER,AP African American Studies,11th Grade,municipality_course_grade,27,82,229,177,27,3.18
+WESTCHESTER,AP African American Studies,12th Grade,municipality_course_grade,25,35,58,91,0,3.03
+WESTCHESTER,AP African American Studies,All Grades,municipality_course,52,117,287,268,27,3.13
+WESTCHESTER,AP Art History,10th Grade,municipality_course_grade,0,132,114,184,100,3.48
+WESTCHESTER,AP Art History,11th Grade,municipality_course_grade,30,81,227,113,130,3.4
+WESTCHESTER,AP Art History,12th Grade,municipality_course_grade,57,147,225,20,66,2.79
+WESTCHESTER,AP Art History,All Grades,municipality_course,87,360,566,317,296,3.23
+WESTCHESTER,AP Biology,10th Grade,municipality_course_grade,0,174,291,126,10,2.95
+WESTCHESTER,AP Biology,11th Grade,municipality_course_grade,604,2117,5324,6171,6698,3.78
+WESTCHESTER,AP Biology,12th Grade,municipality_course_grade,744,2925,5234,4556,4615,3.52
+WESTCHESTER,AP Biology,9th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,AP Biology,All Grades,municipality_course,1348,5216,10849,10853,11323,3.65
+WESTCHESTER,AP Calculus AB,10th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,AP Calculus AB,11th Grade,municipality_course_grade,10,372,170,458,676,3.84
+WESTCHESTER,AP Calculus AB,12th Grade,municipality_course_grade,1595,6281,5854,9444,8077,3.52
+WESTCHESTER,AP Calculus AB,All Grades,municipality_course,1605,6653,6024,9902,8753,3.53
+WESTCHESTER,AP Calculus BC,10th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,AP Calculus BC,11th Grade,municipality_course_grade,30,206,424,659,2653,4.43
+WESTCHESTER,AP Calculus BC,12th Grade,municipality_course_grade,626,2428,2134,4804,8950,4.0
+WESTCHESTER,AP Calculus BC,9th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,AP Calculus BC,All Grades,municipality_course,656,2634,2558,5463,11603,4.08
+WESTCHESTER,AP Chemistry,10th Grade,municipality_course_grade,30,245,778,927,749,3.78
+WESTCHESTER,AP Chemistry,11th Grade,municipality_course_grade,208,680,2931,4419,3444,3.87
+WESTCHESTER,AP Chemistry,12th Grade,municipality_course_grade,108,546,1140,1682,695,3.55
+WESTCHESTER,AP Chemistry,All Grades,municipality_course,346,1471,4849,7028,4888,3.79
+WESTCHESTER,AP Chinese Language and Culture,10th Grade,municipality_course_grade,0,0,19,37,47,4.27
+WESTCHESTER,AP Chinese Language and Culture,11th Grade,municipality_course_grade,0,9,78,116,254,4.35
+WESTCHESTER,AP Chinese Language and Culture,12th Grade,municipality_course_grade,34,0,35,9,0,2.24
+WESTCHESTER,AP Chinese Language and Culture,9th Grade,municipality_course_grade,0,0,9,29,49,4.46
+WESTCHESTER,AP Chinese Language and Culture,All Grades,municipality_course,34,9,141,191,350,4.12
+WESTCHESTER,AP Comparative Government and Politics,11th Grade,municipality_course_grade,0,0,17,27,8,3.83
+WESTCHESTER,AP Comparative Government and Politics,12th Grade,municipality_course_grade,291,180,958,285,84,2.83
+WESTCHESTER,AP Comparative Government and Politics,9th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,AP Comparative Government and Politics,All Grades,municipality_course,291,180,975,312,92,2.86
+WESTCHESTER,AP Computer Science A,10th Grade,municipality_course_grade,28,0,148,314,283,4.07
+WESTCHESTER,AP Computer Science A,11th Grade,municipality_course_grade,845,378,730,1268,2439,3.72
+WESTCHESTER,AP Computer Science A,12th Grade,municipality_course_grade,1373,576,1230,852,1104,2.95
+WESTCHESTER,AP Computer Science A,9th Grade,municipality_course_grade,0,27,0,27,90,4.25
+WESTCHESTER,AP Computer Science A,All Grades,municipality_course,2246,981,2108,2461,3916,3.41
+WESTCHESTER,AP Computer Science Principles,10th Grade,municipality_course_grade,48,226,1408,1717,1365,3.87
+WESTCHESTER,AP Computer Science Principles,11th Grade,municipality_course_grade,496,1322,3280,2162,1432,3.31
+WESTCHESTER,AP Computer Science Principles,12th Grade,municipality_course_grade,760,1896,3522,1810,908,3.02
+WESTCHESTER,AP Computer Science Principles,9th Grade,municipality_course_grade,22,24,123,0,158,3.76
+WESTCHESTER,AP Computer Science Principles,All Grades,municipality_course,1326,3468,8333,5689,3863,3.32
+WESTCHESTER,AP Environmental Science,10th Grade,municipality_course_grade,0,0,14,7,14,4.0
+WESTCHESTER,AP Environmental Science,11th Grade,municipality_course_grade,1557,2748,2622,3851,1416,3.07
+WESTCHESTER,AP Environmental Science,12th Grade,municipality_course_grade,2940,5214,4306,6783,2350,3.02
+WESTCHESTER,AP Environmental Science,9th Grade,municipality_course_grade,0,30,116,407,404,4.24
+WESTCHESTER,AP Environmental Science,All Grades,municipality_course,4497,7992,7058,11048,4184,3.07
+WESTCHESTER,AP European History,10th Grade,municipality_course_grade,30,410,1505,2556,1390,3.83
+WESTCHESTER,AP European History,11th Grade,municipality_course_grade,25,48,112,274,121,3.72
+WESTCHESTER,AP European History,12th Grade,municipality_course_grade,262,862,1444,3046,1630,3.68
+WESTCHESTER,AP European History,9th Grade,municipality_course_grade,210,327,297,180,10,2.47
+WESTCHESTER,AP European History,All Grades,municipality_course,527,1647,3358,6056,3151,3.66
+WESTCHESTER,AP French Language and Culture,10th Grade,municipality_course_grade,0,0,9,64,47,4.32
+WESTCHESTER,AP French Language and Culture,11th Grade,municipality_course_grade,0,0,64,197,189,4.28
+WESTCHESTER,AP French Language and Culture,12th Grade,municipality_course_grade,114,986,2318,1370,328,3.16
+WESTCHESTER,AP French Language and Culture,9th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,AP French Language and Culture,All Grades,municipality_course,114,986,2391,1631,564,3.27
+WESTCHESTER,AP German Language and Culture,10th Grade,municipality_course_grade,0,8,0,0,32,4.4
+WESTCHESTER,AP German Language and Culture,11th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,AP German Language and Culture,12th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,AP German Language and Culture,9th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,AP German Language and Culture,All Grades,municipality_course,0,8,0,0,32,4.4
+WESTCHESTER,AP Human Geography,10th Grade,municipality_course_grade,0,0,27,100,429,4.72
+WESTCHESTER,AP Human Geography,11th Grade,municipality_course_grade,105,75,71,43,114,2.97
+WESTCHESTER,AP Human Geography,12th Grade,municipality_course_grade,577,571,515,466,662,3.02
+WESTCHESTER,AP Human Geography,9th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,AP Human Geography,All Grades,municipality_course,682,646,613,609,1205,3.27
+WESTCHESTER,AP Italian Language and Culture,11th Grade,municipality_course_grade,0,0,0,9,36,4.8
+WESTCHESTER,AP Italian Language and Culture,12th Grade,municipality_course_grade,418,823,1148,1544,587,3.23
+WESTCHESTER,AP Italian Language and Culture,All Grades,municipality_course,418,823,1148,1553,623,3.25
+WESTCHESTER,AP Japanese Language and Culture,10th Grade,municipality_course_grade,0,0,0,0,166,5.0
+WESTCHESTER,AP Japanese Language and Culture,11th Grade,municipality_course_grade,9,0,0,9,97,4.61
+WESTCHESTER,AP Japanese Language and Culture,12th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,AP Japanese Language and Culture,All Grades,municipality_course,9,0,0,9,263,4.84
+WESTCHESTER,AP Language and Comp,10th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,AP Language and Comp,11th Grade,municipality_course_grade,4764,15997,15989,17282,10101,3.19
+WESTCHESTER,AP Language and Comp,12th Grade,municipality_course_grade,261,760,1298,1334,808,3.37
+WESTCHESTER,AP Language and Comp,9th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,AP Language and Comp,All Grades,municipality_course,5025,16757,17287,18616,10909,3.2
+WESTCHESTER,AP Language and Comp,Not HS,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,"AP Latin (Virgil, Catullus and Horace)",11th Grade,municipality_course_grade,266,90,0,0,0,1.25
+WESTCHESTER,"AP Latin (Virgil, Catullus and Horace)",12th Grade,municipality_course_grade,465,161,392,202,26,2.33
+WESTCHESTER,"AP Latin (Virgil, Catullus and Horace)",All Grades,municipality_course,731,251,392,202,26,2.09
+WESTCHESTER,AP Literature and Comp,11th Grade,municipality_course_grade,56,580,1464,2514,1666,3.82
+WESTCHESTER,AP Literature and Comp,12th Grade,municipality_course_grade,2477,4674,10359,12223,9044,3.53
+WESTCHESTER,AP Literature and Comp,9th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,AP Literature and Comp,All Grades,municipality_course,2533,5254,11823,14737,10710,3.57
+WESTCHESTER,AP Macroeconomics,10th Grade,municipality_course_grade,0,0,90,46,95,4.02
+WESTCHESTER,AP Macroeconomics,11th Grade,municipality_course_grade,0,36,111,99,278,4.18
+WESTCHESTER,AP Macroeconomics,12th Grade,municipality_course_grade,2474,6235,8890,8704,6469,3.32
+WESTCHESTER,AP Macroeconomics,9th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,AP Macroeconomics,All Grades,municipality_course,2474,6271,9091,8849,6842,3.34
+WESTCHESTER,AP Microeconomics,10th Grade,municipality_course_grade,0,0,18,0,27,4.2
+WESTCHESTER,AP Microeconomics,11th Grade,municipality_course_grade,0,9,89,238,251,4.25
+WESTCHESTER,AP Microeconomics,12th Grade,municipality_course_grade,365,778,1253,980,1246,3.42
+WESTCHESTER,AP Microeconomics,9th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,AP Microeconomics,All Grades,municipality_course,365,787,1360,1218,1524,3.52
+WESTCHESTER,AP Music Theory,10th Grade,municipality_course_grade,0,0,26,9,18,3.85
+WESTCHESTER,AP Music Theory,11th Grade,municipality_course_grade,60,222,171,49,162,3.05
+WESTCHESTER,AP Music Theory,12th Grade,municipality_course_grade,103,154,107,91,203,3.21
+WESTCHESTER,AP Music Theory,All Grades,municipality_course,163,376,304,149,383,3.15
+WESTCHESTER,AP Physics 1,10th Grade,municipality_course_grade,120,394,234,267,117,2.88
+WESTCHESTER,AP Physics 1,11th Grade,municipality_course_grade,1702,3738,4014,4471,2419,3.13
+WESTCHESTER,AP Physics 1,12th Grade,municipality_course_grade,2699,2277,1872,1696,610,2.48
+WESTCHESTER,AP Physics 1,9th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,AP Physics 1,All Grades,municipality_course,4521,6409,6120,6434,3146,2.9
+WESTCHESTER,AP Physics 2,11th Grade,municipality_course_grade,60,393,377,110,87,2.78
+WESTCHESTER,AP Physics 2,12th Grade,municipality_course_grade,110,799,1533,418,490,3.11
+WESTCHESTER,AP Physics 2,All Grades,municipality_course,170,1192,1910,528,577,3.03
+WESTCHESTER,AP Physics C: Electricity and Magnetism,10th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,AP Physics C: Electricity and Magnetism,11th Grade,municipality_course_grade,0,44,0,24,126,4.2
+WESTCHESTER,AP Physics C: Electricity and Magnetism,12th Grade,municipality_course_grade,758,1183,530,494,532,2.67
+WESTCHESTER,AP Physics C: Electricity and Magnetism,All Grades,municipality_course,758,1227,530,518,658,2.75
+WESTCHESTER,AP Physics C: Mechanics,10th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,AP Physics C: Mechanics,11th Grade,municipality_course_grade,0,36,108,168,374,4.28
+WESTCHESTER,AP Physics C: Mechanics,12th Grade,municipality_course_grade,640,1359,2354,3057,2566,3.56
+WESTCHESTER,AP Physics C: Mechanics,All Grades,municipality_course,640,1395,2462,3225,2940,3.6
+WESTCHESTER,AP Precalculus,10th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,AP Precalculus,11th Grade,municipality_course_grade,91,174,187,148,50,2.83
+WESTCHESTER,AP Precalculus,12th Grade,municipality_course_grade,87,204,524,201,0,2.83
+WESTCHESTER,AP Precalculus,All Grades,municipality_course,178,378,711,349,50,2.83
+WESTCHESTER,AP Psychology,10th Grade,municipality_course_grade,35,87,8,27,153,3.57
+WESTCHESTER,AP Psychology,11th Grade,municipality_course_grade,1586,1362,2150,4305,4207,3.6
+WESTCHESTER,AP Psychology,12th Grade,municipality_course_grade,5665,2880,4455,4747,2706,2.8
+WESTCHESTER,AP Psychology,All Grades,municipality_course,7286,4329,6613,9079,7066,3.13
+WESTCHESTER,AP Research,11th Grade,municipality_course_grade,0,54,596,282,229,3.59
+WESTCHESTER,AP Research,12th Grade,municipality_course_grade,27,53,102,46,87,3.36
+WESTCHESTER,AP Research,All Grades,municipality_course,27,107,698,328,316,3.54
+WESTCHESTER,AP Seminar,10th Grade,municipality_course_grade,0,57,657,277,27,3.27
+WESTCHESTER,AP Seminar,11th Grade,municipality_course_grade,0,111,834,604,498,3.73
+WESTCHESTER,AP Seminar,12th Grade,municipality_course_grade,30,147,354,87,87,3.08
+WESTCHESTER,AP Seminar,All Grades,municipality_course,30,315,1845,968,612,3.48
+WESTCHESTER,AP Spanish Language and Culture,10th Grade,municipality_course_grade,26,263,604,1227,1034,3.94
+WESTCHESTER,AP Spanish Language and Culture,11th Grade,municipality_course_grade,0,448,1421,3827,3406,4.12
+WESTCHESTER,AP Spanish Language and Culture,12th Grade,municipality_course_grade,294,2230,7441,7011,4580,3.62
+WESTCHESTER,AP Spanish Language and Culture,9th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,AP Spanish Language and Culture,All Grades,municipality_course,320,2941,9466,12065,9020,3.78
+WESTCHESTER,AP Spanish Language and Culture,Not HS,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,AP Spanish Literature and Culture,11th Grade,municipality_course_grade,9,0,125,117,19,3.51
+WESTCHESTER,AP Spanish Literature and Culture,12th Grade,municipality_course_grade,30,473,903,671,109,3.16
+WESTCHESTER,AP Spanish Literature and Culture,All Grades,municipality_course,39,473,1028,788,128,3.2
+WESTCHESTER,AP Statistics,10th Grade,municipality_course_grade,0,56,241,612,678,4.2
+WESTCHESTER,AP Statistics,11th Grade,municipality_course_grade,272,784,1890,3288,2780,3.83
+WESTCHESTER,AP Statistics,12th Grade,municipality_course_grade,2854,2688,3318,4682,3252,3.17
+WESTCHESTER,AP Statistics,All Grades,municipality_course,3126,3528,5449,8582,6710,3.45
+WESTCHESTER,AP Studio Art 2d Design,10th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,AP Studio Art 2d Design,11th Grade,municipality_course_grade,0,108,911,635,336,3.6
+WESTCHESTER,AP Studio Art 2d Design,12th Grade,municipality_course_grade,0,294,1808,1410,736,3.61
+WESTCHESTER,AP Studio Art 2d Design,All Grades,municipality_course,0,402,2719,2045,1072,3.61
+WESTCHESTER,AP Studio Art 3d Design,10th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,AP Studio Art 3d Design,11th Grade,municipality_course_grade,0,32,48,55,0,3.17
+WESTCHESTER,AP Studio Art 3d Design,12th Grade,municipality_course_grade,0,161,372,407,79,3.4
+WESTCHESTER,AP Studio Art 3d Design,All Grades,municipality_course,0,193,420,462,79,3.37
+WESTCHESTER,AP Studio Art Drawing,11th Grade,municipality_course_grade,0,30,56,227,260,4.25
+WESTCHESTER,AP Studio Art Drawing,12th Grade,municipality_course_grade,0,102,1048,576,146,3.41
+WESTCHESTER,AP Studio Art Drawing,All Grades,municipality_course,0,132,1104,803,406,3.61
+WESTCHESTER,AP U.S. Government and Politics,11th Grade,municipality_course_grade,88,174,149,170,174,3.22
+WESTCHESTER,AP U.S. Government and Politics,12th Grade,municipality_course_grade,1581,4811,8894,9690,12377,3.71
+WESTCHESTER,AP U.S. Government and Politics,9th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,AP U.S. Government and Politics,All Grades,municipality_course,1669,4985,9043,9860,12551,3.7
+WESTCHESTER,AP US History,10th Grade,municipality_course_grade,141,254,167,66,8,2.29
+WESTCHESTER,AP US History,11th Grade,municipality_course_grade,2041,9450,19015,31502,18825,3.69
+WESTCHESTER,AP US History,12th Grade,municipality_course_grade,10,24,8,35,9,3.1
+WESTCHESTER,AP US History,All Grades,municipality_course,2192,9728,19190,31603,18842,3.68
+WESTCHESTER,AP World History,10th Grade,municipality_course_grade,1335,10740,10864,26040,11861,3.6
+WESTCHESTER,AP World History,11th Grade,municipality_course_grade,0,26,10,20,50,3.89
+WESTCHESTER,AP World History,12th Grade,municipality_course_grade,0,240,129,517,129,3.53
+WESTCHESTER,AP World History,All Grades,municipality_course,1335,11006,11003,26577,12040,3.6
+WESTCHESTER,AP World History,Not HS,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,All Courses,All Grades,municipality,49229,118408,191658,253978,183582,3.51
+WESTCHESTER,IB Biology - HL,11th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Biology - HL,12th Grade,municipality_course_grade,0,278,883,1490,626,3.75
+WESTCHESTER,IB Biology - HL,All Grades,municipality_course,0,278,883,1490,626,3.75
+WESTCHESTER,IB Biology - SL,10th Grade,municipality_course_grade,0,0,21,63,21,4.0
+WESTCHESTER,IB Biology - SL,11th Grade,municipality_course_grade,0,78,44,81,35,3.31
+WESTCHESTER,IB Biology - SL,12th Grade,municipality_course_grade,0,90,127,87,36,3.2
+WESTCHESTER,IB Biology - SL,9th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Biology - SL,All Grades,municipality_course,0,168,192,231,92,3.36
+WESTCHESTER,IB Biology - SL,Not HS,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Business and Management - HL,12th Grade,municipality_course_grade,30,30,174,615,744,4.26
+WESTCHESTER,IB Business and Management - HL,All Grades,municipality_course,30,30,174,615,744,4.26
+WESTCHESTER,IB Business and Management - SL,11th Grade,municipality_course_grade,0,297,885,713,360,3.5
+WESTCHESTER,IB Business and Management - SL,12th Grade,municipality_course_grade,0,145,541,720,198,3.61
+WESTCHESTER,IB Business and Management - SL,All Grades,municipality_course,0,442,1426,1433,558,3.55
+WESTCHESTER,IB Chemistry - HL,12th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Chemistry - HL,All Grades,municipality_course,0,0,0,0,0,
+WESTCHESTER,IB Chemistry - SL,10th Grade,municipality_course_grade,0,30,0,60,195,4.47
+WESTCHESTER,IB Chemistry - SL,11th Grade,municipality_course_grade,0,90,234,349,383,3.97
+WESTCHESTER,IB Chemistry - SL,12th Grade,municipality_course_grade,26,110,284,176,67,3.22
+WESTCHESTER,IB Chemistry - SL,9th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Chemistry - SL,All Grades,municipality_course,26,244,539,585,645,3.77
+WESTCHESTER,IB Chemistry - SL,Not HS,municipality_course_grade,0,14,21,0,0,2.6
+WESTCHESTER,IB Dance - HL,12th Grade,municipality_course_grade,0,0,0,0,90,5.0
+WESTCHESTER,IB Dance - HL,All Grades,municipality_course,0,0,0,0,90,5.0
+WESTCHESTER,IB Dance - SL,12th Grade,municipality_course_grade,0,0,38,83,28,3.93
+WESTCHESTER,IB Dance - SL,All Grades,municipality_course,0,0,38,83,28,3.93
+WESTCHESTER,IB Design Technology - HL,12th Grade,municipality_course_grade,0,0,27,27,54,4.25
+WESTCHESTER,IB Design Technology - HL,All Grades,municipality_course,0,0,27,27,54,4.25
+WESTCHESTER,IB Economics - SL,12th Grade,municipality_course_grade,0,90,384,417,297,3.78
+WESTCHESTER,IB Economics - SL,All Grades,municipality_course,0,90,384,417,297,3.78
+WESTCHESTER,IB Environmental Systems - SL,10th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Environmental Systems - SL,11th Grade,municipality_course_grade,24,184,31,10,0,2.11
+WESTCHESTER,IB Environmental Systems - SL,12th Grade,municipality_course_grade,0,0,48,61,18,3.76
+WESTCHESTER,IB Environmental Systems - SL,9th Grade,municipality_course_grade,0,0,36,36,18,3.8
+WESTCHESTER,IB Environmental Systems - SL,All Grades,municipality_course,24,184,115,107,36,2.89
+WESTCHESTER,IB Environmental Systems - SL,Not HS,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Film - HL,11th Grade,municipality_course_grade,0,0,168,171,30,3.63
+WESTCHESTER,IB Film - HL,12th Grade,municipality_course_grade,0,0,151,0,27,3.3
+WESTCHESTER,IB Film - HL,All Grades,municipality_course,0,0,319,171,57,3.52
+WESTCHESTER,IB Film - HL,Not HS,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Film - SL,12th Grade,municipality_course_grade,0,0,21,98,0,3.82
+WESTCHESTER,IB Film - SL,All Grades,municipality_course,0,0,21,98,0,3.82
+WESTCHESTER,IB History - HL,12th Grade,municipality_course_grade,0,150,780,921,960,3.96
+WESTCHESTER,IB History - HL,All Grades,municipality_course,0,150,780,921,960,3.96
+WESTCHESTER,IB History - SL,12th Grade,municipality_course_grade,27,30,201,312,30,3.48
+WESTCHESTER,IB History - SL,All Grades,municipality_course,27,30,201,312,30,3.48
+WESTCHESTER,IB History HL: History of the Americas,10th Grade,municipality_course_grade,0,0,185,188,280,4.15
+WESTCHESTER,IB History HL: History of the Americas,11th Grade,municipality_course_grade,0,9,108,353,174,4.07
+WESTCHESTER,IB History HL: History of the Americas,12th Grade,municipality_course_grade,0,118,500,1233,1153,4.14
+WESTCHESTER,IB History HL: History of the Americas,9th Grade,municipality_course_grade,0,24,36,0,0,2.6
+WESTCHESTER,IB History HL: History of the Americas,All Grades,municipality_course,0,178,890,1879,1685,4.09
+WESTCHESTER,IB History HL: History of the Americas,Not HS,municipality_course_grade,0,27,61,105,78,3.86
+WESTCHESTER,IB Language A: Language and Literature - English - HL,10th Grade,municipality_course_grade,0,0,21,102,21,4.0
+WESTCHESTER,IB Language A: Language and Literature - English - HL,11th Grade,municipality_course_grade,0,0,6,18,6,4.0
+WESTCHESTER,IB Language A: Language and Literature - English - HL,12th Grade,municipality_course_grade,0,30,1043,2908,561,3.88
+WESTCHESTER,IB Language A: Language and Literature - English - HL,9th Grade,municipality_course_grade,0,0,18,96,21,4.02
+WESTCHESTER,IB Language A: Language and Literature - English - HL,All Grades,municipality_course,0,30,1196,3292,744,3.9
+WESTCHESTER,IB Language A: Language and Literature - English - HL,Not HS,municipality_course_grade,0,0,108,168,135,4.07
+WESTCHESTER,IB Language A: Language and Literature - English - SL,11th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Language A: Language and Literature - English - SL,12th Grade,municipality_course_grade,0,117,1107,2571,1797,4.08
+WESTCHESTER,IB Language A: Language and Literature - English - SL,All Grades,municipality_course,0,117,1107,2571,1797,4.08
+WESTCHESTER,IB Language A: Language and Literature - French - HL,12th Grade,municipality_course_grade,0,0,0,27,57,4.68
+WESTCHESTER,IB Language A: Language and Literature - French - HL,All Grades,municipality_course,0,0,0,27,57,4.68
+WESTCHESTER,IB Language A: Language and Literature - French - SL,12th Grade,municipality_course_grade,0,0,0,0,63,5.0
+WESTCHESTER,IB Language A: Language and Literature - French - SL,All Grades,municipality_course,0,0,0,0,63,5.0
+WESTCHESTER,IB Language A: Language and Literature - Italian - HL,12th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Language A: Language and Literature - Italian - HL,All Grades,municipality_course,0,0,0,0,0,
+WESTCHESTER,IB Language A: Language and Literature - Italian - SL,12th Grade,municipality_course_grade,0,0,111,324,267,4.22
+WESTCHESTER,IB Language A: Language and Literature - Italian - SL,All Grades,municipality_course,0,0,111,324,267,4.22
+WESTCHESTER,IB Language A: Language and Literature - Spanish - HL,12th Grade,municipality_course_grade,0,0,0,30,120,4.8
+WESTCHESTER,IB Language A: Language and Literature - Spanish - HL,All Grades,municipality_course,0,0,0,30,120,4.8
+WESTCHESTER,IB Language A: Language and Literature - Spanish - SL,12th Grade,municipality_course_grade,0,0,30,534,1017,4.62
+WESTCHESTER,IB Language A: Language and Literature - Spanish - SL,All Grades,municipality_course,0,0,30,534,1017,4.62
+WESTCHESTER,IB Language A: Literature - English - HL,10th Grade,municipality_course_grade,0,0,60,315,201,4.24
+WESTCHESTER,IB Language A: Literature - English - HL,11th Grade,municipality_course_grade,0,0,57,564,30,3.96
+WESTCHESTER,IB Language A: Literature - English - HL,12th Grade,municipality_course_grade,0,60,90,3531,1528,4.25
+WESTCHESTER,IB Language A: Literature - English - HL,All Grades,municipality_course,0,60,207,4410,1759,4.22
+WESTCHESTER,IB Language A: Literature - English - SL,10th Grade,municipality_course_grade,0,111,231,87,0,2.94
+WESTCHESTER,IB Language A: Literature - English - SL,11th Grade,municipality_course_grade,30,30,114,183,30,3.4
+WESTCHESTER,IB Language A: Literature - English - SL,All Grades,municipality_course,30,141,345,270,30,3.16
+WESTCHESTER,IB Language A: Literature - English - SL,Not HS,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Language A: Literature - Spanish - HL,12th Grade,municipality_course_grade,0,0,210,207,90,3.76
+WESTCHESTER,IB Language A: Literature - Spanish - HL,All Grades,municipality_course,0,0,210,207,90,3.76
+WESTCHESTER,IB Language Ab Initio - Chinese - SL,10th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Language Ab Initio - Chinese - SL,11th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Language Ab Initio - Chinese - SL,12th Grade,municipality_course_grade,0,0,21,63,42,4.17
+WESTCHESTER,IB Language Ab Initio - Chinese - SL,9th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Language Ab Initio - Chinese - SL,All Grades,municipality_course,0,24,117,87,63,3.65
+WESTCHESTER,IB Language Ab Initio - Chinese - SL,Not HS,municipality_course_grade,0,24,96,24,21,3.25
+WESTCHESTER,IB Language Ab Initio - French - SL,12th Grade,municipality_course_grade,0,0,87,228,75,3.97
+WESTCHESTER,IB Language Ab Initio - French - SL,All Grades,municipality_course,0,0,87,228,75,3.97
+WESTCHESTER,IB Language Ab Initio - Italian - SL,12th Grade,municipality_course_grade,0,0,99,165,30,3.77
+WESTCHESTER,IB Language Ab Initio - Italian - SL,All Grades,municipality_course,0,0,99,165,30,3.77
+WESTCHESTER,IB Language Ab Initio - Spanish - SL,10th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Language Ab Initio - Spanish - SL,11th Grade,municipality_course_grade,48,24,24,24,0,2.2
+WESTCHESTER,IB Language Ab Initio - Spanish - SL,12th Grade,municipality_course_grade,0,52,113,27,106,3.63
+WESTCHESTER,IB Language Ab Initio - Spanish - SL,All Grades,municipality_course,48,76,137,51,106,3.22
+WESTCHESTER,IB Language B - English - HL,12th Grade,municipality_course_grade,0,0,27,87,120,4.4
+WESTCHESTER,IB Language B - English - HL,All Grades,municipality_course,0,0,27,87,120,4.4
+WESTCHESTER,IB Language B - English - SL,11th Grade,municipality_course_grade,0,0,117,264,417,4.38
+WESTCHESTER,IB Language B - English - SL,12th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Language B - English - SL,All Grades,municipality_course,0,0,117,264,417,4.38
+WESTCHESTER,IB Language B - French - HL,12th Grade,municipality_course_grade,0,147,120,180,0,3.07
+WESTCHESTER,IB Language B - French - HL,All Grades,municipality_course,0,147,120,180,0,3.07
+WESTCHESTER,IB Language B - French - SL,10th Grade,municipality_course_grade,0,0,0,120,0,4.0
+WESTCHESTER,IB Language B - French - SL,11th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Language B - French - SL,All Grades,municipality_course,0,0,0,120,0,4.0
+WESTCHESTER,IB Language B - Italian - SL,10th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Language B - Italian - SL,11th Grade,municipality_course_grade,0,24,90,42,0,3.12
+WESTCHESTER,IB Language B - Italian - SL,12th Grade,municipality_course_grade,0,0,57,318,297,4.36
+WESTCHESTER,IB Language B - Italian - SL,All Grades,municipality_course,0,24,147,360,297,4.12
+WESTCHESTER,IB Language B - Spanish - HL,12th Grade,municipality_course_grade,0,28,84,169,387,4.37
+WESTCHESTER,IB Language B - Spanish - HL,All Grades,municipality_course,0,28,84,169,387,4.37
+WESTCHESTER,IB Language B - Spanish - SL,10th Grade,municipality_course_grade,0,0,27,140,134,4.36
+WESTCHESTER,IB Language B - Spanish - SL,11th Grade,municipality_course_grade,0,0,0,54,162,4.75
+WESTCHESTER,IB Language B - Spanish - SL,12th Grade,municipality_course_grade,0,0,0,85,416,4.83
+WESTCHESTER,IB Language B - Spanish - SL,9th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Language B - Spanish - SL,All Grades,municipality_course,0,0,27,279,712,4.67
+WESTCHESTER,IB Language B - Spanish - SL,Not HS,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Literature and Performance - SL,11th Grade,municipality_course_grade,0,0,72,48,0,3.4
+WESTCHESTER,IB Literature and Performance - SL,12th Grade,municipality_course_grade,0,54,147,78,0,3.09
+WESTCHESTER,IB Literature and Performance - SL,All Grades,municipality_course,0,54,219,126,0,3.18
+WESTCHESTER,IB Mathematics: Analysis and approaches - HL,10th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Mathematics: Analysis and approaches - HL,11th Grade,municipality_course_grade,30,68,30,147,100,3.58
+WESTCHESTER,IB Mathematics: Analysis and approaches - HL,12th Grade,municipality_course_grade,0,391,167,128,90,2.89
+WESTCHESTER,IB Mathematics: Analysis and approaches - HL,9th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Mathematics: Analysis and approaches - HL,All Grades,municipality_course,30,531,245,281,190,3.05
+WESTCHESTER,IB Mathematics: Analysis and approaches - HL,Not HS,municipality_course_grade,0,72,48,6,0,2.48
+WESTCHESTER,IB Mathematics: Analysis and approaches - SL,11th Grade,municipality_course_grade,353,235,237,236,420,3.09
+WESTCHESTER,IB Mathematics: Analysis and approaches - SL,12th Grade,municipality_course_grade,198,324,1177,928,360,3.31
+WESTCHESTER,IB Mathematics: Analysis and approaches - SL,All Grades,municipality_course,551,559,1414,1164,780,3.24
+WESTCHESTER,IB Mathematics: Applications and interpretation - SL,11th Grade,municipality_course_grade,0,0,117,114,220,4.23
+WESTCHESTER,IB Mathematics: Applications and interpretation - SL,12th Grade,municipality_course_grade,420,1582,2149,1528,595,3.05
+WESTCHESTER,IB Mathematics: Applications and interpretation - SL,All Grades,municipality_course,420,1582,2266,1642,815,3.13
+WESTCHESTER,IB Music - HL,10th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Music - HL,11th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Music - HL,12th Grade,municipality_course_grade,0,23,176,58,43,3.4
+WESTCHESTER,IB Music - HL,9th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Music - HL,All Grades,municipality_course,0,23,176,58,43,3.4
+WESTCHESTER,IB Music - HL,Not HS,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Music - SL,10th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Music - SL,11th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Music - SL,12th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Music - SL,All Grades,municipality_course,0,0,0,0,0,
+WESTCHESTER,IB Music - SL,Not HS,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Philosophy - SL,11th Grade,municipality_course_grade,0,0,0,147,312,4.68
+WESTCHESTER,IB Philosophy - SL,12th Grade,municipality_course_grade,0,0,0,159,51,4.24
+WESTCHESTER,IB Philosophy - SL,All Grades,municipality_course,0,0,0,306,363,4.54
+WESTCHESTER,IB Physics - HL,12th Grade,municipality_course_grade,87,561,990,534,510,3.31
+WESTCHESTER,IB Physics - HL,All Grades,municipality_course,87,561,990,534,510,3.31
+WESTCHESTER,IB Physics - SL,11th Grade,municipality_course_grade,27,0,51,24,48,3.44
+WESTCHESTER,IB Physics - SL,12th Grade,municipality_course_grade,0,53,200,138,74,3.5
+WESTCHESTER,IB Physics - SL,All Grades,municipality_course,27,53,251,162,122,3.49
+WESTCHESTER,IB Psychology - HL,12th Grade,municipality_course_grade,54,180,597,921,741,3.85
+WESTCHESTER,IB Psychology - HL,All Grades,municipality_course,54,180,597,921,741,3.85
+WESTCHESTER,IB Psychology - SL,11th Grade,municipality_course_grade,0,79,145,618,1099,4.41
+WESTCHESTER,IB Psychology - SL,12th Grade,municipality_course_grade,0,185,287,392,146,3.49
+WESTCHESTER,IB Psychology - SL,All Grades,municipality_course,0,264,432,1010,1245,4.1
+WESTCHESTER,IB Social Anthropology - SL,11th Grade,municipality_course_grade,0,30,330,987,990,4.26
+WESTCHESTER,IB Social Anthropology - SL,12th Grade,municipality_course_grade,27,27,141,147,204,3.87
+WESTCHESTER,IB Social Anthropology - SL,All Grades,municipality_course,27,57,471,1134,1194,4.18
+WESTCHESTER,"IB Sports, Exercise, and Health Science - SL",10th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,"IB Sports, Exercise, and Health Science - SL",11th Grade,municipality_course_grade,0,117,247,218,207,3.65
+WESTCHESTER,"IB Sports, Exercise, and Health Science - SL",12th Grade,municipality_course_grade,10,202,1277,1580,746,3.75
+WESTCHESTER,"IB Sports, Exercise, and Health Science - SL",9th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,"IB Sports, Exercise, and Health Science - SL",All Grades,municipality_course,28,358,1566,1840,953,3.7
+WESTCHESTER,"IB Sports, Exercise, and Health Science - SL",Not HS,municipality_course_grade,18,39,42,42,0,2.77
+WESTCHESTER,IB Theatre Arts - HL,12th Grade,municipality_course_grade,0,0,0,38,16,4.3
+WESTCHESTER,IB Theatre Arts - HL,All Grades,municipality_course,0,0,0,38,16,4.3
+WESTCHESTER,IB Theatre Arts - SL,12th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Theatre Arts - SL,All Grades,municipality_course,0,0,0,0,0,
+WESTCHESTER,IB Visual Arts - HL,10th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Visual Arts - HL,11th Grade,municipality_course_grade,0,0,51,105,0,3.67
+WESTCHESTER,IB Visual Arts - HL,12th Grade,municipality_course_grade,0,0,173,242,261,4.13
+WESTCHESTER,IB Visual Arts - HL,9th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Visual Arts - HL,All Grades,municipality_course,0,0,224,347,261,4.04
+WESTCHESTER,IB Visual Arts - HL,Not HS,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Visual Arts - SL,10th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Visual Arts - SL,11th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Visual Arts - SL,12th Grade,municipality_course_grade,0,118,473,302,82,3.36
+WESTCHESTER,IB Visual Arts - SL,9th Grade,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB Visual Arts - SL,All Grades,municipality_course,0,118,473,302,82,3.36
+WESTCHESTER,IB Visual Arts - SL,Not HS,municipality_course_grade,0,0,0,0,0,
+WESTCHESTER,IB World Religions - SL,11th Grade,municipality_course_grade,0,0,114,204,234,4.22
+WESTCHESTER,IB World Religions - SL,12th Grade,municipality_course_grade,0,0,237,510,240,4.0
+WESTCHESTER,IB World Religions - SL,All Grades,municipality_course,0,0,351,714,474,4.08

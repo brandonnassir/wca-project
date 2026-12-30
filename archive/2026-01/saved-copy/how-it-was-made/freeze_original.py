@@ -15,7 +15,7 @@ is an archive.
 
 To run it again:
     cd archive/2026-01/dash && gunicorn -b 127.0.0.1:8097 application:application
-    python pipeline/freeze_original.py            (in another terminal)
+    python archive/2026-01/saved-copy/how-it-was-made/freeze_original.py            (in another terminal)
 
 Needs the packages in archive/2026-01/dash/requirements.txt (on Python 3.11 or
 older) plus requests.
@@ -30,7 +30,7 @@ from pathlib import Path
 
 import requests
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[4]              # the top of the repo
 APP = "http://127.0.0.1:8097"
 OLD = ROOT / "archive" / "2026-01" / "dash"
 OUT = ROOT / "archive" / "2026-01" / "saved-copy"       # kept in the repo, not part of the live site
@@ -141,7 +141,7 @@ def main() -> None:
     # bootstrap.min.css in that folder is Bootstrap 5.3.1 (MIT license), the style file the app loaded from a CDN. It is kept
     # beside the page so the archived copy needs nothing from the old server or from anyone else's.
     styles = (OLD / "assets" / "styles.css").read_text(encoding="utf-8")
-    page = (ROOT / "pipeline" / "freeze_template.html").read_text(encoding="utf-8")
+    page = (Path(__file__).parent / "freeze_template.html").read_text(encoding="utf-8")
     page = page.replace("/*__STYLES__*/", styles).replace("<!--__BODY__-->", body)
     page = page.replace("/*__SNAPSHOT__*/null", json.dumps(snap, separators=(",", ":")).replace("</", "<\\/"))
     (OUT / "index.html").write_text(page, encoding="utf-8")

@@ -5,7 +5,7 @@ The files from Westchester County GIS are 3 to 6 MB each. This keeps shared
 borders matched while dropping detail too small to see on screen, and writes
 
     data/raw/map/school_districts.geojson   for the dashboard (build.py)
-    data/raw/map/original_towns.geojson     for the archived original (freeze_original.py)
+    data/raw/map/original_towns.geojson     for the archived original (archive/2026-01/saved-copy/how-it-was-made)
 
 Needs geopandas and shapely 2.1 or newer. The other scripts do not need either.
 

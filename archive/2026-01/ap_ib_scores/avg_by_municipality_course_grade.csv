@@ -1,0 +1,1541 @@
+municipality,course,grade,level1_cnt,level2_cnt,level3_cnt,level4_cnt,level5_cnt,avg_score,total_students
+ARDSLEY,AP Biology,11th Grade,0,7,9,50,148,4.584,214
+ARDSLEY,AP Biology,12th Grade,0,0,9,20,83,4.661,112
+ARDSLEY,AP Calculus AB,11th Grade,0,0,0,0,0,,0
+ARDSLEY,AP Calculus AB,12th Grade,10,68,39,79,60,3.434,256
+ARDSLEY,AP Calculus BC,12th Grade,0,0,10,37,115,4.648,162
+ARDSLEY,AP Chemistry,11th Grade,0,9,0,68,40,4.188,117
+ARDSLEY,AP Chemistry,12th Grade,0,0,0,0,0,,0
+ARDSLEY,AP Chinese Language and Culture,10th Grade,0,0,0,0,0,,0
+ARDSLEY,AP Chinese Language and Culture,9th Grade,0,0,0,0,0,,0
+ARDSLEY,AP Comparative Government and Politics,11th Grade,0,0,0,0,0,,0
+ARDSLEY,AP Comparative Government and Politics,12th Grade,0,0,47,27,0,3.365,74
+ARDSLEY,AP Computer Science A,11th Grade,0,0,0,0,0,,0
+ARDSLEY,AP Computer Science A,12th Grade,21,0,0,14,0,2.2,35
+ARDSLEY,AP Computer Science Principles,10th Grade,0,10,20,88,50,4.06,168
+ARDSLEY,AP Computer Science Principles,11th Grade,0,9,47,28,10,3.415,94
+ARDSLEY,AP Environmental Science,11th Grade,0,0,0,40,8,4.167,48
+ARDSLEY,AP Environmental Science,12th Grade,0,48,38,78,10,3.287,174
+ARDSLEY,AP French Language and Culture,10th Grade,0,0,0,0,0,,0
+ARDSLEY,AP French Language and Culture,11th Grade,0,0,0,0,0,,0
+ARDSLEY,AP French Language and Culture,12th Grade,0,0,66,47,0,3.416,113
+ARDSLEY,AP Italian Language and Culture,12th Grade,0,0,9,60,0,3.87,69
+ARDSLEY,AP Language and Comp,11th Grade,0,0,127,203,156,4.06,486
+ARDSLEY,"AP Latin (Virgil, Catullus and Horace)",11th Grade,84,30,0,0,0,1.263,114
+ARDSLEY,AP Literature and Comp,12th Grade,0,0,49,70,158,4.394,277
+ARDSLEY,AP Physics 1,11th Grade,0,47,30,10,20,3.028,107
+ARDSLEY,AP Physics 1,12th Grade,64,70,59,20,19,2.397,232
+ARDSLEY,AP Psychology,11th Grade,0,0,0,120,187,4.609,307
+ARDSLEY,AP Psychology,12th Grade,19,0,30,127,49,3.831,225
+ARDSLEY,AP Spanish Language and Culture,10th Grade,0,0,0,0,0,,0
+ARDSLEY,AP Spanish Language and Culture,11th Grade,0,0,0,0,0,,0
+ARDSLEY,AP Spanish Language and Culture,12th Grade,0,0,10,90,178,4.604,278
+ARDSLEY,AP Statistics,11th Grade,0,0,9,27,9,4.0,45
+ARDSLEY,AP Statistics,12th Grade,20,0,10,60,96,4.14,186
+ARDSLEY,AP Studio Art Drawing,12th Grade,0,0,0,0,0,,0
+ARDSLEY,AP U.S. Government and Politics,12th Grade,0,0,29,10,197,4.712,236
+ARDSLEY,AP US History,11th Grade,0,0,10,151,99,4.342,260
+BEDFORD,AP Biology,11th Grade,0,0,18,25,68,4.45,111
+BEDFORD,AP Biology,12th Grade,0,10,56,57,99,4.104,222
+BEDFORD,AP Biology,9th Grade,0,0,0,0,0,,0
+BEDFORD,AP Calculus AB,11th Grade,0,0,0,0,0,,0
+BEDFORD,AP Calculus AB,12th Grade,0,86,88,78,38,3.234,290
+BEDFORD,AP Calculus BC,11th Grade,0,0,0,0,0,,0
+BEDFORD,AP Calculus BC,12th Grade,0,18,10,60,137,4.404,225
+BEDFORD,AP Chemistry,10th Grade,0,0,0,56,17,4.233,73
+BEDFORD,AP Chemistry,11th Grade,0,10,78,116,40,3.762,244
+BEDFORD,AP Chemistry,12th Grade,0,0,0,0,0,,0
+BEDFORD,AP Computer Science A,11th Grade,0,0,0,19,39,4.672,58
+BEDFORD,AP Computer Science A,12th Grade,0,17,48,19,27,3.505,111
+BEDFORD,AP Computer Science Principles,10th Grade,0,8,22,16,8,3.444,54
+BEDFORD,AP Computer Science Principles,11th Grade,0,10,55,39,18,3.533,122
+BEDFORD,AP Computer Science Principles,12th Grade,0,20,65,0,0,2.765,85
+BEDFORD,AP Environmental Science,11th Grade,29,59,97,138,50,3.324,373
+BEDFORD,AP Environmental Science,12th Grade,0,48,38,38,98,3.838,222
+BEDFORD,AP European History,11th Grade,0,0,0,0,0,,0
+BEDFORD,AP European History,12th Grade,0,38,66,97,9,3.367,210
+BEDFORD,AP French Language and Culture,12th Grade,0,18,63,9,0,2.9,90
+BEDFORD,AP Human Geography,11th Grade,0,14,14,0,7,3.0,35
+BEDFORD,AP Human Geography,12th Grade,0,0,0,0,0,,0
+BEDFORD,AP Italian Language and Culture,12th Grade,0,10,28,60,9,3.636,107
+BEDFORD,AP Japanese Language and Culture,11th Grade,0,0,0,0,0,,0
+BEDFORD,AP Language and Comp,11th Grade,20,149,278,177,100,3.26,724
+BEDFORD,AP Literature and Comp,12th Grade,0,0,18,26,26,4.114,70
+BEDFORD,AP Music Theory,10th Grade,0,0,0,0,0,,0
+BEDFORD,AP Music Theory,11th Grade,0,0,0,0,0,,0
+BEDFORD,AP Music Theory,12th Grade,0,0,0,0,0,,0
+BEDFORD,AP Physics C: Mechanics,10th Grade,0,0,0,0,0,,0
+BEDFORD,AP Physics C: Mechanics,11th Grade,0,0,0,0,0,,0
+BEDFORD,AP Physics C: Mechanics,12th Grade,20,20,39,98,40,3.544,217
+BEDFORD,AP Spanish Language and Culture,10th Grade,0,0,0,0,0,,0
+BEDFORD,AP Spanish Language and Culture,11th Grade,0,0,48,49,136,4.378,233
+BEDFORD,AP Spanish Language and Culture,12th Grade,20,50,198,77,48,3.211,393
+BEDFORD,AP Spanish Language and Culture,Not HS,0,0,0,0,0,,0
+BEDFORD,AP Spanish Literature and Culture,11th Grade,0,0,0,0,0,,0
+BEDFORD,AP Spanish Literature and Culture,12th Grade,0,18,57,30,0,3.114,105
+BEDFORD,AP Statistics,10th Grade,0,0,0,0,0,,0
+BEDFORD,AP Statistics,11th Grade,0,0,0,0,0,,0
+BEDFORD,AP Statistics,12th Grade,0,0,27,78,19,3.935,124
+BEDFORD,AP Studio Art 2d Design,12th Grade,0,0,0,0,0,,0
+BEDFORD,AP Studio Art 3d Design,12th Grade,0,7,56,48,10,3.504,121
+BEDFORD,AP Studio Art Drawing,12th Grade,0,0,0,0,0,,0
+BEDFORD,AP World History,10th Grade,0,40,89,519,290,4.129,938
+BEDFORD,AP World History,11th Grade,0,0,0,0,0,,0
+BLIND BROOK-RYE,AP Biology,11th Grade,0,0,68,50,138,4.273,256
+BLIND BROOK-RYE,AP Biology,12th Grade,0,0,18,18,18,4.0,54
+BLIND BROOK-RYE,AP Calculus AB,12th Grade,0,0,48,108,50,4.01,206
+BLIND BROOK-RYE,AP Calculus BC,11th Grade,0,0,0,0,0,,0
+BLIND BROOK-RYE,AP Calculus BC,12th Grade,0,0,0,50,120,4.706,170
+BLIND BROOK-RYE,AP Chemistry,11th Grade,0,0,0,0,0,,0
+BLIND BROOK-RYE,AP Chinese Language and Culture,9th Grade,0,0,0,0,0,,0
+BLIND BROOK-RYE,AP Computer Science A,10th Grade,0,0,0,0,0,,0
+BLIND BROOK-RYE,AP Computer Science A,11th Grade,0,0,0,0,0,,0
+BLIND BROOK-RYE,AP Computer Science A,12th Grade,0,0,27,18,26,3.986,71
+BLIND BROOK-RYE,AP Computer Science Principles,10th Grade,0,0,48,20,0,3.294,68
+BLIND BROOK-RYE,AP Computer Science Principles,11th Grade,0,10,124,77,9,3.386,220
+BLIND BROOK-RYE,AP Computer Science Principles,12th Grade,0,9,46,9,0,3.0,64
+BLIND BROOK-RYE,AP German Language and Culture,12th Grade,0,0,0,0,0,,0
+BLIND BROOK-RYE,AP Human Geography,10th Grade,0,0,9,30,137,4.727,176
+BLIND BROOK-RYE,AP Human Geography,12th Grade,0,0,0,0,0,,0
+BLIND BROOK-RYE,AP Italian Language and Culture,12th Grade,0,10,28,57,40,3.941,135
+BLIND BROOK-RYE,AP Language and Comp,11th Grade,0,128,118,187,119,3.538,552
+BLIND BROOK-RYE,AP Literature and Comp,12th Grade,10,10,48,208,129,4.077,405
+BLIND BROOK-RYE,AP Macroeconomics,11th Grade,0,0,9,0,44,4.66,53
+BLIND BROOK-RYE,AP Macroeconomics,12th Grade,0,19,20,60,28,3.764,127
+BLIND BROOK-RYE,AP Physics 1,11th Grade,0,0,0,0,0,,0
+BLIND BROOK-RYE,AP Physics 1,12th Grade,0,9,20,40,50,4.101,119
+BLIND BROOK-RYE,AP Psychology,11th Grade,0,0,0,0,0,,0
+BLIND BROOK-RYE,AP Psychology,12th Grade,30,49,69,125,69,3.45,342
+BLIND BROOK-RYE,AP Spanish Language and Culture,11th Grade,0,0,0,0,0,,0
+BLIND BROOK-RYE,AP Spanish Language and Culture,12th Grade,0,10,98,98,49,3.729,255
+BLIND BROOK-RYE,AP Statistics,11th Grade,0,20,36,8,29,3.495,93
+BLIND BROOK-RYE,AP Statistics,12th Grade,29,18,38,20,38,3.14,143
+BLIND BROOK-RYE,AP Studio Art 2d Design,12th Grade,0,10,59,59,10,3.5,138
+BLIND BROOK-RYE,AP Studio Art Drawing,11th Grade,0,0,0,0,0,,0
+BLIND BROOK-RYE,AP Studio Art Drawing,12th Grade,0,0,0,0,0,,0
+BLIND BROOK-RYE,AP U.S. Government and Politics,12th Grade,0,0,10,58,109,4.559,177
+BLIND BROOK-RYE,AP US History,11th Grade,0,0,68,168,107,4.114,343
+BRONXVILLE,AP Art History,10th Grade,0,44,38,58,30,3.435,170
+BRONXVILLE,AP Art History,11th Grade,10,18,39,9,40,3.44,116
+BRONXVILLE,AP Art History,12th Grade,19,49,59,0,19,2.664,146
+BRONXVILLE,AP Biology,10th Grade,0,0,0,0,0,,0
+BRONXVILLE,AP Biology,11th Grade,0,0,29,87,77,4.249,193
+BRONXVILLE,AP Biology,12th Grade,0,0,20,57,49,4.23,126
+BRONXVILLE,AP Calculus AB,12th Grade,0,10,79,159,57,3.862,305
+BRONXVILLE,AP Calculus BC,11th Grade,0,0,0,0,0,,0
+BRONXVILLE,AP Calculus BC,12th Grade,0,0,9,88,148,4.567,245
+BRONXVILLE,AP Chemistry,10th Grade,0,0,89,117,92,4.01,298
+BRONXVILLE,AP Chemistry,11th Grade,0,9,27,18,0,3.167,54
+BRONXVILLE,AP Chemistry,12th Grade,0,0,0,0,0,,0
+BRONXVILLE,AP Chinese Language and Culture,10th Grade,0,0,0,0,0,,0
+BRONXVILLE,AP Chinese Language and Culture,11th Grade,0,0,0,0,0,,0
+BRONXVILLE,AP Chinese Language and Culture,12th Grade,0,0,0,0,0,,0
+BRONXVILLE,AP Comparative Government and Politics,11th Grade,0,0,0,0,0,,0
+BRONXVILLE,AP Computer Science Principles,10th Grade,0,0,88,125,58,3.889,271
+BRONXVILLE,AP Computer Science Principles,11th Grade,0,40,176,79,118,3.666,413
+BRONXVILLE,AP Computer Science Principles,12th Grade,20,10,88,119,58,3.627,295
+BRONXVILLE,AP Environmental Science,10th Grade,0,0,0,0,0,,0
+BRONXVILLE,AP Environmental Science,11th Grade,0,0,30,117,39,4.048,186
+BRONXVILLE,AP Environmental Science,12th Grade,0,10,10,79,49,4.128,148
+BRONXVILLE,AP European History,11th Grade,0,0,0,0,0,,0
+BRONXVILLE,AP French Language and Culture,11th Grade,0,0,0,0,0,,0
+BRONXVILLE,AP French Language and Culture,12th Grade,0,49,69,20,20,3.07,158
+BRONXVILLE,AP Italian Language and Culture,12th Grade,0,0,0,0,0,,0
+BRONXVILLE,AP Language and Comp,11th Grade,20,130,250,298,280,3.703,978
+BRONXVILLE,AP Language and Comp,12th Grade,0,0,0,0,0,,0
+BRONXVILLE,AP Language and Comp,Not HS,0,0,0,0,0,,0
+BRONXVILLE,"AP Latin (Virgil, Catullus and Horace)",12th Grade,16,16,8,0,0,1.8,40
+BRONXVILLE,AP Literature and Comp,12th Grade,0,0,118,207,146,4.059,471
+BRONXVILLE,AP Macroeconomics,11th Grade,0,0,0,0,0,,0
+BRONXVILLE,AP Macroeconomics,12th Grade,0,50,100,180,229,4.052,559
+BRONXVILLE,AP Microeconomics,11th Grade,0,0,0,0,0,,0
+BRONXVILLE,AP Microeconomics,12th Grade,10,0,60,150,339,4.445,559
+BRONXVILLE,AP Music Theory,10th Grade,0,0,0,0,0,,0
+BRONXVILLE,AP Music Theory,11th Grade,0,0,0,0,0,,0
+BRONXVILLE,AP Physics 1,11th Grade,0,20,58,69,98,4.0,245
+BRONXVILLE,AP Physics 1,12th Grade,0,28,10,38,19,3.505,95
+BRONXVILLE,AP Physics 2,12th Grade,9,36,49,0,20,2.877,114
+BRONXVILLE,AP Physics C: Electricity and Magnetism,10th Grade,0,0,0,0,0,,0
+BRONXVILLE,AP Physics C: Mechanics,10th Grade,0,0,0,0,0,,0
+BRONXVILLE,AP Psychology,10th Grade,0,0,0,0,0,,0
+BRONXVILLE,AP Psychology,11th Grade,0,0,0,0,0,,0
+BRONXVILLE,AP Spanish Language and Culture,11th Grade,0,0,0,0,0,,0
+BRONXVILLE,AP Spanish Language and Culture,12th Grade,9,50,168,69,20,3.13,316
+BRONXVILLE,AP Statistics,11th Grade,0,0,0,20,58,4.744,78
+BRONXVILLE,AP Statistics,12th Grade,0,0,10,20,58,4.545,88
+BRONXVILLE,AP Studio Art 2d Design,12th Grade,0,19,39,48,0,3.274,106
+BRONXVILLE,AP Studio Art 3d Design,12th Grade,0,0,0,0,0,,0
+BRONXVILLE,AP Studio Art Drawing,11th Grade,0,0,0,0,0,,0
+BRONXVILLE,AP Studio Art Drawing,12th Grade,0,0,86,37,0,3.301,123
+BRONXVILLE,AP U.S. Government and Politics,12th Grade,0,0,0,0,0,,0
+BRONXVILLE,AP US History,11th Grade,0,0,60,189,355,4.488,604
+BRONXVILLE,AP World History,10th Grade,0,20,150,528,294,4.105,992
+BYRAM HILLS,AP Biology,11th Grade,0,0,39,38,108,4.373,185
+BYRAM HILLS,AP Biology,12th Grade,0,0,19,38,37,4.191,94
+BYRAM HILLS,AP Calculus AB,12th Grade,10,135,50,119,60,3.225,374
+BYRAM HILLS,AP Calculus BC,12th Grade,0,0,0,37,114,4.755,151
+BYRAM HILLS,AP Chemistry,11th Grade,0,0,18,29,57,4.375,104
+BYRAM HILLS,AP Chemistry,12th Grade,0,0,0,0,0,,0
+BYRAM HILLS,AP Chinese Language and Culture,10th Grade,0,0,0,0,0,,0
+BYRAM HILLS,AP Chinese Language and Culture,11th Grade,0,0,0,0,0,,0
+BYRAM HILLS,AP Chinese Language and Culture,9th Grade,0,0,0,0,0,,0
+BYRAM HILLS,AP Computer Science A,10th Grade,0,0,0,0,0,,0
+BYRAM HILLS,AP Computer Science A,11th Grade,0,8,9,35,0,3.519,52
+BYRAM HILLS,AP Computer Science A,12th Grade,0,8,38,29,19,3.628,94
+BYRAM HILLS,AP Computer Science Principles,11th Grade,0,20,50,30,19,3.403,119
+BYRAM HILLS,AP Computer Science Principles,12th Grade,0,59,108,69,10,3.122,246
+BYRAM HILLS,AP Environmental Science,11th Grade,0,78,40,119,29,3.372,266
+BYRAM HILLS,AP Environmental Science,12th Grade,27,109,97,88,0,2.766,321
+BYRAM HILLS,AP European History,12th Grade,10,20,98,119,118,3.863,365
+BYRAM HILLS,AP French Language and Culture,12th Grade,0,0,30,38,9,3.727,77
+BYRAM HILLS,AP German Language and Culture,10th Grade,0,0,0,0,0,,0
+BYRAM HILLS,AP Human Geography,12th Grade,87,108,89,59,48,2.675,391
+BYRAM HILLS,AP Italian Language and Culture,12th Grade,70,9,19,10,0,1.713,108
+BYRAM HILLS,AP Language and Comp,11th Grade,0,10,118,244,135,3.994,507
+BYRAM HILLS,AP Literature and Comp,12th Grade,0,10,40,159,167,4.285,376
+BYRAM HILLS,AP Macroeconomics,10th Grade,0,0,0,0,0,,0
+BYRAM HILLS,AP Macroeconomics,11th Grade,0,0,0,0,0,,0
+BYRAM HILLS,AP Microeconomics,10th Grade,0,0,0,0,0,,0
+BYRAM HILLS,AP Music Theory,11th Grade,0,0,0,0,0,,0
+BYRAM HILLS,AP Music Theory,12th Grade,0,0,0,0,0,,0
+BYRAM HILLS,AP Physics 1,11th Grade,0,19,49,28,0,3.094,96
+BYRAM HILLS,AP Physics 1,12th Grade,0,18,9,18,0,3.0,45
+BYRAM HILLS,AP Physics C: Electricity and Magnetism,12th Grade,39,58,0,0,9,1.887,106
+BYRAM HILLS,AP Physics C: Mechanics,12th Grade,19,9,20,29,29,3.377,106
+BYRAM HILLS,AP Psychology,12th Grade,0,0,0,0,0,,0
+BYRAM HILLS,AP Spanish Language and Culture,11th Grade,0,0,0,0,0,,0
+BYRAM HILLS,AP Spanish Language and Culture,12th Grade,0,0,39,36,19,3.787,94
+BYRAM HILLS,AP Statistics,11th Grade,20,50,39,77,69,3.49,255
+BYRAM HILLS,AP Statistics,12th Grade,50,127,50,50,30,2.619,307
+BYRAM HILLS,AP Studio Art 2d Design,11th Grade,0,0,126,50,39,3.595,215
+BYRAM HILLS,AP Studio Art 2d Design,12th Grade,0,0,17,37,37,4.22,91
+BYRAM HILLS,AP Studio Art 3d Design,12th Grade,0,0,0,0,0,,0
+BYRAM HILLS,AP Studio Art Drawing,12th Grade,0,0,40,10,9,3.475,59
+BYRAM HILLS,AP U.S. Government and Politics,12th Grade,0,50,168,178,127,3.73,523
+BYRAM HILLS,AP US History,11th Grade,20,10,90,628,338,4.155,1086
+BYRAM HILLS,AP World History,10th Grade,0,0,60,367,348,4.372,775
+CHAPPAQUA,AP Biology,11th Grade,0,80,280,478,360,3.933,1198
+CHAPPAQUA,AP Biology,12th Grade,0,9,79,116,179,4.214,383
+CHAPPAQUA,AP Biology,9th Grade,0,0,0,0,0,,0
+CHAPPAQUA,AP Calculus AB,11th Grade,0,0,0,0,0,,0
+CHAPPAQUA,AP Calculus AB,12th Grade,0,40,87,313,407,4.283,847
+CHAPPAQUA,AP Calculus BC,11th Grade,0,0,0,0,319,5.0,319
+CHAPPAQUA,AP Calculus BC,12th Grade,0,0,0,0,62,5.0,62
+CHAPPAQUA,AP Chemistry,11th Grade,0,0,39,175,337,4.541,551
+CHAPPAQUA,AP Chemistry,12th Grade,0,0,0,0,0,,0
+CHAPPAQUA,AP Chinese Language and Culture,11th Grade,0,0,0,0,0,,0
+CHAPPAQUA,AP Chinese Language and Culture,9th Grade,0,0,0,0,0,,0
+CHAPPAQUA,AP Computer Science A,10th Grade,0,0,35,58,39,4.03,132
+CHAPPAQUA,AP Computer Science A,11th Grade,0,0,27,9,58,4.33,94
+CHAPPAQUA,AP Computer Science A,12th Grade,0,0,0,0,0,,0
+CHAPPAQUA,AP Computer Science A,9th Grade,0,9,0,9,27,4.2,45
+CHAPPAQUA,AP Computer Science Principles,10th Grade,0,0,0,16,24,4.6,40
+CHAPPAQUA,AP Computer Science Principles,11th Grade,0,0,0,0,0,,0
+CHAPPAQUA,AP Computer Science Principles,9th Grade,0,0,0,0,45,5.0,45
+CHAPPAQUA,AP Environmental Science,11th Grade,187,70,59,120,80,2.682,516
+CHAPPAQUA,AP Environmental Science,12th Grade,148,89,108,158,39,2.725,542
+CHAPPAQUA,AP French Language and Culture,12th Grade,18,28,60,40,20,3.096,166
+CHAPPAQUA,AP German Language and Culture,11th Grade,0,0,0,0,0,,0
+CHAPPAQUA,AP Human Geography,10th Grade,0,0,0,0,0,,0
+CHAPPAQUA,AP Japanese Language and Culture,10th Grade,0,0,0,0,0,,0
+CHAPPAQUA,AP Language and Comp,11th Grade,0,0,0,0,0,,0
+CHAPPAQUA,AP Language and Comp,12th Grade,0,0,0,0,0,,0
+CHAPPAQUA,"AP Latin (Virgil, Catullus and Horace)",12th Grade,0,18,37,29,0,3.131,84
+CHAPPAQUA,AP Literature and Comp,12th Grade,0,49,157,218,269,4.02,693
+CHAPPAQUA,AP Macroeconomics,10th Grade,0,0,0,0,0,,0
+CHAPPAQUA,AP Macroeconomics,11th Grade,0,0,0,0,0,,0
+CHAPPAQUA,AP Macroeconomics,9th Grade,0,0,0,0,0,,0
+CHAPPAQUA,AP Microeconomics,10th Grade,0,0,0,0,0,,0
+CHAPPAQUA,AP Microeconomics,11th Grade,0,0,0,0,0,,0
+CHAPPAQUA,AP Microeconomics,9th Grade,0,0,0,0,0,,0
+CHAPPAQUA,AP Music Theory,10th Grade,0,0,0,0,0,,0
+CHAPPAQUA,AP Music Theory,11th Grade,0,0,0,0,0,,0
+CHAPPAQUA,AP Music Theory,12th Grade,0,0,0,0,0,,0
+CHAPPAQUA,AP Physics 1,11th Grade,60,80,168,219,90,3.323,617
+CHAPPAQUA,AP Physics 1,12th Grade,396,189,119,98,0,1.899,802
+CHAPPAQUA,AP Physics C: Electricity and Magnetism,12th Grade,79,109,90,20,70,2.709,368
+CHAPPAQUA,AP Physics C: Mechanics,12th Grade,29,39,100,80,120,3.606,368
+CHAPPAQUA,AP Precalculus,10th Grade,0,0,0,0,0,,0
+CHAPPAQUA,AP Psychology,10th Grade,0,0,0,0,0,,0
+CHAPPAQUA,AP Psychology,12th Grade,79,117,180,188,30,2.955,594
+CHAPPAQUA,AP Seminar,11th Grade,0,19,149,127,139,3.889,434
+CHAPPAQUA,AP Seminar,12th Grade,10,49,118,29,29,3.077,235
+CHAPPAQUA,AP Spanish Language and Culture,10th Grade,0,0,0,17,44,4.721,61
+CHAPPAQUA,AP Spanish Language and Culture,11th Grade,0,0,0,0,0,,0
+CHAPPAQUA,AP Spanish Language and Culture,12th Grade,10,110,219,290,28,3.329,657
+CHAPPAQUA,AP Statistics,10th Grade,0,0,0,0,0,,0
+CHAPPAQUA,AP Statistics,12th Grade,20,20,88,99,120,3.804,347
+CHAPPAQUA,AP Studio Art 2d Design,11th Grade,0,0,0,0,0,,0
+CHAPPAQUA,AP Studio Art 2d Design,12th Grade,0,0,105,35,8,3.345,148
+CHAPPAQUA,AP Studio Art 3d Design,12th Grade,0,19,19,37,0,3.24,75
+CHAPPAQUA,AP Studio Art Drawing,12th Grade,0,0,0,0,0,,0
+CHAPPAQUA,AP U.S. Government and Politics,12th Grade,140,260,458,880,700,3.714,2438
+CHAPPAQUA,AP US History,11th Grade,10,168,350,776,788,4.034,2092
+CROTON HARMON,AP Biology,10th Grade,0,58,97,39,0,2.902,194
+CROTON HARMON,AP Biology,11th Grade,0,29,45,20,0,2.904,94
+CROTON HARMON,AP Biology,12th Grade,27,39,32,18,0,2.353,116
+CROTON HARMON,AP Calculus AB,12th Grade,0,0,0,30,87,4.744,117
+CROTON HARMON,AP Calculus BC,11th Grade,0,0,0,0,0,,0
+CROTON HARMON,AP Calculus BC,12th Grade,0,0,8,9,52,4.638,69
+CROTON HARMON,AP Chemistry,10th Grade,10,49,96,39,47,3.266,241
+CROTON HARMON,AP Comparative Government and Politics,12th Grade,59,50,109,39,0,2.498,257
+CROTON HARMON,AP Computer Science A,12th Grade,0,0,0,0,0,,0
+CROTON HARMON,AP Environmental Science,11th Grade,49,110,58,59,40,2.782,316
+CROTON HARMON,AP Environmental Science,12th Grade,10,48,40,40,18,3.051,156
+CROTON HARMON,AP French Language and Culture,10th Grade,0,0,0,0,0,,0
+CROTON HARMON,AP French Language and Culture,11th Grade,0,0,0,0,0,,0
+CROTON HARMON,AP French Language and Culture,12th Grade,0,29,29,0,0,2.5,58
+CROTON HARMON,AP Language and Comp,11th Grade,18,78,156,129,118,3.503,499
+CROTON HARMON,AP Literature and Comp,11th Grade,0,0,0,0,0,,0
+CROTON HARMON,AP Literature and Comp,12th Grade,50,38,87,126,77,3.376,378
+CROTON HARMON,AP Macroeconomics,11th Grade,0,0,0,0,0,,0
+CROTON HARMON,AP Macroeconomics,12th Grade,140,179,107,70,10,2.271,506
+CROTON HARMON,AP Microeconomics,11th Grade,0,0,0,0,0,,0
+CROTON HARMON,AP Physics 1,11th Grade,40,116,77,79,20,2.768,332
+CROTON HARMON,AP Physics 1,12th Grade,32,15,0,8,0,1.709,55
+CROTON HARMON,AP Physics C: Electricity and Magnetism,12th Grade,0,0,0,0,0,,0
+CROTON HARMON,AP Physics C: Mechanics,11th Grade,0,0,0,0,0,,0
+CROTON HARMON,AP Physics C: Mechanics,12th Grade,0,25,25,27,9,3.233,86
+CROTON HARMON,AP Psychology,12th Grade,28,10,40,10,0,2.364,88
+CROTON HARMON,AP Spanish Language and Culture,12th Grade,0,50,137,39,9,3.03,235
+CROTON HARMON,AP Statistics,10th Grade,0,0,0,0,0,,0
+CROTON HARMON,AP Statistics,11th Grade,0,0,0,0,0,,0
+CROTON HARMON,AP Statistics,12th Grade,0,18,25,18,0,3.0,61
+CROTON HARMON,AP Studio Art 2d Design,11th Grade,0,0,0,24,16,4.4,40
+CROTON HARMON,AP Studio Art 2d Design,12th Grade,0,0,0,0,0,,0
+CROTON HARMON,AP Studio Art Drawing,11th Grade,0,0,0,0,0,,0
+CROTON HARMON,AP Studio Art Drawing,12th Grade,0,0,0,0,0,,0
+CROTON HARMON,AP US History,11th Grade,0,50,128,281,90,3.749,549
+CROTON HARMON,AP World History,10th Grade,0,50,137,322,99,3.773,608
+CROTON HARMON,AP World History,11th Grade,0,0,0,0,0,,0
+DOBBS FERRY,AP Calculus BC,11th Grade,0,0,0,0,0,,0
+DOBBS FERRY,AP Computer Science Principles,10th Grade,0,0,0,0,0,,0
+DOBBS FERRY,AP Computer Science Principles,11th Grade,0,0,0,0,0,,0
+DOBBS FERRY,AP Computer Science Principles,12th Grade,10,47,38,39,9,2.93,143
+DOBBS FERRY,AP Computer Science Principles,9th Grade,0,0,0,0,0,,0
+DOBBS FERRY,AP World History,10th Grade,0,98,168,350,90,3.612,706
+DOBBS FERRY,IB Biology - SL,10th Grade,0,0,7,21,7,4.0,35
+DOBBS FERRY,IB Biology - SL,11th Grade,0,0,0,0,0,,0
+DOBBS FERRY,IB Biology - SL,Not HS,0,0,0,0,0,,0
+DOBBS FERRY,IB Chemistry - SL,10th Grade,0,0,0,16,64,4.8,80
+DOBBS FERRY,IB Chemistry - SL,11th Grade,0,30,68,73,9,3.339,180
+DOBBS FERRY,IB Chemistry - SL,12th Grade,8,30,66,30,0,2.881,134
+DOBBS FERRY,IB Chemistry - SL,Not HS,0,0,0,0,0,,0
+DOBBS FERRY,IB Film - HL,11th Grade,0,0,56,57,10,3.626,123
+DOBBS FERRY,IB Film - HL,12th Grade,0,0,43,0,9,3.346,52
+DOBBS FERRY,IB Film - HL,Not HS,0,0,0,0,0,,0
+DOBBS FERRY,IB History HL: History of the Americas,10th Grade,0,0,36,46,77,4.258,159
+DOBBS FERRY,IB History HL: History of the Americas,11th Grade,0,0,30,115,58,4.138,203
+DOBBS FERRY,IB History HL: History of the Americas,Not HS,0,0,0,0,0,,0
+DOBBS FERRY,IB Language A: Literature - English - HL,10th Grade,0,0,20,105,67,4.245,192
+DOBBS FERRY,IB Language A: Literature - English - HL,11th Grade,0,0,19,188,10,3.959,217
+DOBBS FERRY,IB Language A: Literature - English - SL,10th Grade,0,37,77,29,0,2.944,143
+DOBBS FERRY,IB Language A: Literature - English - SL,11th Grade,10,10,38,61,10,3.395,129
+DOBBS FERRY,IB Language A: Literature - English - SL,Not HS,0,0,0,0,0,,0
+DOBBS FERRY,IB Language Ab Initio - Spanish - SL,10th Grade,0,0,0,0,0,,0
+DOBBS FERRY,IB Language Ab Initio - Spanish - SL,11th Grade,16,8,8,8,0,2.2,40
+DOBBS FERRY,IB Language B - French - SL,10th Grade,0,0,0,40,0,4.0,40
+DOBBS FERRY,IB Language B - French - SL,11th Grade,0,0,0,0,0,,0
+DOBBS FERRY,IB Language B - Italian - SL,10th Grade,0,0,0,0,0,,0
+DOBBS FERRY,IB Language B - Italian - SL,11th Grade,0,8,30,14,0,3.115,52
+DOBBS FERRY,IB Language B - Spanish - SL,10th Grade,0,0,9,46,44,4.354,99
+DOBBS FERRY,IB Language B - Spanish - SL,11th Grade,0,0,0,18,54,4.75,72
+DOBBS FERRY,IB Language B - Spanish - SL,12th Grade,0,0,0,0,0,,0
+DOBBS FERRY,IB Language B - Spanish - SL,Not HS,0,0,0,0,0,,0
+DOBBS FERRY,IB Mathematics: Analysis and approaches - HL,11th Grade,10,20,10,49,30,3.58,119
+DOBBS FERRY,IB Mathematics: Analysis and approaches - HL,12th Grade,0,0,0,0,0,,0
+DOBBS FERRY,IB Mathematics: Analysis and approaches - HL,Not HS,0,0,0,0,0,,0
+DOBBS FERRY,IB Mathematics: Analysis and approaches - SL,11th Grade,117,68,49,10,30,2.153,274
+DOBBS FERRY,IB Mathematics: Analysis and approaches - SL,12th Grade,55,39,59,19,10,2.396,182
+DOBBS FERRY,IB Music - SL,11th Grade,0,0,0,0,0,,0
+DOBBS FERRY,IB Physics - SL,11th Grade,9,0,17,8,16,3.44,50
+DOBBS FERRY,IB Physics - SL,12th Grade,0,8,8,16,14,3.783,46
+DOBBS FERRY,IB Visual Arts - HL,11th Grade,0,0,17,35,0,3.673,52
+DOBBS FERRY,IB Visual Arts - HL,12th Grade,0,0,22,24,0,3.522,46
+EASTCHESTER,AP Biology,11th Grade,0,0,0,0,0,,0
+EASTCHESTER,AP Biology,12th Grade,0,30,140,157,59,3.635,386
+EASTCHESTER,AP Calculus AB,11th Grade,0,0,0,0,0,,0
+EASTCHESTER,AP Calculus AB,12th Grade,0,10,58,136,274,4.41,478
+EASTCHESTER,AP Calculus BC,12th Grade,0,20,19,30,146,4.405,215
+EASTCHESTER,AP Chemistry,11th Grade,0,0,9,20,115,4.736,144
+EASTCHESTER,AP Chemistry,12th Grade,0,0,0,35,35,4.5,70
+EASTCHESTER,AP Computer Science A,10th Grade,0,0,0,0,0,,0
+EASTCHESTER,AP Computer Science A,11th Grade,0,0,0,0,0,,0
+EASTCHESTER,AP Computer Science A,12th Grade,0,0,64,29,77,4.076,170
+EASTCHESTER,AP Computer Science Principles,10th Grade,0,0,60,98,48,3.942,206
+EASTCHESTER,AP Computer Science Principles,11th Grade,0,9,57,77,19,3.654,162
+EASTCHESTER,AP Computer Science Principles,12th Grade,0,9,20,28,10,3.582,67
+EASTCHESTER,AP Environmental Science,10th Grade,0,0,0,0,0,,0
+EASTCHESTER,AP Environmental Science,11th Grade,0,0,0,0,0,,0
+EASTCHESTER,AP Environmental Science,12th Grade,20,87,0,57,0,2.573,164
+EASTCHESTER,AP Environmental Science,9th Grade,0,10,30,110,126,4.275,276
+EASTCHESTER,AP European History,10th Grade,0,0,38,57,38,4.0,133
+EASTCHESTER,AP European History,11th Grade,8,9,18,9,9,3.038,53
+EASTCHESTER,AP European History,12th Grade,8,8,8,16,0,2.8,40
+EASTCHESTER,AP French Language and Culture,12th Grade,0,0,0,0,0,,0
+EASTCHESTER,AP German Language and Culture,10th Grade,0,0,0,0,0,,0
+EASTCHESTER,AP German Language and Culture,12th Grade,0,0,0,0,0,,0
+EASTCHESTER,AP Italian Language and Culture,12th Grade,9,80,39,69,9,2.947,206
+EASTCHESTER,AP Japanese Language and Culture,10th Grade,0,0,0,0,45,5.0,45
+EASTCHESTER,AP Japanese Language and Culture,11th Grade,0,0,0,0,0,,0
+EASTCHESTER,AP Japanese Language and Culture,12th Grade,0,0,0,0,0,,0
+EASTCHESTER,AP Language and Comp,11th Grade,0,20,58,177,80,3.946,335
+EASTCHESTER,AP Literature and Comp,12th Grade,10,20,79,106,178,4.074,393
+EASTCHESTER,AP Macroeconomics,10th Grade,0,0,0,0,0,,0
+EASTCHESTER,AP Microeconomics,10th Grade,0,0,0,0,0,,0
+EASTCHESTER,AP Physics C: Electricity and Magnetism,12th Grade,0,10,9,55,56,4.208,130
+EASTCHESTER,AP Physics C: Mechanics,12th Grade,0,0,29,54,47,4.138,130
+EASTCHESTER,AP Psychology,11th Grade,0,10,0,66,156,4.586,232
+EASTCHESTER,AP Psychology,12th Grade,18,0,69,89,67,3.77,243
+EASTCHESTER,AP Spanish Language and Culture,11th Grade,0,0,0,0,0,,0
+EASTCHESTER,AP Spanish Language and Culture,12th Grade,0,70,137,40,47,3.218,294
+EASTCHESTER,AP Statistics,11th Grade,0,0,16,24,16,4.0,56
+EASTCHESTER,AP Statistics,12th Grade,0,0,9,56,27,4.196,92
+EASTCHESTER,AP Studio Art 2d Design,12th Grade,0,0,9,18,18,4.2,45
+EASTCHESTER,AP U.S. Government and Politics,12th Grade,20,190,449,140,237,3.371,1036
+EASTCHESTER,AP U.S. Government and Politics,9th Grade,0,0,0,0,0,,0
+EASTCHESTER,AP US History,11th Grade,29,69,280,339,90,3.486,807
+EASTCHESTER,AP World History,10th Grade,0,70,80,227,138,3.841,515
+EASTCHESTER,AP World History,11th Grade,0,0,0,0,0,,0
+EASTCHESTER,AP World History,12th Grade,0,0,0,0,0,,0
+EASTCHESTER,AP World History,Not HS,0,0,0,0,0,,0
+EDGEMONT,AP Biology,11th Grade,0,0,70,199,360,4.461,629
+EDGEMONT,AP Biology,12th Grade,0,10,56,10,18,3.383,94
+EDGEMONT,AP Calculus AB,12th Grade,29,80,78,158,60,3.346,405
+EDGEMONT,AP Calculus BC,11th Grade,0,0,0,0,61,5.0,61
+EDGEMONT,AP Calculus BC,12th Grade,0,29,30,110,89,4.004,258
+EDGEMONT,AP Chemistry,11th Grade,0,0,0,96,107,4.527,203
+EDGEMONT,AP Chemistry,12th Grade,0,0,0,0,0,,0
+EDGEMONT,AP Chinese Language and Culture,10th Grade,0,0,0,0,0,,0
+EDGEMONT,AP Computer Science A,11th Grade,0,0,18,0,83,4.644,101
+EDGEMONT,AP Computer Science A,12th Grade,0,0,37,10,19,3.727,66
+EDGEMONT,AP Computer Science Principles,10th Grade,0,9,50,58,188,4.393,305
+EDGEMONT,AP Computer Science Principles,11th Grade,0,9,38,38,38,3.854,123
+EDGEMONT,AP Computer Science Principles,12th Grade,0,20,90,66,49,3.64,225
+EDGEMONT,AP Environmental Science,11th Grade,0,69,68,137,20,3.367,294
+EDGEMONT,AP Environmental Science,12th Grade,30,80,130,118,30,3.098,388
+EDGEMONT,AP European History,10th Grade,0,0,10,228,279,4.52,517
+EDGEMONT,AP French Language and Culture,12th Grade,0,0,0,0,0,,0
+EDGEMONT,AP Human Geography,11th Grade,0,0,0,0,0,,0
+EDGEMONT,"AP Latin (Virgil, Catullus and Horace)",12th Grade,0,8,34,27,8,3.455,77
+EDGEMONT,AP Literature and Comp,11th Grade,0,0,20,135,120,4.364,275
+EDGEMONT,AP Macroeconomics,12th Grade,20,99,268,229,99,3.403,715
+EDGEMONT,AP Music Theory,11th Grade,16,16,16,0,16,2.75,64
+EDGEMONT,AP Music Theory,12th Grade,18,32,9,9,8,2.434,76
+EDGEMONT,AP Physics 1,9th Grade,0,0,0,0,0,,0
+EDGEMONT,AP Physics C: Electricity and Magnetism,11th Grade,0,0,0,0,0,,0
+EDGEMONT,AP Physics C: Mechanics,11th Grade,0,0,0,8,40,4.833,48
+EDGEMONT,AP Physics C: Mechanics,12th Grade,30,69,187,159,80,3.362,525
+EDGEMONT,AP Psychology,11th Grade,57,59,50,138,140,3.552,444
+EDGEMONT,AP Psychology,12th Grade,10,58,10,28,20,2.921,126
+EDGEMONT,AP Spanish Language and Culture,11th Grade,0,0,0,0,0,,0
+EDGEMONT,AP Spanish Language and Culture,12th Grade,0,0,0,0,0,,0
+EDGEMONT,AP Statistics,11th Grade,0,0,0,20,75,4.789,95
+EDGEMONT,AP Statistics,12th Grade,9,39,20,119,99,3.909,286
+EDGEMONT,AP Studio Art 2d Design,11th Grade,0,17,46,20,30,3.558,113
+EDGEMONT,AP Studio Art 2d Design,12th Grade,0,0,0,0,0,,0
+EDGEMONT,AP Studio Art 3d Design,12th Grade,0,0,0,0,0,,0
+EDGEMONT,AP Studio Art Drawing,11th Grade,0,0,0,0,0,,0
+EDGEMONT,AP Studio Art Drawing,12th Grade,0,0,0,0,0,,0
+EDGEMONT,AP U.S. Government and Politics,12th Grade,10,0,30,190,297,4.45,527
+EDGEMONT,AP US History,11th Grade,0,0,0,114,298,4.723,412
+ELMSFORD,AP Biology,11th Grade,0,0,0,0,0,,0
+ELMSFORD,AP Biology,12th Grade,9,26,37,8,0,2.55,80
+ELMSFORD,AP Calculus AB,11th Grade,0,0,0,0,0,,0
+ELMSFORD,AP Calculus AB,12th Grade,8,32,0,7,0,2.128,47
+ELMSFORD,AP Calculus BC,11th Grade,0,0,0,0,0,,0
+ELMSFORD,AP Computer Science A,11th Grade,0,0,0,0,0,,0
+ELMSFORD,AP Computer Science A,12th Grade,0,0,0,0,0,,0
+ELMSFORD,AP European History,10th Grade,0,79,67,60,0,2.908,206
+ELMSFORD,AP Language and Comp,11th Grade,0,86,18,46,10,2.875,160
+ELMSFORD,AP Physics 1,11th Grade,0,0,0,0,0,,0
+ELMSFORD,AP Physics 2,11th Grade,0,0,0,0,0,,0
+ELMSFORD,AP Psychology,11th Grade,0,0,0,0,0,,0
+ELMSFORD,AP Psychology,12th Grade,57,0,18,27,9,2.378,111
+ELMSFORD,AP U.S. Government and Politics,12th Grade,0,47,39,38,56,3.572,180
+ELMSFORD,AP US History,11th Grade,0,37,50,58,29,3.454,174
+GREENBURGH,AP European History,9th Grade,70,109,99,60,0,2.441,338
+GREENBURGH,AP German Language and Culture,9th Grade,0,0,0,0,0,,0
+GREENBURGH,AP Japanese Language and Culture,11th Grade,0,0,0,0,0,,0
+GREENBURGH,AP Music Theory,11th Grade,0,0,0,0,0,,0
+GREENBURGH,AP Precalculus,11th Grade,0,0,0,0,0,,0
+GREENBURGH,AP Spanish Language and Culture,10th Grade,0,40,30,50,30,3.467,150
+GREENBURGH,AP Spanish Language and Culture,12th Grade,0,0,0,0,0,,0
+GREENBURGH,AP World History,10th Grade,9,189,99,49,20,2.678,366
+GREENBURGH,AP World History,11th Grade,0,0,0,0,0,,0
+GREENBURGH,IB Biology - SL,11th Grade,0,0,0,0,0,,0
+GREENBURGH,IB Biology - SL,12th Grade,0,0,0,0,0,,0
+GREENBURGH,IB Biology - SL,9th Grade,0,0,0,0,0,,0
+GREENBURGH,IB Biology - SL,Not HS,0,0,0,0,0,,0
+GREENBURGH,IB Chemistry - SL,10th Grade,0,0,0,0,0,,0
+GREENBURGH,IB Chemistry - SL,11th Grade,0,0,0,0,0,,0
+GREENBURGH,IB Chemistry - SL,12th Grade,0,0,0,0,0,,0
+GREENBURGH,IB Chemistry - SL,9th Grade,0,0,0,0,0,,0
+GREENBURGH,IB Chemistry - SL,Not HS,0,0,0,0,0,,0
+GREENBURGH,IB Environmental Systems - SL,10th Grade,0,0,0,0,0,,0
+GREENBURGH,IB Environmental Systems - SL,11th Grade,0,0,0,0,0,,0
+GREENBURGH,IB Environmental Systems - SL,12th Grade,0,0,12,18,0,3.6,30
+GREENBURGH,IB Environmental Systems - SL,9th Grade,0,0,12,12,6,3.8,30
+GREENBURGH,IB Environmental Systems - SL,Not HS,0,0,0,0,0,,0
+GREENBURGH,IB History HL: History of the Americas,10th Grade,0,0,23,15,15,3.849,53
+GREENBURGH,IB History HL: History of the Americas,11th Grade,0,0,0,0,0,,0
+GREENBURGH,IB History HL: History of the Americas,12th Grade,0,9,56,42,20,3.575,127
+GREENBURGH,IB History HL: History of the Americas,9th Grade,0,8,12,0,0,2.6,20
+GREENBURGH,IB History HL: History of the Americas,Not HS,0,9,18,35,26,3.886,88
+GREENBURGH,IB Language A: Language and Literature - English - HL,10th Grade,0,0,7,34,7,4.0,48
+GREENBURGH,IB Language A: Language and Literature - English - HL,11th Grade,0,0,0,0,0,,0
+GREENBURGH,IB Language A: Language and Literature - English - HL,12th Grade,0,0,20,134,10,3.939,164
+GREENBURGH,IB Language A: Language and Literature - English - HL,9th Grade,0,0,6,32,7,4.022,45
+GREENBURGH,IB Language A: Language and Literature - English - HL,Not HS,0,0,36,56,45,4.066,137
+GREENBURGH,IB Language Ab Initio - Chinese - SL,10th Grade,0,0,0,0,0,,0
+GREENBURGH,IB Language Ab Initio - Chinese - SL,11th Grade,0,0,0,0,0,,0
+GREENBURGH,IB Language Ab Initio - Chinese - SL,12th Grade,0,0,7,21,14,4.167,42
+GREENBURGH,IB Language Ab Initio - Chinese - SL,9th Grade,0,0,0,0,0,,0
+GREENBURGH,IB Language Ab Initio - Chinese - SL,Not HS,0,8,32,8,7,3.255,55
+GREENBURGH,IB Language B - Spanish - SL,10th Grade,0,0,0,0,0,,0
+GREENBURGH,IB Language B - Spanish - SL,12th Grade,0,0,0,8,16,4.667,24
+GREENBURGH,IB Language B - Spanish - SL,9th Grade,0,0,0,0,0,,0
+GREENBURGH,IB Language B - Spanish - SL,Not HS,0,0,0,0,0,,0
+GREENBURGH,IB Mathematics: Analysis and approaches - HL,10th Grade,0,0,0,0,0,,0
+GREENBURGH,IB Mathematics: Analysis and approaches - HL,11th Grade,0,0,0,0,0,,0
+GREENBURGH,IB Mathematics: Analysis and approaches - HL,12th Grade,0,33,44,0,0,2.571,77
+GREENBURGH,IB Mathematics: Analysis and approaches - HL,9th Grade,0,0,0,0,0,,0
+GREENBURGH,IB Mathematics: Analysis and approaches - HL,Not HS,0,24,16,0,0,2.4,40
+GREENBURGH,IB Music - HL,10th Grade,0,0,0,0,0,,0
+GREENBURGH,IB Music - HL,11th Grade,0,0,0,0,0,,0
+GREENBURGH,IB Music - HL,12th Grade,0,7,28,0,0,2.8,35
+GREENBURGH,IB Music - HL,9th Grade,0,0,0,0,0,,0
+GREENBURGH,IB Music - HL,Not HS,0,0,0,0,0,,0
+GREENBURGH,IB Music - SL,10th Grade,0,0,0,0,0,,0
+GREENBURGH,IB Music - SL,11th Grade,0,0,0,0,0,,0
+GREENBURGH,IB Music - SL,12th Grade,0,0,0,0,0,,0
+GREENBURGH,IB Music - SL,Not HS,0,0,0,0,0,,0
+GREENBURGH,"IB Sports, Exercise, and Health Science - SL",10th Grade,0,0,0,0,0,,0
+GREENBURGH,"IB Sports, Exercise, and Health Science - SL",11th Grade,0,0,14,21,0,3.6,35
+GREENBURGH,"IB Sports, Exercise, and Health Science - SL",12th Grade,0,0,0,0,0,,0
+GREENBURGH,"IB Sports, Exercise, and Health Science - SL",9th Grade,0,0,0,0,0,,0
+GREENBURGH,"IB Sports, Exercise, and Health Science - SL",Not HS,6,13,14,14,0,2.766,47
+GREENBURGH,IB Visual Arts - HL,10th Grade,0,0,0,0,0,,0
+GREENBURGH,IB Visual Arts - HL,12th Grade,0,0,0,0,0,,0
+GREENBURGH,IB Visual Arts - HL,9th Grade,0,0,0,0,0,,0
+GREENBURGH,IB Visual Arts - HL,Not HS,0,0,0,0,0,,0
+GREENBURGH,IB Visual Arts - SL,10th Grade,0,0,0,0,0,,0
+GREENBURGH,IB Visual Arts - SL,12th Grade,0,0,0,0,0,,0
+GREENBURGH,IB Visual Arts - SL,9th Grade,0,0,0,0,0,,0
+GREENBURGH,IB Visual Arts - SL,Not HS,0,0,0,0,0,,0
+HARRISON,AP Calculus BC,11th Grade,10,68,120,49,150,3.657,397
+HARRISON,AP Calculus BC,12th Grade,19,118,47,10,20,2.505,214
+HARRISON,AP Chemistry,10th Grade,0,0,0,0,0,,0
+HARRISON,AP Chinese Language and Culture,10th Grade,0,0,0,0,0,,0
+HARRISON,AP Comparative Government and Politics,9th Grade,0,0,0,0,0,,0
+HARRISON,AP Computer Science A,10th Grade,0,0,0,0,0,,0
+HARRISON,AP Computer Science A,11th Grade,0,0,0,30,0,4.0,30
+HARRISON,AP Computer Science A,12th Grade,0,0,19,47,18,3.988,84
+HARRISON,AP European History,9th Grade,0,0,0,0,0,,0
+HARRISON,AP French Language and Culture,10th Grade,0,0,0,0,0,,0
+HARRISON,AP French Language and Culture,12th Grade,0,0,0,0,0,,0
+HARRISON,AP Human Geography,11th Grade,0,0,0,0,0,,0
+HARRISON,AP Human Geography,9th Grade,0,0,0,0,0,,0
+HARRISON,AP Japanese Language and Culture,11th Grade,0,0,0,0,0,,0
+HARRISON,AP Language and Comp,9th Grade,0,0,0,0,0,,0
+HARRISON,AP Literature and Comp,9th Grade,0,0,0,0,0,,0
+HARRISON,AP Physics 1,11th Grade,45,90,68,50,20,2.67,273
+HARRISON,AP Physics 1,12th Grade,0,0,0,0,0,,0
+HARRISON,AP Spanish Language and Culture,11th Grade,0,0,0,0,0,,0
+HARRISON,AP U.S. Government and Politics,9th Grade,0,0,0,0,0,,0
+HARRISON,AP US History,11th Grade,0,0,0,0,0,,0
+HARRISON,AP World History,10th Grade,30,408,359,687,210,3.377,1694
+HARRISON,AP World History,11th Grade,0,0,0,0,0,,0
+HARRISON,IB Biology - HL,12th Grade,0,9,98,197,88,3.929,392
+HARRISON,IB Business and Management - HL,12th Grade,10,10,58,205,248,4.264,531
+HARRISON,IB Business and Management - SL,12th Grade,0,0,6,42,18,4.182,66
+HARRISON,IB Dance - HL,12th Grade,0,0,0,0,30,5.0,30
+HARRISON,IB Dance - SL,12th Grade,0,0,9,27,9,4.0,45
+HARRISON,IB Design Technology - HL,12th Grade,0,0,9,9,18,4.25,36
+HARRISON,IB Economics - SL,12th Grade,0,30,128,139,99,3.775,396
+HARRISON,IB History - HL,12th Grade,0,50,260,307,320,3.957,937
+HARRISON,IB History - SL,12th Grade,9,10,67,104,10,3.48,200
+HARRISON,IB Language A: Language and Literature - English - SL,11th Grade,0,0,0,0,0,,0
+HARRISON,IB Language A: Language and Literature - English - SL,12th Grade,0,39,369,857,599,4.082,1864
+HARRISON,IB Language A: Language and Literature - French - HL,12th Grade,0,0,0,9,19,4.679,28
+HARRISON,IB Language A: Language and Literature - French - SL,12th Grade,0,0,0,0,21,5.0,21
+HARRISON,IB Language A: Language and Literature - Italian - HL,12th Grade,0,0,0,0,0,,0
+HARRISON,IB Language A: Language and Literature - Italian - SL,12th Grade,0,0,37,108,89,4.222,234
+HARRISON,IB Language A: Language and Literature - Spanish - HL,12th Grade,0,0,0,10,40,4.8,50
+HARRISON,IB Language A: Language and Literature - Spanish - SL,12th Grade,0,0,10,178,339,4.624,527
+HARRISON,IB Language A: Literature - English - HL,12th Grade,0,0,30,179,209,4.428,418
+HARRISON,IB Language Ab Initio - Spanish - SL,12th Grade,0,17,27,9,35,3.705,88
+HARRISON,IB Mathematics: Analysis and approaches - SL,12th Grade,10,69,330,290,110,3.52,809
+HARRISON,IB Mathematics: Applications and interpretation - SL,11th Grade,0,0,39,38,70,4.211,147
+HARRISON,IB Mathematics: Applications and interpretation - SL,12th Grade,90,267,308,229,90,2.961,984
+HARRISON,IB Music - HL,12th Grade,0,0,0,0,0,,0
+HARRISON,IB Physics - HL,12th Grade,0,80,230,148,170,3.65,628
+HARRISON,IB Physics - SL,12th Grade,0,9,58,29,10,3.377,106
+HARRISON,IB Psychology - HL,12th Grade,18,60,199,307,247,3.848,831
+HARRISON,IB Psychology - SL,11th Grade,0,25,9,8,18,3.317,60
+HARRISON,IB Psychology - SL,12th Grade,0,32,10,36,0,3.051,78
+HARRISON,"IB Sports, Exercise, and Health Science - SL",12th Grade,0,30,189,307,89,3.74,615
+HARRISON,IB Theatre Arts - HL,12th Grade,0,0,0,0,0,,0
+HARRISON,IB Theatre Arts - SL,12th Grade,0,0,0,0,0,,0
+HARRISON,IB Visual Arts - HL,12th Grade,0,0,28,48,86,4.358,162
+HARRISON,IB Visual Arts - SL,12th Grade,0,0,0,21,7,4.25,28
+HASTINGS ON HUDSON,AP Biology,11th Grade,0,115,184,120,169,3.583,588
+HASTINGS ON HUDSON,AP Biology,12th Grade,0,58,88,68,19,3.206,233
+HASTINGS ON HUDSON,AP Calculus AB,11th Grade,0,0,0,0,0,,0
+HASTINGS ON HUDSON,AP Calculus AB,12th Grade,0,20,48,98,49,3.819,215
+HASTINGS ON HUDSON,AP Chemistry,11th Grade,0,0,0,36,9,4.2,45
+HASTINGS ON HUDSON,AP Chemistry,12th Grade,0,8,17,43,0,3.515,68
+HASTINGS ON HUDSON,AP Comparative Government and Politics,11th Grade,0,0,0,0,0,,0
+HASTINGS ON HUDSON,AP Computer Science A,11th Grade,0,0,0,0,0,,0
+HASTINGS ON HUDSON,AP Computer Science Principles,10th Grade,0,0,0,0,0,,0
+HASTINGS ON HUDSON,AP Computer Science Principles,11th Grade,0,10,10,10,50,4.25,80
+HASTINGS ON HUDSON,AP Computer Science Principles,12th Grade,0,0,0,0,0,,0
+HASTINGS ON HUDSON,AP Environmental Science,11th Grade,20,38,20,58,19,3.116,155
+HASTINGS ON HUDSON,AP Environmental Science,12th Grade,0,29,99,99,59,3.657,286
+HASTINGS ON HUDSON,AP European History,12th Grade,58,69,30,58,40,2.816,255
+HASTINGS ON HUDSON,AP German Language and Culture,10th Grade,0,0,0,0,0,,0
+HASTINGS ON HUDSON,AP Literature and Comp,12th Grade,10,29,78,214,160,3.988,491
+HASTINGS ON HUDSON,AP Macroeconomics,12th Grade,10,18,49,99,108,3.975,284
+HASTINGS ON HUDSON,AP Microeconomics,11th Grade,0,0,0,0,0,,0
+HASTINGS ON HUDSON,AP Microeconomics,12th Grade,0,0,0,0,0,,0
+HASTINGS ON HUDSON,AP Music Theory,11th Grade,0,0,0,0,0,,0
+HASTINGS ON HUDSON,AP Music Theory,12th Grade,0,0,0,0,0,,0
+HASTINGS ON HUDSON,AP Physics C: Electricity and Magnetism,12th Grade,0,18,9,9,9,3.2,45
+HASTINGS ON HUDSON,AP Physics C: Mechanics,11th Grade,0,8,29,19,19,3.653,75
+HASTINGS ON HUDSON,AP Physics C: Mechanics,12th Grade,8,20,20,38,18,3.365,104
+HASTINGS ON HUDSON,AP Psychology,11th Grade,0,0,8,24,8,4.0,40
+HASTINGS ON HUDSON,AP Psychology,12th Grade,194,168,209,80,9,2.306,660
+HASTINGS ON HUDSON,AP Spanish Language and Culture,11th Grade,0,0,0,0,0,,0
+HASTINGS ON HUDSON,AP Statistics,12th Grade,0,0,0,47,65,4.58,112
+HASTINGS ON HUDSON,AP Studio Art 2d Design,12th Grade,0,0,108,48,39,3.646,195
+HASTINGS ON HUDSON,AP Studio Art 3d Design,12th Grade,0,0,0,0,0,,0
+HASTINGS ON HUDSON,AP US History,11th Grade,10,59,118,186,138,3.75,511
+HASTINGS ON HUDSON,AP US History,12th Grade,0,0,0,0,0,,0
+HASTINGS ON HUDSON,AP World History,10th Grade,0,0,0,0,0,,0
+HASTINGS ON HUDSON,AP World History,11th Grade,0,0,0,0,0,,0
+HENDRICK HUDSON,AP Biology,12th Grade,27,0,87,19,0,2.737,133
+HENDRICK HUDSON,AP Calculus AB,12th Grade,0,40,60,119,49,3.66,268
+HENDRICK HUDSON,AP Calculus BC,12th Grade,0,0,8,69,87,4.482,164
+HENDRICK HUDSON,AP Chemistry,11th Grade,0,20,57,68,0,3.331,145
+HENDRICK HUDSON,AP Chemistry,12th Grade,0,0,0,0,0,,0
+HENDRICK HUDSON,AP Computer Science Principles,12th Grade,0,7,28,0,7,3.167,42
+HENDRICK HUDSON,AP Environmental Science,11th Grade,8,28,9,37,8,3.1,90
+HENDRICK HUDSON,AP Environmental Science,12th Grade,0,0,0,0,0,,0
+HENDRICK HUDSON,AP European History,11th Grade,0,0,0,27,18,4.4,45
+HENDRICK HUDSON,AP European History,12th Grade,0,0,0,0,0,,0
+HENDRICK HUDSON,AP French Language and Culture,12th Grade,0,17,18,18,0,3.019,53
+HENDRICK HUDSON,AP Italian Language and Culture,11th Grade,0,0,0,0,0,,0
+HENDRICK HUDSON,AP Italian Language and Culture,12th Grade,0,8,30,37,35,3.9,110
+HENDRICK HUDSON,AP Language and Comp,11th Grade,0,90,99,178,50,3.451,417
+HENDRICK HUDSON,AP Literature and Comp,12th Grade,9,30,127,40,149,3.817,355
+HENDRICK HUDSON,AP Macroeconomics,12th Grade,0,0,0,0,0,,0
+HENDRICK HUDSON,AP Microeconomics,12th Grade,0,0,0,0,0,,0
+HENDRICK HUDSON,AP Music Theory,10th Grade,0,0,0,0,0,,0
+HENDRICK HUDSON,AP Music Theory,11th Grade,0,0,0,0,0,,0
+HENDRICK HUDSON,AP Music Theory,12th Grade,0,0,0,0,0,,0
+HENDRICK HUDSON,AP Physics C: Electricity and Magnetism,12th Grade,76,30,0,0,0,1.283,106
+HENDRICK HUDSON,AP Physics C: Mechanics,12th Grade,37,40,10,19,0,2.104,106
+HENDRICK HUDSON,AP Psychology,11th Grade,48,39,86,79,79,3.308,331
+HENDRICK HUDSON,AP Psychology,12th Grade,30,28,40,76,59,3.455,233
+HENDRICK HUDSON,AP Seminar,10th Grade,0,0,0,0,0,,0
+HENDRICK HUDSON,AP Seminar,11th Grade,0,7,21,7,0,3.0,35
+HENDRICK HUDSON,AP Spanish Language and Culture,11th Grade,0,0,0,0,0,,0
+HENDRICK HUDSON,AP Spanish Language and Culture,12th Grade,0,0,59,107,79,4.082,245
+HENDRICK HUDSON,AP Statistics,11th Grade,0,0,0,0,0,,0
+HENDRICK HUDSON,AP Statistics,12th Grade,0,30,20,38,17,3.4,105
+HENDRICK HUDSON,AP Studio Art 2d Design,11th Grade,0,0,0,0,0,,0
+HENDRICK HUDSON,AP Studio Art 2d Design,12th Grade,0,6,24,0,0,2.8,30
+HENDRICK HUDSON,AP US History,11th Grade,10,59,126,239,90,3.649,524
+HENDRICK HUDSON,AP World History,10th Grade,0,30,87,157,29,3.611,303
+IRVINGTON,AP Biology,11th Grade,9,0,37,39,74,4.063,159
+IRVINGTON,AP Biology,12th Grade,0,20,9,19,49,4.0,97
+IRVINGTON,AP Calculus AB,11th Grade,0,0,0,0,0,,0
+IRVINGTON,AP Calculus AB,12th Grade,10,109,59,86,20,2.989,284
+IRVINGTON,AP Calculus BC,11th Grade,0,0,0,0,0,,0
+IRVINGTON,AP Calculus BC,12th Grade,0,30,50,99,37,3.662,216
+IRVINGTON,AP Chemistry,11th Grade,0,0,39,136,60,4.089,235
+IRVINGTON,AP Chemistry,12th Grade,0,0,0,0,0,,0
+IRVINGTON,AP Computer Science A,11th Grade,0,10,0,19,67,4.49,96
+IRVINGTON,AP Computer Science A,12th Grade,9,9,9,30,20,3.558,77
+IRVINGTON,AP Environmental Science,10th Grade,0,0,0,0,0,,0
+IRVINGTON,AP Environmental Science,11th Grade,0,9,19,37,39,4.019,104
+IRVINGTON,AP Environmental Science,12th Grade,29,47,60,110,80,3.506,326
+IRVINGTON,AP European History,12th Grade,0,10,20,207,58,4.061,295
+IRVINGTON,AP French Language and Culture,11th Grade,0,0,0,0,0,,0
+IRVINGTON,AP French Language and Culture,12th Grade,0,30,79,58,10,3.271,177
+IRVINGTON,AP Language and Comp,11th Grade,0,0,0,0,0,,0
+IRVINGTON,AP Language and Comp,12th Grade,0,0,0,0,0,,0
+IRVINGTON,"AP Latin (Virgil, Catullus and Horace)",12th Grade,28,10,48,10,0,2.417,96
+IRVINGTON,AP Literature and Comp,11th Grade,0,0,0,0,0,,0
+IRVINGTON,AP Literature and Comp,12th Grade,69,48,204,120,89,3.211,530
+IRVINGTON,AP Macroeconomics,11th Grade,0,9,27,16,26,3.756,78
+IRVINGTON,AP Macroeconomics,12th Grade,167,189,197,109,20,2.452,682
+IRVINGTON,AP Microeconomics,11th Grade,0,0,8,8,24,4.4,40
+IRVINGTON,AP Microeconomics,12th Grade,10,89,119,60,19,2.963,297
+IRVINGTON,AP Music Theory,11th Grade,0,0,0,0,0,,0
+IRVINGTON,AP Precalculus,12th Grade,0,0,0,0,0,,0
+IRVINGTON,AP Psychology,11th Grade,0,0,8,27,51,4.5,86
+IRVINGTON,AP Psychology,12th Grade,18,18,18,10,20,2.952,84
+IRVINGTON,AP Spanish Language and Culture,10th Grade,0,0,0,0,0,,0
+IRVINGTON,AP Spanish Language and Culture,12th Grade,0,37,206,59,27,3.231,329
+IRVINGTON,AP Statistics,11th Grade,0,0,0,0,0,,0
+IRVINGTON,AP Statistics,12th Grade,10,0,29,28,29,3.688,96
+IRVINGTON,AP Studio Art 3d Design,12th Grade,0,0,0,0,0,,0
+IRVINGTON,AP Studio Art Drawing,11th Grade,0,0,0,0,0,,0
+IRVINGTON,AP Studio Art Drawing,12th Grade,0,0,0,0,0,,0
+IRVINGTON,AP US History,11th Grade,0,30,169,458,300,4.074,957
+IRVINGTON,AP World History,10th Grade,0,0,10,109,243,4.644,362
+KATONAH LEWISBORO,AP Biology,11th Grade,9,40,148,110,99,3.616,406
+KATONAH LEWISBORO,AP Biology,12th Grade,9,48,87,40,58,3.372,242
+KATONAH LEWISBORO,AP Calculus AB,12th Grade,0,10,50,106,79,4.037,245
+KATONAH LEWISBORO,AP Calculus BC,12th Grade,0,9,19,10,55,4.194,93
+KATONAH LEWISBORO,AP Chemistry,11th Grade,0,9,18,18,9,3.5,54
+KATONAH LEWISBORO,AP Chemistry,12th Grade,19,20,38,49,19,3.2,145
+KATONAH LEWISBORO,AP Computer Science A,10th Grade,9,0,0,35,18,3.855,62
+KATONAH LEWISBORO,AP Computer Science A,11th Grade,57,37,0,29,18,2.39,141
+KATONAH LEWISBORO,AP Computer Science A,12th Grade,0,0,0,0,0,,0
+KATONAH LEWISBORO,AP Computer Science Principles,10th Grade,0,0,0,0,0,,0
+KATONAH LEWISBORO,AP Computer Science Principles,11th Grade,0,0,0,0,0,,0
+KATONAH LEWISBORO,AP Computer Science Principles,12th Grade,8,24,8,0,0,2.0,40
+KATONAH LEWISBORO,AP Environmental Science,11th Grade,0,17,26,17,0,3.0,60
+KATONAH LEWISBORO,AP Environmental Science,12th Grade,37,59,59,66,0,2.697,221
+KATONAH LEWISBORO,AP European History,10th Grade,10,28,347,379,80,3.582,844
+KATONAH LEWISBORO,AP French Language and Culture,11th Grade,0,0,0,0,0,,0
+KATONAH LEWISBORO,AP French Language and Culture,12th Grade,0,16,8,16,0,3.0,40
+KATONAH LEWISBORO,AP Language and Comp,12th Grade,9,20,70,96,76,3.775,271
+KATONAH LEWISBORO,AP Literature and Comp,11th Grade,0,10,116,345,189,4.08,660
+KATONAH LEWISBORO,AP Literature and Comp,12th Grade,9,10,39,67,20,3.545,145
+KATONAH LEWISBORO,AP Macroeconomics,12th Grade,138,249,336,120,50,2.658,893
+KATONAH LEWISBORO,AP Physics 1,10th Grade,0,0,0,0,0,,0
+KATONAH LEWISBORO,AP Physics 1,11th Grade,77,96,118,80,98,3.055,469
+KATONAH LEWISBORO,AP Physics 1,12th Grade,167,69,49,10,0,1.668,295
+KATONAH LEWISBORO,AP Physics C: Electricity and Magnetism,12th Grade,40,59,29,30,9,2.455,167
+KATONAH LEWISBORO,AP Physics C: Mechanics,12th Grade,19,28,49,0,46,3.183,142
+KATONAH LEWISBORO,AP Psychology,11th Grade,29,39,109,189,318,4.064,684
+KATONAH LEWISBORO,AP Psychology,12th Grade,38,30,108,60,89,3.406,325
+KATONAH LEWISBORO,AP Spanish Language and Culture,11th Grade,0,0,0,0,0,,0
+KATONAH LEWISBORO,AP Spanish Language and Culture,12th Grade,0,0,30,118,66,4.168,214
+KATONAH LEWISBORO,AP Statistics,11th Grade,10,19,39,30,0,2.908,98
+KATONAH LEWISBORO,AP Statistics,12th Grade,286,108,50,10,0,1.524,454
+KATONAH LEWISBORO,AP Studio Art 2d Design,11th Grade,0,7,23,8,8,3.37,46
+KATONAH LEWISBORO,AP Studio Art 2d Design,12th Grade,0,0,0,0,0,,0
+KATONAH LEWISBORO,AP Studio Art 3d Design,11th Grade,0,0,0,0,0,,0
+KATONAH LEWISBORO,AP Studio Art 3d Design,12th Grade,0,0,0,0,0,,0
+KATONAH LEWISBORO,AP Studio Art Drawing,12th Grade,0,0,0,0,0,,0
+KATONAH LEWISBORO,AP U.S. Government and Politics,12th Grade,79,170,289,188,190,3.262,916
+KATONAH LEWISBORO,AP US History,10th Grade,0,0,0,0,0,,0
+KATONAH LEWISBORO,AP US History,11th Grade,20,168,328,799,270,3.714,1585
+LAKELAND,AP Biology,11th Grade,20,58,140,158,39,3.333,415
+LAKELAND,AP Biology,12th Grade,49,98,162,89,65,3.05,463
+LAKELAND,AP Calculus AB,12th Grade,0,59,69,65,117,3.774,310
+LAKELAND,AP Calculus BC,11th Grade,0,0,0,0,0,,0
+LAKELAND,AP Calculus BC,12th Grade,0,29,0,37,112,4.303,178
+LAKELAND,AP Chemistry,11th Grade,0,40,157,96,82,3.587,375
+LAKELAND,AP Chemistry,12th Grade,0,16,8,16,0,3.0,40
+LAKELAND,AP Computer Science Principles,10th Grade,0,0,0,0,0,,0
+LAKELAND,AP Computer Science Principles,11th Grade,0,10,28,15,9,3.371,62
+LAKELAND,AP Computer Science Principles,12th Grade,0,0,0,0,0,,0
+LAKELAND,AP Environmental Science,11th Grade,7,15,35,23,14,3.234,94
+LAKELAND,AP Environmental Science,12th Grade,56,59,96,88,10,2.796,309
+LAKELAND,AP Human Geography,11th Grade,0,0,0,0,0,,0
+LAKELAND,AP Human Geography,12th Grade,57,29,35,76,67,3.254,264
+LAKELAND,AP Italian Language and Culture,12th Grade,0,0,0,0,0,,0
+LAKELAND,AP Language and Comp,11th Grade,59,289,417,486,317,3.455,1568
+LAKELAND,AP Literature and Comp,12th Grade,10,20,195,341,167,3.866,733
+LAKELAND,AP Macroeconomics,11th Grade,0,0,0,0,0,,0
+LAKELAND,AP Macroeconomics,12th Grade,90,466,416,378,299,3.2,1649
+LAKELAND,AP Physics 1,11th Grade,29,96,96,78,19,2.881,318
+LAKELAND,AP Physics 1,12th Grade,48,138,90,59,20,2.62,355
+LAKELAND,AP Physics 2,12th Grade,17,29,20,10,0,2.303,76
+LAKELAND,AP Physics C: Electricity and Magnetism,12th Grade,0,0,0,0,0,,0
+LAKELAND,AP Physics C: Mechanics,11th Grade,0,0,0,0,0,,0
+LAKELAND,AP Physics C: Mechanics,12th Grade,0,0,0,0,0,,0
+LAKELAND,AP Psychology,11th Grade,20,30,143,116,85,3.548,394
+LAKELAND,AP Psychology,12th Grade,86,39,89,102,39,2.913,355
+LAKELAND,AP Spanish Language and Culture,10th Grade,0,0,0,0,0,,0
+LAKELAND,AP Spanish Language and Culture,11th Grade,0,9,0,18,26,4.151,53
+LAKELAND,AP Spanish Language and Culture,12th Grade,10,108,164,119,77,3.303,478
+LAKELAND,AP Statistics,11th Grade,0,10,20,47,85,4.278,162
+LAKELAND,AP Statistics,12th Grade,8,35,66,48,18,3.189,175
+LAKELAND,AP Studio Art 2d Design,11th Grade,0,0,0,0,0,,0
+LAKELAND,AP Studio Art 2d Design,12th Grade,0,8,29,29,0,3.318,66
+LAKELAND,AP Studio Art Drawing,11th Grade,0,0,0,0,0,,0
+LAKELAND,AP Studio Art Drawing,12th Grade,0,6,18,6,0,3.0,30
+LAKELAND,AP US History,11th Grade,10,70,239,445,318,3.916,1082
+LAKELAND,AP World History,10th Grade,10,230,210,495,198,3.561,1143
+MAMARONECK,AP Biology,11th Grade,0,0,0,0,0,,0
+MAMARONECK,AP Biology,12th Grade,10,40,110,180,128,3.803,468
+MAMARONECK,AP Calculus AB,12th Grade,20,187,149,137,20,2.903,513
+MAMARONECK,AP Calculus BC,12th Grade,60,240,260,320,288,3.459,1168
+MAMARONECK,AP Chemistry,10th Grade,0,0,0,0,0,,0
+MAMARONECK,AP Chemistry,11th Grade,0,0,24,16,0,3.4,40
+MAMARONECK,AP Chemistry,12th Grade,0,0,58,97,20,3.783,175
+MAMARONECK,AP Chinese Language and Culture,11th Grade,0,0,0,0,0,,0
+MAMARONECK,AP Computer Science A,11th Grade,0,0,10,95,157,4.561,262
+MAMARONECK,AP Computer Science A,12th Grade,0,0,0,0,0,,0
+MAMARONECK,AP Environmental Science,12th Grade,60,267,268,646,110,3.355,1351
+MAMARONECK,AP European History,12th Grade,10,78,100,268,159,3.793,615
+MAMARONECK,AP French Language and Culture,11th Grade,0,0,9,16,36,4.443,61
+MAMARONECK,AP French Language and Culture,12th Grade,10,57,138,47,10,2.962,262
+MAMARONECK,AP Human Geography,10th Grade,0,0,0,0,0,,0
+MAMARONECK,AP Language and Comp,11th Grade,79,418,539,749,450,3.48,2235
+MAMARONECK,AP Language and Comp,12th Grade,16,8,10,36,10,3.2,80
+MAMARONECK,AP Literature and Comp,11th Grade,0,9,0,28,47,4.345,84
+MAMARONECK,AP Literature and Comp,12th Grade,0,9,10,96,205,4.553,320
+MAMARONECK,AP Macroeconomics,12th Grade,30,229,390,597,700,3.878,1946
+MAMARONECK,AP Microeconomics,11th Grade,0,0,0,0,0,,0
+MAMARONECK,AP Microeconomics,12th Grade,0,0,0,0,0,,0
+MAMARONECK,AP Music Theory,11th Grade,0,35,17,0,0,2.327,52
+MAMARONECK,AP Music Theory,12th Grade,0,0,0,0,0,,0
+MAMARONECK,AP Physics 1,11th Grade,20,130,299,448,320,3.754,1217
+MAMARONECK,AP Physics 1,12th Grade,25,16,17,8,0,2.121,66
+MAMARONECK,AP Physics C: Mechanics,12th Grade,10,10,49,78,165,4.212,312
+MAMARONECK,AP Spanish Language and Culture,10th Grade,0,9,103,137,59,3.799,308
+MAMARONECK,AP Spanish Language and Culture,11th Grade,0,9,0,65,37,4.171,111
+MAMARONECK,AP Spanish Language and Culture,12th Grade,0,0,50,88,90,4.175,228
+MAMARONECK,AP Statistics,11th Grade,0,58,118,188,109,3.736,473
+MAMARONECK,AP Statistics,12th Grade,99,127,77,168,79,3.002,550
+MAMARONECK,AP Studio Art 2d Design,11th Grade,0,0,0,0,0,,0
+MAMARONECK,AP Studio Art 2d Design,12th Grade,0,27,59,76,10,3.401,172
+MAMARONECK,AP Studio Art 3d Design,12th Grade,0,20,33,30,10,3.323,93
+MAMARONECK,AP Studio Art Drawing,12th Grade,0,20,102,36,29,3.396,187
+MAMARONECK,AP U.S. Government and Politics,12th Grade,19,28,39,219,318,4.266,623
+MAMARONECK,AP US History,11th Grade,0,80,229,649,550,4.107,1508
+MAMARONECK,AP US History,12th Grade,0,0,0,0,0,,0
+MAMARONECK,AP World History,11th Grade,0,0,0,0,0,,0
+MOUNT VERNON,AP African American Studies,11th Grade,9,18,36,20,0,2.807,83
+MOUNT VERNON,AP African American Studies,12th Grade,8,9,16,27,0,3.033,60
+MOUNT VERNON,AP Biology,11th Grade,112,68,19,0,0,1.533,199
+MOUNT VERNON,AP Biology,12th Grade,10,106,46,0,0,2.222,162
+MOUNT VERNON,AP Calculus AB,12th Grade,165,64,8,0,0,1.338,237
+MOUNT VERNON,AP Chemistry,11th Grade,69,79,100,47,0,2.424,295
+MOUNT VERNON,AP Computer Science Principles,11th Grade,0,0,0,0,0,,0
+MOUNT VERNON,AP Computer Science Principles,12th Grade,28,17,27,0,0,1.986,72
+MOUNT VERNON,AP Environmental Science,12th Grade,87,9,20,19,10,2.007,145
+MOUNT VERNON,AP Language and Comp,11th Grade,185,356,126,69,0,2.107,736
+MOUNT VERNON,AP Literature and Comp,12th Grade,203,248,156,49,20,2.164,676
+MOUNT VERNON,AP Music Theory,11th Grade,0,0,0,0,0,,0
+MOUNT VERNON,AP Music Theory,12th Grade,0,0,0,0,0,,0
+MOUNT VERNON,AP Psychology,11th Grade,0,0,0,0,0,,0
+MOUNT VERNON,AP Psychology,12th Grade,245,38,10,10,0,1.29,303
+MOUNT VERNON,AP Studio Art 2d Design,12th Grade,0,0,0,0,0,,0
+MOUNT VERNON,AP U.S. Government and Politics,12th Grade,69,39,59,39,10,2.454,216
+MOUNT VERNON,AP US History,11th Grade,49,286,198,146,19,2.713,698
+MOUNT VERNON,AP World History,10th Grade,29,159,70,69,0,2.547,327
+MT PLEASANT CENT,AP Biology,11th Grade,0,19,108,98,49,3.646,274
+MT PLEASANT CENT,AP Biology,12th Grade,0,40,49,18,19,3.127,126
+MT PLEASANT CENT,AP Calculus AB,11th Grade,0,0,0,0,0,,0
+MT PLEASANT CENT,AP Calculus AB,12th Grade,99,164,48,30,10,2.111,351
+MT PLEASANT CENT,AP Calculus BC,12th Grade,0,29,0,26,19,3.473,74
+MT PLEASANT CENT,AP Computer Science A,11th Grade,18,0,9,9,9,2.8,45
+MT PLEASANT CENT,AP Computer Science A,12th Grade,0,0,0,0,0,,0
+MT PLEASANT CENT,AP Computer Science Principles,10th Grade,0,0,0,0,0,,0
+MT PLEASANT CENT,AP Computer Science Principles,11th Grade,0,0,0,0,0,,0
+MT PLEASANT CENT,AP Computer Science Principles,12th Grade,0,0,0,0,0,,0
+MT PLEASANT CENT,AP Environmental Science,11th Grade,89,96,58,19,9,2.125,271
+MT PLEASANT CENT,AP Environmental Science,12th Grade,99,88,39,78,48,2.682,352
+MT PLEASANT CENT,AP Language and Comp,11th Grade,50,110,137,169,20,2.998,486
+MT PLEASANT CENT,AP Literature and Comp,12th Grade,19,9,49,27,39,3.406,143
+MT PLEASANT CENT,AP Macroeconomics,12th Grade,10,48,100,155,101,3.698,414
+MT PLEASANT CENT,AP Physics 1,12th Grade,0,37,20,50,0,3.121,107
+MT PLEASANT CENT,AP Research,11th Grade,0,0,9,18,26,4.321,53
+MT PLEASANT CENT,AP Research,12th Grade,0,0,0,0,0,,0
+MT PLEASANT CENT,AP Seminar,10th Grade,0,0,0,0,0,,0
+MT PLEASANT CENT,AP Seminar,11th Grade,0,0,14,14,7,3.8,35
+MT PLEASANT CENT,AP Spanish Language and Culture,12th Grade,0,9,28,29,25,3.769,91
+MT PLEASANT CENT,AP Statistics,11th Grade,10,58,118,89,0,3.04,275
+MT PLEASANT CENT,AP Statistics,12th Grade,34,0,26,0,9,2.275,69
+MT PLEASANT CENT,AP Studio Art 2d Design,12th Grade,0,0,0,0,0,,0
+MT PLEASANT CENT,AP Studio Art 3d Design,12th Grade,0,0,0,0,0,,0
+MT PLEASANT CENT,AP Studio Art Drawing,12th Grade,0,0,0,0,0,,0
+MT PLEASANT CENT,AP U.S. Government and Politics,12th Grade,0,0,99,86,174,4.209,359
+MT PLEASANT CENT,AP US History,11th Grade,0,28,89,139,38,3.636,294
+MT PLEASANT CENT,AP World History,10th Grade,0,88,110,225,109,3.667,532
+NEW ROCHELLE,AP Biology,10th Grade,0,0,0,0,0,,0
+NEW ROCHELLE,AP Biology,11th Grade,0,10,65,86,58,3.877,219
+NEW ROCHELLE,AP Biology,12th Grade,10,30,80,29,60,3.474,209
+NEW ROCHELLE,AP Calculus AB,11th Grade,0,26,8,17,9,3.15,60
+NEW ROCHELLE,AP Calculus AB,12th Grade,0,160,249,220,69,3.284,698
+NEW ROCHELLE,AP Calculus BC,11th Grade,0,0,0,50,201,4.801,251
+NEW ROCHELLE,AP Calculus BC,12th Grade,0,0,0,29,156,4.843,185
+NEW ROCHELLE,AP Chemistry,10th Grade,0,0,0,0,0,,0
+NEW ROCHELLE,AP Chemistry,11th Grade,0,0,0,0,0,,0
+NEW ROCHELLE,AP Chemistry,12th Grade,7,0,21,14,0,3.0,42
+NEW ROCHELLE,AP Chinese Language and Culture,11th Grade,0,0,8,15,24,4.34,47
+NEW ROCHELLE,AP Computer Science A,11th Grade,37,16,18,26,10,2.589,107
+NEW ROCHELLE,AP Computer Science A,12th Grade,85,47,47,0,9,1.941,188
+NEW ROCHELLE,AP Computer Science Principles,10th Grade,9,17,65,56,10,3.261,157
+NEW ROCHELLE,AP Computer Science Principles,11th Grade,37,58,87,47,20,2.819,249
+NEW ROCHELLE,AP Computer Science Principles,12th Grade,60,139,129,40,9,2.467,377
+NEW ROCHELLE,AP Computer Science Principles,9th Grade,7,7,35,0,0,2.571,49
+NEW ROCHELLE,AP Environmental Science,11th Grade,10,20,59,100,49,3.664,238
+NEW ROCHELLE,AP Environmental Science,12th Grade,18,9,29,36,19,3.261,111
+NEW ROCHELLE,AP European History,12th Grade,0,0,0,0,0,,0
+NEW ROCHELLE,AP French Language and Culture,10th Grade,0,0,0,0,0,,0
+NEW ROCHELLE,AP French Language and Culture,11th Grade,0,0,0,0,0,,0
+NEW ROCHELLE,AP French Language and Culture,12th Grade,0,0,0,0,0,,0
+NEW ROCHELLE,AP Human Geography,10th Grade,0,0,0,0,0,,0
+NEW ROCHELLE,AP Human Geography,11th Grade,35,9,8,7,16,2.467,75
+NEW ROCHELLE,AP Human Geography,12th Grade,40,49,39,19,97,3.344,244
+NEW ROCHELLE,AP Italian Language and Culture,11th Grade,0,0,0,0,0,,0
+NEW ROCHELLE,AP Italian Language and Culture,12th Grade,0,0,0,0,0,,0
+NEW ROCHELLE,AP Language and Comp,11th Grade,110,310,419,389,199,3.18,1427
+NEW ROCHELLE,AP Language and Comp,12th Grade,0,0,0,0,0,,0
+NEW ROCHELLE,AP Literature and Comp,12th Grade,0,100,260,170,90,3.403,620
+NEW ROCHELLE,AP Macroeconomics,12th Grade,10,80,149,120,69,3.369,428
+NEW ROCHELLE,AP Physics 1,10th Grade,40,128,78,89,39,2.89,374
+NEW ROCHELLE,AP Physics 1,11th Grade,28,45,9,36,10,2.648,128
+NEW ROCHELLE,AP Physics 1,12th Grade,14,7,0,7,7,2.6,35
+NEW ROCHELLE,AP Physics C: Electricity and Magnetism,11th Grade,0,8,0,8,31,4.319,47
+NEW ROCHELLE,AP Physics C: Electricity and Magnetism,12th Grade,0,43,8,8,9,2.75,68
+NEW ROCHELLE,AP Physics C: Mechanics,11th Grade,0,0,0,8,39,4.83,47
+NEW ROCHELLE,AP Physics C: Mechanics,12th Grade,9,24,26,8,17,3.0,84
+NEW ROCHELLE,AP Precalculus,11th Grade,0,0,0,0,0,,0
+NEW ROCHELLE,AP Precalculus,12th Grade,29,68,159,67,0,2.817,323
+NEW ROCHELLE,AP Psychology,11th Grade,98,40,30,60,20,2.452,248
+NEW ROCHELLE,AP Psychology,12th Grade,78,50,50,49,29,2.613,256
+NEW ROCHELLE,AP Research,11th Grade,0,0,0,0,0,,0
+NEW ROCHELLE,AP Research,12th Grade,9,8,34,9,29,3.461,89
+NEW ROCHELLE,AP Seminar,11th Grade,0,10,89,50,19,3.464,168
+NEW ROCHELLE,AP Spanish Language and Culture,10th Grade,0,0,0,0,0,,0
+NEW ROCHELLE,AP Spanish Language and Culture,11th Grade,0,40,50,169,189,4.132,448
+NEW ROCHELLE,AP Spanish Language and Culture,12th Grade,0,39,75,40,49,3.488,203
+NEW ROCHELLE,AP Spanish Literature and Culture,11th Grade,0,0,0,0,0,,0
+NEW ROCHELLE,AP Spanish Literature and Culture,12th Grade,10,19,38,48,10,3.232,125
+NEW ROCHELLE,AP Statistics,11th Grade,18,18,27,37,0,2.83,100
+NEW ROCHELLE,AP Statistics,12th Grade,178,130,70,70,60,2.417,508
+NEW ROCHELLE,AP Studio Art 2d Design,10th Grade,0,0,0,0,0,,0
+NEW ROCHELLE,AP Studio Art 2d Design,11th Grade,0,0,0,0,0,,0
+NEW ROCHELLE,AP Studio Art 2d Design,12th Grade,0,0,16,15,30,4.23,61
+NEW ROCHELLE,AP Studio Art 3d Design,10th Grade,0,0,0,0,0,,0
+NEW ROCHELLE,AP Studio Art 3d Design,11th Grade,0,8,16,16,0,3.2,40
+NEW ROCHELLE,AP Studio Art 3d Design,12th Grade,0,0,0,0,0,,0
+NEW ROCHELLE,AP Studio Art Drawing,11th Grade,0,0,10,29,20,4.169,59
+NEW ROCHELLE,AP Studio Art Drawing,12th Grade,0,0,0,0,0,,0
+NEW ROCHELLE,AP U.S. Government and Politics,12th Grade,60,129,140,150,130,3.264,609
+NEW ROCHELLE,AP US History,10th Grade,0,0,0,0,0,,0
+NEW ROCHELLE,AP US History,11th Grade,40,280,625,488,189,3.312,1622
+NEW ROCHELLE,AP US History,12th Grade,0,0,0,0,0,,0
+NEW ROCHELLE,AP World History,10th Grade,90,569,450,620,140,3.081,1869
+NORTH SALEM,AP Biology,11th Grade,0,20,46,10,20,3.312,96
+NORTH SALEM,AP Biology,12th Grade,0,38,47,30,37,3.434,152
+NORTH SALEM,AP Calculus AB,11th Grade,0,0,0,38,30,4.441,68
+NORTH SALEM,AP Calculus AB,12th Grade,0,10,20,67,29,3.913,126
+NORTH SALEM,AP Calculus BC,10th Grade,0,0,0,0,0,,0
+NORTH SALEM,AP Calculus BC,12th Grade,10,9,0,19,36,3.838,74
+NORTH SALEM,AP Computer Science Principles,10th Grade,0,0,0,0,0,,0
+NORTH SALEM,AP Computer Science Principles,11th Grade,0,0,0,0,0,,0
+NORTH SALEM,AP Computer Science Principles,12th Grade,0,0,0,0,0,,0
+NORTH SALEM,AP European History,10th Grade,0,9,38,90,35,3.878,172
+NORTH SALEM,AP French Language and Culture,12th Grade,0,0,0,0,0,,0
+NORTH SALEM,AP Language and Comp,11th Grade,0,97,76,69,20,3.046,262
+NORTH SALEM,AP Literature and Comp,12th Grade,10,60,150,234,96,3.629,550
+NORTH SALEM,AP Physics 1,11th Grade,28,59,19,20,0,2.246,126
+NORTH SALEM,AP Physics 1,12th Grade,79,69,37,19,10,2.121,214
+NORTH SALEM,AP Spanish Language and Culture,11th Grade,0,0,0,0,0,,0
+NORTH SALEM,AP Spanish Language and Culture,12th Grade,0,18,9,18,9,3.333,54
+NORTH SALEM,AP Studio Art 2d Design,12th Grade,0,0,0,0,0,,0
+NORTH SALEM,AP Studio Art Drawing,12th Grade,0,0,0,0,0,,0
+NORTH SALEM,AP US History,11th Grade,0,40,98,65,40,3.432,243
+NORTH SALEM,AP World History,12th Grade,0,80,40,166,40,3.509,326
+OSSINING,AP Biology,11th Grade,27,46,19,48,30,3.047,170
+OSSINING,AP Biology,12th Grade,0,7,14,7,7,3.4,35
+OSSINING,AP Calculus AB,12th Grade,98,109,29,10,0,1.801,246
+OSSINING,AP Calculus BC,12th Grade,59,37,29,30,48,2.857,203
+OSSINING,AP Chemistry,11th Grade,0,0,0,0,0,,0
+OSSINING,AP Computer Science A,11th Grade,43,9,16,8,7,2.12,83
+OSSINING,AP Computer Science A,12th Grade,28,0,0,14,0,2.0,42
+OSSINING,AP Computer Science A,9th Grade,0,0,0,0,0,,0
+OSSINING,AP Environmental Science,10th Grade,0,0,0,0,0,,0
+OSSINING,AP Environmental Science,11th Grade,49,28,58,0,0,2.067,135
+OSSINING,AP Environmental Science,12th Grade,0,45,18,25,28,3.31,116
+OSSINING,AP Language and Comp,11th Grade,18,107,70,115,30,3.094,340
+OSSINING,AP Literature and Comp,12th Grade,7,0,26,38,48,4.008,119
+OSSINING,AP Music Theory,11th Grade,0,0,0,0,0,,0
+OSSINING,AP Music Theory,12th Grade,0,0,0,0,0,,0
+OSSINING,AP Physics 1,11th Grade,0,0,0,0,0,,0
+OSSINING,AP Precalculus,11th Grade,0,0,0,0,0,,0
+OSSINING,AP Spanish Language and Culture,11th Grade,0,0,0,0,0,,0
+OSSINING,AP Spanish Language and Culture,12th Grade,0,0,89,20,86,3.985,195
+OSSINING,AP Statistics,11th Grade,0,14,7,14,0,3.0,35
+OSSINING,AP Statistics,12th Grade,16,15,16,8,0,2.291,55
+OSSINING,AP Studio Art 2d Design,11th Grade,0,0,0,0,0,,0
+OSSINING,AP Studio Art 2d Design,12th Grade,0,0,0,0,0,,0
+OSSINING,AP U.S. Government and Politics,12th Grade,10,89,177,89,67,3.264,432
+OSSINING,AP US History,10th Grade,0,0,0,0,0,,0
+OSSINING,AP US History,11th Grade,9,109,119,87,0,2.877,324
+OSSINING,AP World History,10th Grade,0,209,177,209,29,3.093,624
+PEEKSKILL,AP African American Studies,11th Grade,0,9,39,39,9,3.5,96
+PEEKSKILL,AP African American Studies,12th Grade,0,0,0,0,0,,0
+PEEKSKILL,AP Biology,11th Grade,0,0,0,0,0,,0
+PEEKSKILL,AP Biology,12th Grade,9,67,9,0,0,2.0,85
+PEEKSKILL,AP Calculus AB,12th Grade,27,39,9,9,0,2.0,84
+PEEKSKILL,AP Computer Science A,11th Grade,83,0,9,0,0,1.196,92
+PEEKSKILL,AP Computer Science A,12th Grade,94,10,0,0,0,1.096,104
+PEEKSKILL,AP Language and Comp,11th Grade,109,278,97,69,20,2.325,573
+PEEKSKILL,AP Literature and Comp,12th Grade,67,70,80,28,0,2.282,245
+PEEKSKILL,AP Precalculus,11th Grade,27,58,59,40,10,2.732,194
+PEEKSKILL,AP Precalculus,12th Grade,0,0,0,0,0,,0
+PEEKSKILL,AP Spanish Language and Culture,11th Grade,0,0,19,179,99,4.269,297
+PEEKSKILL,AP Spanish Language and Culture,12th Grade,0,9,48,39,87,4.115,183
+PEEKSKILL,AP Spanish Literature and Culture,11th Grade,0,0,0,0,0,,0
+PEEKSKILL,AP Spanish Literature and Culture,12th Grade,0,10,38,20,0,3.147,68
+PEEKSKILL,AP U.S. Government and Politics,12th Grade,0,0,9,28,38,4.387,75
+PEEKSKILL,AP US History,11th Grade,0,19,57,76,10,3.475,162
+PEEKSKILL,AP World History,10th Grade,0,0,19,57,27,4.078,103
+PELHAM,AP Art History,10th Grade,0,0,0,0,0,,0
+PELHAM,AP Art History,11th Grade,0,0,0,0,0,,0
+PELHAM,AP Art History,12th Grade,0,0,0,0,0,,0
+PELHAM,AP Biology,11th Grade,0,0,10,20,53,4.518,83
+PELHAM,AP Biology,12th Grade,10,19,48,39,87,3.857,203
+PELHAM,AP Calculus AB,12th Grade,0,76,47,56,28,3.174,207
+PELHAM,AP Calculus BC,12th Grade,30,109,30,68,88,3.231,325
+PELHAM,AP Chemistry,11th Grade,0,0,0,47,74,4.612,121
+PELHAM,AP Chemistry,12th Grade,0,18,0,10,29,3.877,57
+PELHAM,AP Chinese Language and Culture,10th Grade,0,0,0,0,0,,0
+PELHAM,AP Chinese Language and Culture,9th Grade,0,0,0,0,0,,0
+PELHAM,AP Computer Science Principles,10th Grade,0,16,32,0,0,2.667,48
+PELHAM,AP Computer Science Principles,11th Grade,0,57,136,168,108,3.697,469
+PELHAM,AP Computer Science Principles,12th Grade,49,48,177,118,88,3.308,480
+PELHAM,AP Environmental Science,11th Grade,17,55,18,10,0,2.21,100
+PELHAM,AP Environmental Science,12th Grade,47,58,10,9,29,2.444,153
+PELHAM,AP European History,12th Grade,0,10,28,38,29,3.819,105
+PELHAM,AP Language and Comp,11th Grade,120,280,400,470,220,3.262,1490
+PELHAM,AP Literature and Comp,12th Grade,10,9,49,77,86,3.952,231
+PELHAM,AP Physics 1,11th Grade,40,258,177,238,30,2.946,743
+PELHAM,AP Physics 1,12th Grade,0,0,0,0,0,,0
+PELHAM,AP Physics 2,12th Grade,0,107,368,120,140,3.399,735
+PELHAM,AP Psychology,12th Grade,98,70,108,79,77,2.924,432
+PELHAM,AP Spanish Language and Culture,11th Grade,0,0,0,0,0,,0
+PELHAM,AP Spanish Language and Culture,12th Grade,0,0,24,23,0,3.489,47
+PELHAM,AP Statistics,10th Grade,0,9,47,105,126,4.213,287
+PELHAM,AP Statistics,11th Grade,0,0,0,0,0,,0
+PELHAM,AP Statistics,12th Grade,18,10,26,19,27,3.27,100
+PELHAM,AP Studio Art 2d Design,11th Grade,0,10,48,77,0,3.496,135
+PELHAM,AP Studio Art 2d Design,12th Grade,0,17,28,28,19,3.533,92
+PELHAM,AP Studio Art Drawing,11th Grade,0,10,0,20,20,4.0,50
+PELHAM,AP Studio Art Drawing,12th Grade,0,0,0,0,0,,0
+PELHAM,AP U.S. Government and Politics,12th Grade,0,39,149,130,314,4.138,632
+PELHAM,AP US History,11th Grade,0,99,339,629,410,3.914,1477
+PELHAM,AP World History,10th Grade,10,369,367,590,110,3.291,1446
+PLEASANTVILLE,AP Biology,11th Grade,0,0,47,19,19,3.671,85
+PLEASANTVILLE,AP Biology,12th Grade,0,20,38,47,30,3.644,135
+PLEASANTVILLE,AP Calculus AB,12th Grade,0,28,20,147,58,3.929,253
+PLEASANTVILLE,AP Calculus BC,12th Grade,0,0,0,9,58,4.866,67
+PLEASANTVILLE,AP Chemistry,11th Grade,0,0,29,29,19,3.87,77
+PLEASANTVILLE,AP Computer Science A,10th Grade,0,0,0,0,0,,0
+PLEASANTVILLE,AP Computer Science A,11th Grade,17,16,18,17,0,2.515,68
+PLEASANTVILLE,AP Computer Science A,12th Grade,0,0,0,0,0,,0
+PLEASANTVILLE,AP Computer Science Principles,10th Grade,0,0,0,0,0,,0
+PLEASANTVILLE,AP Computer Science Principles,11th Grade,0,0,21,14,0,3.4,35
+PLEASANTVILLE,AP Computer Science Principles,12th Grade,0,0,19,38,39,4.208,96
+PLEASANTVILLE,AP Environmental Science,11th Grade,0,0,0,0,0,,0
+PLEASANTVILLE,AP Environmental Science,12th Grade,80,97,48,39,19,2.364,283
+PLEASANTVILLE,AP French Language and Culture,12th Grade,0,10,26,20,10,3.455,66
+PLEASANTVILLE,AP Japanese Language and Culture,11th Grade,0,0,0,0,0,,0
+PLEASANTVILLE,AP Language and Comp,11th Grade,0,66,29,108,80,3.714,283
+PLEASANTVILLE,AP Literature and Comp,12th Grade,10,20,148,241,107,3.789,526
+PLEASANTVILLE,AP Macroeconomics,12th Grade,0,0,0,0,0,,0
+PLEASANTVILLE,AP Physics 1,11th Grade,0,7,7,21,0,3.4,35
+PLEASANTVILLE,AP Physics 1,12th Grade,0,27,48,39,0,3.105,114
+PLEASANTVILLE,AP Physics 2,11th Grade,0,0,0,0,0,,0
+PLEASANTVILLE,AP Physics 2,12th Grade,0,8,66,0,0,2.892,74
+PLEASANTVILLE,AP Physics C: Mechanics,12th Grade,0,0,0,0,0,,0
+PLEASANTVILLE,AP Psychology,10th Grade,9,29,0,9,48,3.611,95
+PLEASANTVILLE,AP Psychology,11th Grade,98,10,49,60,10,2.445,227
+PLEASANTVILLE,AP Psychology,12th Grade,49,9,9,10,9,2.081,86
+PLEASANTVILLE,AP Research,11th Grade,0,18,186,75,49,3.473,328
+PLEASANTVILLE,AP Seminar,10th Grade,0,19,212,85,9,3.258,325
+PLEASANTVILLE,AP Spanish Language and Culture,12th Grade,0,0,29,19,26,3.959,74
+PLEASANTVILLE,AP Statistics,11th Grade,0,0,0,0,0,,0
+PLEASANTVILLE,AP Statistics,12th Grade,10,10,49,100,20,3.582,189
+PLEASANTVILLE,AP Studio Art 2d Design,12th Grade,0,0,43,0,9,3.346,52
+PLEASANTVILLE,AP Studio Art 3d Design,11th Grade,0,0,0,0,0,,0
+PLEASANTVILLE,AP Studio Art 3d Design,12th Grade,0,0,0,0,0,,0
+PLEASANTVILLE,AP Studio Art Drawing,12th Grade,0,0,0,0,0,,0
+PLEASANTVILLE,AP U.S. Government and Politics,12th Grade,20,20,100,237,456,4.307,833
+PLEASANTVILLE,AP US History,11th Grade,0,50,88,273,218,4.048,629
+PLEASANTVILLE,AP World History,10th Grade,0,37,10,294,295,4.332,636
+PORT CHESTER-RYE,AP Calculus AB,11th Grade,0,0,0,0,0,,0
+PORT CHESTER-RYE,AP Calculus AB,12th Grade,30,219,110,40,0,2.401,399
+PORT CHESTER-RYE,AP Calculus BC,12th Grade,30,70,50,50,60,3.154,260
+PORT CHESTER-RYE,AP Computer Science Principles,10th Grade,0,0,0,0,0,,0
+PORT CHESTER-RYE,AP Computer Science Principles,11th Grade,0,0,0,0,0,,0
+PORT CHESTER-RYE,AP Computer Science Principles,12th Grade,7,7,21,7,0,2.667,42
+PORT CHESTER-RYE,AP Environmental Science,11th Grade,29,77,39,0,0,2.069,145
+PORT CHESTER-RYE,AP Environmental Science,12th Grade,10,59,19,8,0,2.26,96
+PORT CHESTER-RYE,AP Italian Language and Culture,12th Grade,0,38,65,10,29,3.211,142
+PORT CHESTER-RYE,AP Language and Comp,11th Grade,356,688,290,40,20,2.053,1394
+PORT CHESTER-RYE,AP Language and Comp,12th Grade,0,0,0,0,0,,0
+PORT CHESTER-RYE,AP Literature and Comp,12th Grade,228,410,369,179,10,2.442,1196
+PORT CHESTER-RYE,AP Music Theory,12th Grade,0,0,0,0,0,,0
+PORT CHESTER-RYE,AP Physics 2,11th Grade,0,0,0,0,0,,0
+PORT CHESTER-RYE,AP Physics 2,12th Grade,9,65,0,9,0,2.108,83
+PORT CHESTER-RYE,AP Spanish Language and Culture,10th Grade,0,0,39,139,175,4.385,353
+PORT CHESTER-RYE,AP Spanish Language and Culture,11th Grade,0,38,137,299,199,3.979,673
+PORT CHESTER-RYE,AP Spanish Language and Culture,12th Grade,0,30,109,227,99,3.849,465
+PORT CHESTER-RYE,AP Spanish Literature and Culture,11th Grade,0,0,35,26,0,3.426,61
+PORT CHESTER-RYE,AP Spanish Literature and Culture,12th Grade,0,20,50,19,9,3.173,98
+PORT CHESTER-RYE,AP Statistics,10th Grade,0,0,0,0,0,,0
+PORT CHESTER-RYE,AP Statistics,11th Grade,0,0,0,0,0,,0
+PORT CHESTER-RYE,AP Statistics,12th Grade,0,0,45,48,20,3.779,113
+PORT CHESTER-RYE,AP U.S. Government and Politics,11th Grade,0,0,0,0,0,,0
+PORT CHESTER-RYE,AP U.S. Government and Politics,12th Grade,79,348,299,70,50,2.603,846
+PORT CHESTER-RYE,AP US History,11th Grade,78,318,565,189,0,2.752,1150
+PORT CHESTER-RYE,AP US History,12th Grade,0,0,0,0,0,,0
+PORT CHESTER-RYE,AP World History,10th Grade,0,29,79,189,97,3.898,394
+PORT CHESTER-RYE,AP World History,12th Grade,0,0,0,0,0,,0
+PORT CHESTER-RYE,IB Biology - HL,11th Grade,0,0,0,0,0,,0
+PORT CHESTER-RYE,IB Biology - HL,12th Grade,0,0,0,0,0,,0
+PORT CHESTER-RYE,IB Biology - SL,11th Grade,0,25,7,26,9,3.284,67
+PORT CHESTER-RYE,IB Biology - SL,12th Grade,0,30,39,29,9,3.159,107
+PORT CHESTER-RYE,IB Chemistry - HL,12th Grade,0,0,0,0,0,,0
+PORT CHESTER-RYE,IB Chemistry - SL,11th Grade,0,0,10,38,118,4.651,166
+PORT CHESTER-RYE,IB Chemistry - SL,12th Grade,0,0,28,28,19,3.88,75
+PORT CHESTER-RYE,IB Environmental Systems - SL,11th Grade,8,60,7,0,0,1.987,75
+PORT CHESTER-RYE,IB Environmental Systems - SL,12th Grade,0,0,0,0,0,,0
+PORT CHESTER-RYE,IB Film - SL,12th Grade,0,0,7,28,0,3.8,35
+PORT CHESTER-RYE,IB History HL: History of the Americas,12th Grade,0,0,30,108,77,4.219,215
+PORT CHESTER-RYE,IB Language A: Language and Literature - English - HL,11th Grade,0,0,0,0,0,,0
+PORT CHESTER-RYE,IB Language A: Language and Literature - English - HL,12th Grade,0,0,298,707,110,3.831,1115
+PORT CHESTER-RYE,IB Language A: Literature - Spanish - HL,12th Grade,0,0,0,0,0,,0
+PORT CHESTER-RYE,IB Language Ab Initio - French - SL,12th Grade,0,0,29,76,25,3.969,130
+PORT CHESTER-RYE,IB Language B - English - HL,12th Grade,0,0,9,29,40,4.397,78
+PORT CHESTER-RYE,IB Language B - English - SL,11th Grade,0,0,39,88,139,4.376,266
+PORT CHESTER-RYE,IB Language B - English - SL,12th Grade,0,0,0,0,0,,0
+PORT CHESTER-RYE,IB Language B - Spanish - HL,12th Grade,0,0,10,20,129,4.748,159
+PORT CHESTER-RYE,IB Language B - Spanish - SL,12th Grade,0,0,0,20,119,4.856,139
+PORT CHESTER-RYE,IB Mathematics: Analysis and approaches - HL,11th Grade,0,0,0,0,0,,0
+PORT CHESTER-RYE,IB Mathematics: Analysis and approaches - HL,12th Grade,0,0,0,0,0,,0
+PORT CHESTER-RYE,IB Mathematics: Analysis and approaches - SL,11th Grade,0,10,30,68,110,4.275,218
+PORT CHESTER-RYE,IB Mathematics: Analysis and approaches - SL,12th Grade,0,0,0,0,0,,0
+PORT CHESTER-RYE,IB Mathematics: Applications and interpretation - SL,11th Grade,0,0,0,0,0,,0
+PORT CHESTER-RYE,IB Music - HL,12th Grade,0,0,21,14,7,3.667,42
+PORT CHESTER-RYE,IB Theatre Arts - HL,12th Grade,0,0,0,0,0,,0
+PORT CHESTER-RYE,IB Visual Arts - SL,11th Grade,0,0,0,0,0,,0
+PORT CHESTER-RYE,IB Visual Arts - SL,12th Grade,0,19,83,0,0,2.814,102
+RYE,AP Art History,12th Grade,0,0,0,0,0,,0
+RYE,AP Biology,11th Grade,0,0,49,88,159,4.372,296
+RYE,AP Biology,12th Grade,0,10,9,30,67,4.328,116
+RYE,AP Calculus AB,12th Grade,0,38,70,179,60,3.752,347
+RYE,AP Calculus BC,11th Grade,0,0,0,0,0,,0
+RYE,AP Calculus BC,12th Grade,0,10,49,158,208,4.327,425
+RYE,AP Chemistry,11th Grade,0,20,78,187,96,3.942,381
+RYE,AP Chemistry,12th Grade,0,18,35,9,0,2.855,62
+RYE,AP Comparative Government and Politics,11th Grade,0,0,0,0,0,,0
+RYE,AP Computer Science A,10th Grade,0,0,0,0,0,,0
+RYE,AP Computer Science A,11th Grade,0,8,18,20,29,3.933,75
+RYE,AP Computer Science A,12th Grade,19,19,10,20,9,2.753,77
+RYE,AP Computer Science Principles,10th Grade,0,0,19,20,38,4.247,77
+RYE,AP Computer Science Principles,11th Grade,0,0,0,0,0,,0
+RYE,AP Computer Science Principles,12th Grade,0,0,0,0,0,,0
+RYE,AP Environmental Science,11th Grade,0,0,19,46,47,4.25,112
+RYE,AP Environmental Science,12th Grade,10,10,38,40,30,3.547,128
+RYE,AP French Language and Culture,12th Grade,0,16,8,16,0,3.0,40
+RYE,AP French Language and Culture,9th Grade,0,0,0,0,0,,0
+RYE,AP German Language and Culture,10th Grade,0,0,0,0,0,,0
+RYE,AP Japanese Language and Culture,10th Grade,0,0,0,0,0,,0
+RYE,AP Japanese Language and Culture,11th Grade,0,0,0,0,0,,0
+RYE,AP Language and Comp,11th Grade,20,158,179,368,338,3.796,1063
+RYE,AP Language and Comp,12th Grade,19,120,168,70,38,2.971,415
+RYE,"AP Latin (Virgil, Catullus and Horace)",12th Grade,109,0,0,0,0,1.0,109
+RYE,AP Literature and Comp,11th Grade,0,10,37,18,0,3.123,65
+RYE,AP Literature and Comp,12th Grade,0,19,118,168,109,3.886,414
+RYE,AP Macroeconomics,12th Grade,58,228,257,178,58,2.936,779
+RYE,AP Physics 1,11th Grade,0,0,0,0,0,,0
+RYE,AP Physics 1,12th Grade,40,20,138,139,70,3.44,407
+RYE,AP Physics C: Electricity and Magnetism,11th Grade,0,0,0,0,0,,0
+RYE,AP Physics C: Mechanics,11th Grade,0,0,0,0,0,,0
+RYE,AP Psychology,11th Grade,78,129,158,318,157,3.413,840
+RYE,AP Psychology,12th Grade,28,48,40,69,29,3.107,214
+RYE,AP Spanish Language and Culture,10th Grade,0,0,0,0,0,,0
+RYE,AP Spanish Language and Culture,11th Grade,0,0,0,0,0,,0
+RYE,AP Spanish Language and Culture,12th Grade,0,0,109,120,39,3.739,268
+RYE,AP Statistics,11th Grade,0,0,0,34,36,4.514,70
+RYE,AP Statistics,12th Grade,0,0,0,0,0,,0
+RYE,AP Studio Art 2d Design,10th Grade,0,0,0,0,0,,0
+RYE,AP Studio Art 2d Design,11th Grade,0,0,0,0,0,,0
+RYE,AP Studio Art 2d Design,12th Grade,0,0,8,19,48,4.533,75
+RYE,AP Studio Art Drawing,11th Grade,0,0,0,10,40,4.8,50
+RYE,AP Studio Art Drawing,12th Grade,0,0,0,0,0,,0
+RYE,AP U.S. Government and Politics,12th Grade,20,129,290,289,408,3.824,1136
+RYE,AP US History,11th Grade,49,150,379,669,380,3.726,1627
+RYE,AP US History,12th Grade,0,0,0,0,0,,0
+RYE,AP World History,10th Grade,8,97,180,736,400,4.001,1421
+RYE,AP World History,12th Grade,0,0,0,0,0,,0
+RYE NECK,AP Biology,11th Grade,0,0,0,57,38,4.4,95
+RYE NECK,AP Biology,12th Grade,0,28,77,60,68,3.721,233
+RYE NECK,AP Calculus AB,10th Grade,0,0,0,0,0,,0
+RYE NECK,AP Calculus AB,12th Grade,0,20,89,98,19,3.513,226
+RYE NECK,AP Calculus BC,11th Grade,0,0,0,0,0,,0
+RYE NECK,AP Calculus BC,12th Grade,0,9,9,58,184,4.604,260
+RYE NECK,AP Calculus BC,9th Grade,0,0,0,0,0,,0
+RYE NECK,AP Chemistry,11th Grade,0,0,18,38,27,4.108,83
+RYE NECK,AP Chemistry,12th Grade,0,0,0,0,0,,0
+RYE NECK,AP Chinese Language and Culture,10th Grade,0,0,0,0,0,,0
+RYE NECK,AP Comparative Government and Politics,12th Grade,0,0,24,9,27,4.05,60
+RYE NECK,AP Computer Science A,10th Grade,0,0,0,0,0,,0
+RYE NECK,AP Computer Science A,11th Grade,0,0,8,19,57,4.583,84
+RYE NECK,AP Computer Science A,12th Grade,0,9,8,0,35,4.173,52
+RYE NECK,AP Computer Science Principles,10th Grade,0,0,0,0,0,,0
+RYE NECK,AP Computer Science Principles,11th Grade,78,58,87,18,9,2.288,250
+RYE NECK,AP Computer Science Principles,12th Grade,10,18,38,0,0,2.424,66
+RYE NECK,AP Environmental Science,11th Grade,0,8,0,60,10,3.923,78
+RYE NECK,AP Environmental Science,12th Grade,0,18,38,87,19,3.66,162
+RYE NECK,AP European History,10th Grade,0,20,0,34,28,3.854,82
+RYE NECK,AP French Language and Culture,10th Grade,0,0,0,0,0,,0
+RYE NECK,AP French Language and Culture,11th Grade,0,0,0,0,0,,0
+RYE NECK,AP French Language and Culture,12th Grade,0,9,97,29,10,3.276,145
+RYE NECK,AP French Language and Culture,9th Grade,0,0,0,0,0,,0
+RYE NECK,AP Italian Language and Culture,12th Grade,0,0,8,56,9,4.014,73
+RYE NECK,AP Japanese Language and Culture,11th Grade,0,0,0,0,0,,0
+RYE NECK,AP Japanese Language and Culture,12th Grade,0,0,0,0,0,,0
+RYE NECK,AP Language and Comp,12th Grade,20,87,158,228,128,3.575,621
+RYE NECK,AP Literature and Comp,11th Grade,0,50,147,249,168,3.871,614
+RYE NECK,AP Macroeconomics,11th Grade,0,0,0,0,0,,0
+RYE NECK,AP Macroeconomics,12th Grade,20,58,129,180,140,3.687,527
+RYE NECK,AP Music Theory,11th Grade,0,0,0,0,0,,0
+RYE NECK,AP Physics 1,12th Grade,0,0,0,0,0,,0
+RYE NECK,AP Physics C: Mechanics,11th Grade,0,0,0,0,0,,0
+RYE NECK,AP Physics C: Mechanics,12th Grade,0,19,10,56,38,3.919,123
+RYE NECK,AP Precalculus,12th Grade,0,0,0,0,0,,0
+RYE NECK,AP Psychology,11th Grade,57,59,19,109,30,2.985,274
+RYE NECK,AP Psychology,12th Grade,10,20,25,26,0,2.827,81
+RYE NECK,AP Research,12th Grade,0,0,0,0,0,,0
+RYE NECK,AP Spanish Language and Culture,12th Grade,0,0,18,25,47,4.322,90
+RYE NECK,AP Spanish Language and Culture,9th Grade,0,0,0,0,0,,0
+RYE NECK,AP Statistics,10th Grade,0,9,29,86,78,4.153,202
+RYE NECK,AP Statistics,11th Grade,10,0,18,20,46,3.979,94
+RYE NECK,AP Statistics,12th Grade,0,0,15,34,43,4.304,92
+RYE NECK,AP Studio Art 2d Design,11th Grade,0,0,0,0,0,,0
+RYE NECK,AP Studio Art 2d Design,12th Grade,0,0,0,0,0,,0
+RYE NECK,AP Studio Art Drawing,11th Grade,0,0,0,0,0,,0
+RYE NECK,AP Studio Art Drawing,12th Grade,0,0,0,0,0,,0
+RYE NECK,AP US History,11th Grade,0,0,29,184,239,4.465,452
+RYE NECK,AP World History,10th Grade,0,0,10,113,149,4.511,272
+SCARSDALE,AP Art History,11th Grade,0,9,30,28,0,3.284,67
+SCARSDALE,AP Art History,12th Grade,0,0,0,0,0,,0
+SCARSDALE,AP Biology,11th Grade,0,0,0,0,0,,0
+SCARSDALE,AP Biology,12th Grade,0,0,10,40,99,4.597,149
+SCARSDALE,AP Calculus AB,11th Grade,0,0,0,0,0,,0
+SCARSDALE,AP Calculus AB,12th Grade,10,0,30,170,670,4.693,880
+SCARSDALE,AP Calculus BC,11th Grade,0,0,0,8,76,4.905,84
+SCARSDALE,AP Calculus BC,12th Grade,0,0,20,29,317,4.811,366
+SCARSDALE,AP Chemistry,11th Grade,0,0,0,0,0,,0
+SCARSDALE,AP Chemistry,12th Grade,0,0,0,99,59,4.373,158
+SCARSDALE,AP Chinese Language and Culture,11th Grade,0,0,17,19,49,4.376,85
+SCARSDALE,AP Chinese Language and Culture,12th Grade,0,0,0,0,0,,0
+SCARSDALE,AP Computer Science A,11th Grade,0,0,20,40,167,4.648,227
+SCARSDALE,AP Computer Science A,12th Grade,0,0,9,27,56,4.511,92
+SCARSDALE,AP Computer Science Principles,11th Grade,0,0,0,0,0,,0
+SCARSDALE,AP Environmental Science,12th Grade,0,0,0,0,0,,0
+SCARSDALE,AP European History,12th Grade,0,0,0,0,0,,0
+SCARSDALE,AP French Language and Culture,11th Grade,0,0,8,32,0,3.8,40
+SCARSDALE,AP French Language and Culture,12th Grade,0,0,30,69,10,3.817,109
+SCARSDALE,AP Human Geography,11th Grade,0,0,0,0,0,,0
+SCARSDALE,AP Italian Language and Culture,11th Grade,0,0,0,0,0,,0
+SCARSDALE,AP Language and Comp,11th Grade,0,0,28,18,46,4.196,92
+SCARSDALE,AP Language and Comp,12th Grade,0,0,0,0,0,,0
+SCARSDALE,"AP Latin (Virgil, Catullus and Horace)",11th Grade,0,0,0,0,0,,0
+SCARSDALE,AP Literature and Comp,11th Grade,0,0,8,16,24,4.333,48
+SCARSDALE,AP Literature and Comp,12th Grade,0,0,88,220,109,4.05,417
+SCARSDALE,AP Macroeconomics,11th Grade,0,0,0,0,0,,0
+SCARSDALE,AP Macroeconomics,12th Grade,0,20,158,309,190,3.988,677
+SCARSDALE,AP Microeconomics,11th Grade,0,0,9,18,35,4.419,62
+SCARSDALE,AP Microeconomics,12th Grade,0,0,0,0,0,,0
+SCARSDALE,AP Music Theory,11th Grade,0,16,8,0,16,3.4,40
+SCARSDALE,AP Music Theory,12th Grade,0,0,0,0,0,,0
+SCARSDALE,AP Physics 1,11th Grade,0,58,89,60,49,3.391,256
+SCARSDALE,AP Physics 1,12th Grade,0,0,0,0,0,,0
+SCARSDALE,AP Physics 2,11th Grade,0,0,0,0,0,,0
+SCARSDALE,AP Physics 2,12th Grade,0,0,0,0,0,,0
+SCARSDALE,AP Physics C: Electricity and Magnetism,11th Grade,0,0,0,0,0,,0
+SCARSDALE,AP Physics C: Electricity and Magnetism,12th Grade,0,0,0,0,0,,0
+SCARSDALE,AP Physics C: Mechanics,11th Grade,0,0,0,0,0,,0
+SCARSDALE,AP Physics C: Mechanics,12th Grade,10,66,110,219,140,3.758,545
+SCARSDALE,AP Psychology,11th Grade,19,20,40,89,139,4.007,307
+SCARSDALE,AP Psychology,12th Grade,10,20,47,108,79,3.856,264
+SCARSDALE,AP Spanish Language and Culture,11th Grade,0,0,0,0,0,,0
+SCARSDALE,AP Spanish Language and Culture,12th Grade,0,10,129,210,168,4.037,517
+SCARSDALE,AP Spanish Literature and Culture,11th Grade,0,0,0,0,0,,0
+SCARSDALE,AP Statistics,11th Grade,10,0,89,328,309,4.258,736
+SCARSDALE,AP Statistics,12th Grade,10,49,118,200,40,3.506,417
+SCARSDALE,AP Studio Art 2d Design,11th Grade,0,0,0,0,0,,0
+SCARSDALE,AP Studio Art Drawing,12th Grade,0,0,0,0,0,,0
+SCARSDALE,AP U.S. Government and Politics,11th Grade,0,0,0,0,0,,0
+SCARSDALE,AP U.S. Government and Politics,12th Grade,0,10,28,37,29,3.817,104
+SCARSDALE,AP US History,11th Grade,0,10,90,418,278,4.211,796
+SCARSDALE,AP US History,12th Grade,0,0,0,0,0,,0
+SCARSDALE,AP World History,12th Grade,0,0,0,0,0,,0
+SOMERS,AP Biology,11th Grade,0,40,40,29,20,3.225,129
+SOMERS,AP Biology,12th Grade,18,18,30,75,30,3.474,171
+SOMERS,AP Calculus AB,11th Grade,0,40,19,39,9,3.159,107
+SOMERS,AP Calculus AB,12th Grade,0,29,27,50,19,3.472,125
+SOMERS,AP Calculus BC,10th Grade,0,0,0,0,0,,0
+SOMERS,AP Calculus BC,11th Grade,0,0,17,44,0,3.721,61
+SOMERS,AP Calculus BC,12th Grade,0,16,8,16,0,3.0,40
+SOMERS,AP Chemistry,10th Grade,0,0,0,0,0,,0
+SOMERS,AP Chemistry,11th Grade,0,0,32,8,0,3.2,40
+SOMERS,AP Chemistry,12th Grade,8,8,24,0,0,2.4,40
+SOMERS,AP Computer Science Principles,11th Grade,27,68,69,48,9,2.747,221
+SOMERS,AP Computer Science Principles,12th Grade,40,90,139,10,10,2.516,289
+SOMERS,AP Environmental Science,11th Grade,0,0,0,0,0,,0
+SOMERS,AP Environmental Science,12th Grade,0,9,9,26,18,3.855,62
+SOMERS,AP European History,11th Grade,0,0,0,0,0,,0
+SOMERS,AP European History,12th Grade,0,0,30,69,30,4.0,129
+SOMERS,AP French Language and Culture,12th Grade,0,0,0,0,0,,0
+SOMERS,AP German Language and Culture,9th Grade,0,0,0,0,0,,0
+SOMERS,AP Italian Language and Culture,12th Grade,60,87,50,29,0,2.212,226
+SOMERS,AP Language and Comp,10th Grade,0,0,0,0,0,,0
+SOMERS,AP Language and Comp,11th Grade,60,310,317,230,79,2.958,996
+SOMERS,AP Literature and Comp,12th Grade,59,117,248,149,89,3.139,662
+SOMERS,AP Macroeconomics,12th Grade,129,139,249,100,40,2.67,657
+SOMERS,AP Microeconomics,12th Grade,98,170,229,110,50,2.763,657
+SOMERS,AP Music Theory,11th Grade,0,0,0,0,0,,0
+SOMERS,AP Music Theory,12th Grade,0,0,0,0,0,,0
+SOMERS,AP Physics 2,12th Grade,0,0,0,0,0,,0
+SOMERS,AP Physics C: Electricity and Magnetism,11th Grade,0,0,0,0,0,,0
+SOMERS,AP Physics C: Electricity and Magnetism,12th Grade,10,50,30,30,9,2.829,129
+SOMERS,AP Physics C: Mechanics,11th Grade,0,0,0,0,0,,0
+SOMERS,AP Physics C: Mechanics,12th Grade,0,10,60,40,19,3.527,129
+SOMERS,AP Psychology,12th Grade,0,0,0,0,0,,0
+SOMERS,AP Spanish Language and Culture,11th Grade,0,0,0,0,0,,0
+SOMERS,AP Spanish Language and Culture,12th Grade,30,47,48,28,0,2.484,153
+SOMERS,AP Statistics,11th Grade,0,0,16,16,16,4.0,48
+SOMERS,AP Statistics,12th Grade,20,30,70,70,79,3.587,269
+SOMERS,AP Studio Art 2d Design,12th Grade,0,0,0,0,0,,0
+SOMERS,AP US History,11th Grade,0,100,228,450,148,3.698,926
+SOMERS,AP World History,10th Grade,10,49,89,300,90,3.764,538
+SOMERS,IB Business and Management - SL,11th Grade,0,0,95,67,20,3.588,182
+SOMERS,IB Business and Management - SL,12th Grade,0,18,136,157,39,3.62,350
+SOMERS,IB Dance - SL,12th Grade,0,0,0,0,0,,0
+SOMERS,IB Environmental Systems - SL,12th Grade,0,0,0,0,0,,0
+SOMERS,IB Film - HL,12th Grade,0,0,0,0,0,,0
+SOMERS,IB Film - SL,12th Grade,0,0,0,0,0,,0
+SOMERS,IB History HL: History of the Americas,12th Grade,0,10,40,77,96,4.161,223
+SOMERS,IB Language A: Language and Literature - English - HL,12th Grade,0,10,29,126,66,4.074,231
+SOMERS,IB Language Ab Initio - Spanish - SL,12th Grade,0,0,0,0,0,,0
+SOMERS,IB Language B - French - HL,12th Grade,0,49,40,60,0,3.074,149
+SOMERS,IB Language B - Spanish - HL,12th Grade,0,9,17,35,0,3.426,61
+SOMERS,IB Literature and Performance - SL,11th Grade,0,0,24,16,0,3.4,40
+SOMERS,IB Literature and Performance - SL,12th Grade,0,18,49,26,0,3.086,93
+SOMERS,IB Mathematics: Applications and interpretation - SL,12th Grade,0,30,39,10,28,3.336,107
+SOMERS,IB Psychology - SL,11th Grade,0,0,0,26,58,4.69,84
+SOMERS,IB Psychology - SL,12th Grade,0,19,68,68,48,3.714,203
+SOMERS,"IB Sports, Exercise, and Health Science - SL",11th Grade,0,39,67,50,69,3.662,225
+SOMERS,"IB Sports, Exercise, and Health Science - SL",12th Grade,0,27,89,20,10,3.089,146
+SOMERS,IB Visual Arts - SL,11th Grade,0,0,0,0,0,,0
+SOMERS,IB Visual Arts - SL,12th Grade,0,0,0,0,0,,0
+TARRYTOWN,AP Biology,11th Grade,10,69,108,60,9,2.957,256
+TARRYTOWN,AP Biology,12th Grade,10,67,17,19,0,2.398,113
+TARRYTOWN,AP Calculus AB,12th Grade,0,128,98,80,10,2.911,316
+TARRYTOWN,AP Calculus BC,12th Grade,0,9,17,54,47,4.094,127
+TARRYTOWN,AP Chemistry,11th Grade,0,0,21,21,7,3.714,49
+TARRYTOWN,AP Chemistry,12th Grade,0,50,89,87,29,3.373,255
+TARRYTOWN,AP Computer Science A,11th Grade,8,7,8,8,16,3.362,47
+TARRYTOWN,AP Computer Science A,12th Grade,123,38,9,0,0,1.329,170
+TARRYTOWN,AP Computer Science Principles,11th Grade,9,43,36,9,0,2.464,97
+TARRYTOWN,AP Computer Science Principles,12th Grade,18,33,9,8,0,2.103,68
+TARRYTOWN,AP Environmental Science,11th Grade,9,28,18,50,0,3.038,105
+TARRYTOWN,AP Environmental Science,12th Grade,68,139,30,58,0,2.264,295
+TARRYTOWN,AP French Language and Culture,11th Grade,0,0,0,0,0,,0
+TARRYTOWN,AP French Language and Culture,12th Grade,0,0,0,0,0,,0
+TARRYTOWN,AP Language and Comp,11th Grade,39,197,279,130,109,3.097,754
+TARRYTOWN,AP Literature and Comp,12th Grade,9,69,169,104,30,3.202,381
+TARRYTOWN,AP Music Theory,12th Grade,0,0,0,0,0,,0
+TARRYTOWN,AP Physics 1,11th Grade,164,68,10,10,0,1.468,252
+TARRYTOWN,AP Physics 1,12th Grade,14,21,0,0,0,1.6,35
+TARRYTOWN,AP Physics 2,11th Grade,20,118,119,30,29,2.778,316
+TARRYTOWN,AP Physics 2,12th Grade,0,0,0,0,0,,0
+TARRYTOWN,AP Spanish Language and Culture,10th Grade,0,0,0,0,0,,0
+TARRYTOWN,AP Spanish Language and Culture,11th Grade,0,0,50,157,80,4.105,287
+TARRYTOWN,AP Spanish Language and Culture,12th Grade,8,9,27,87,19,3.667,150
+TARRYTOWN,AP Spanish Literature and Culture,12th Grade,0,50,37,17,9,2.867,113
+TARRYTOWN,AP Studio Art 2d Design,12th Grade,0,0,0,0,0,,0
+TARRYTOWN,AP Studio Art Drawing,12th Grade,0,0,0,0,0,,0
+TARRYTOWN,AP U.S. Government and Politics,12th Grade,0,19,39,93,77,4.0,228
+TARRYTOWN,AP US History,11th Grade,0,20,118,158,167,4.019,463
+TARRYTOWN,AP World History,10th Grade,0,19,69,227,78,3.926,393
+TUCKAHOE,AP Biology,11th Grade,10,39,67,38,20,3.109,174
+TUCKAHOE,AP Biology,12th Grade,0,0,0,0,0,,0
+TUCKAHOE,AP Calculus AB,11th Grade,0,0,0,0,0,,0
+TUCKAHOE,AP Calculus AB,12th Grade,0,49,8,10,9,2.724,76
+TUCKAHOE,AP Calculus BC,12th Grade,0,0,0,0,0,,0
+TUCKAHOE,AP Chemistry,10th Grade,0,0,0,0,0,,0
+TUCKAHOE,AP Chemistry,11th Grade,0,20,95,48,19,3.363,182
+TUCKAHOE,AP Chemistry,12th Grade,0,0,0,0,0,,0
+TUCKAHOE,AP Computer Science A,11th Grade,0,0,0,0,0,,0
+TUCKAHOE,AP Computer Science A,12th Grade,0,0,0,0,0,,0
+TUCKAHOE,AP Computer Science Principles,10th Grade,0,0,0,0,0,,0
+TUCKAHOE,AP Computer Science Principles,11th Grade,0,0,0,0,0,,0
+TUCKAHOE,AP Computer Science Principles,12th Grade,0,0,0,0,0,,0
+TUCKAHOE,AP Environmental Science,9th Grade,0,0,8,24,8,4.0,40
+TUCKAHOE,AP French Language and Culture,10th Grade,0,0,0,0,0,,0
+TUCKAHOE,AP Italian Language and Culture,12th Grade,0,0,0,0,0,,0
+TUCKAHOE,AP Language and Comp,11th Grade,0,0,0,0,0,,0
+TUCKAHOE,AP Literature and Comp,12th Grade,0,10,36,17,28,3.692,91
+TUCKAHOE,AP Physics 1,11th Grade,0,24,24,0,0,2.5,48
+TUCKAHOE,AP Physics 1,12th Grade,0,0,0,0,0,,0
+TUCKAHOE,AP Precalculus,11th Grade,0,0,0,0,0,,0
+TUCKAHOE,AP Psychology,12th Grade,10,30,108,38,48,3.359,234
+TUCKAHOE,AP Spanish Language and Culture,11th Grade,0,0,0,0,0,,0
+TUCKAHOE,AP Spanish Language and Culture,12th Grade,0,0,35,0,0,3.0,35
+TUCKAHOE,AP Statistics,11th Grade,0,0,0,0,0,,0
+TUCKAHOE,AP Statistics,12th Grade,0,0,0,0,0,,0
+TUCKAHOE,AP Studio Art 2d Design,12th Grade,0,0,0,0,0,,0
+TUCKAHOE,AP U.S. Government and Politics,12th Grade,0,29,48,66,39,3.632,182
+TUCKAHOE,AP US History,11th Grade,10,50,153,186,10,3.333,409
+VALHALLA,AP Biology,12th Grade,0,10,75,39,25,3.53,149
+VALHALLA,AP Calculus AB,11th Grade,0,0,0,0,0,,0
+VALHALLA,AP Calculus AB,12th Grade,0,9,54,58,47,3.851,168
+VALHALLA,AP Computer Science A,11th Grade,0,0,23,8,24,4.018,55
+VALHALLA,AP Computer Science A,12th Grade,43,7,27,0,18,2.4,95
+VALHALLA,AP European History,11th Grade,0,0,0,0,0,,0
+VALHALLA,AP European History,12th Grade,0,38,28,47,0,3.08,113
+VALHALLA,AP Language and Comp,11th Grade,28,119,70,79,30,2.89,326
+VALHALLA,AP Language and Comp,12th Grade,7,0,14,7,7,3.2,35
+VALHALLA,AP Literature and Comp,11th Grade,0,27,65,17,0,2.908,109
+VALHALLA,AP Literature and Comp,12th Grade,10,29,97,59,28,3.296,223
+VALHALLA,AP Physics 1,11th Grade,17,16,28,19,20,3.09,100
+VALHALLA,AP Physics 1,12th Grade,0,0,0,0,0,,0
+VALHALLA,AP Statistics,11th Grade,0,0,0,0,0,,0
+VALHALLA,AP Statistics,12th Grade,0,0,17,42,18,4.013,77
+VALHALLA,AP US History,11th Grade,0,108,128,49,20,2.938,305
+WHITE PLAINS,AP Biology,11th Grade,0,39,58,48,10,3.187,155
+WHITE PLAINS,AP Biology,12th Grade,0,10,42,28,10,3.422,90
+WHITE PLAINS,AP Calculus AB,11th Grade,0,0,0,36,91,4.717,127
+WHITE PLAINS,AP Calculus AB,12th Grade,0,18,0,67,30,3.948,115
+WHITE PLAINS,AP Calculus BC,11th Grade,0,0,0,59,27,4.314,86
+WHITE PLAINS,AP Calculus BC,12th Grade,0,8,20,74,44,4.055,146
+WHITE PLAINS,AP Chemistry,11th Grade,0,0,0,0,0,,0
+WHITE PLAINS,AP Chemistry,12th Grade,0,16,23,8,7,3.111,54
+WHITE PLAINS,AP Chinese Language and Culture,11th Grade,0,0,0,0,0,,0
+WHITE PLAINS,AP Chinese Language and Culture,12th Grade,0,0,0,0,0,,0
+WHITE PLAINS,AP Comparative Government and Politics,12th Grade,38,10,135,19,0,2.668,202
+WHITE PLAINS,AP Computer Science A,12th Grade,0,0,0,0,0,,0
+WHITE PLAINS,AP Computer Science Principles,10th Grade,0,8,35,33,9,3.506,85
+WHITE PLAINS,AP Computer Science Principles,11th Grade,7,0,24,0,16,3.383,47
+WHITE PLAINS,AP Computer Science Principles,12th Grade,0,0,0,0,0,,0
+WHITE PLAINS,AP Environmental Science,11th Grade,0,9,34,27,0,3.257,70
+WHITE PLAINS,AP Environmental Science,12th Grade,10,39,18,68,39,3.5,174
+WHITE PLAINS,AP European History,11th Grade,0,0,0,0,0,,0
+WHITE PLAINS,AP French Language and Culture,10th Grade,0,0,0,0,0,,0
+WHITE PLAINS,AP French Language and Culture,12th Grade,9,24,25,8,0,2.485,66
+WHITE PLAINS,AP Italian Language and Culture,11th Grade,0,0,0,0,0,,0
+WHITE PLAINS,AP Italian Language and Culture,12th Grade,0,30,79,30,10,3.134,149
+WHITE PLAINS,AP Language and Comp,11th Grade,180,519,379,279,110,2.741,1467
+WHITE PLAINS,AP Language and Comp,12th Grade,0,0,0,0,0,,0
+WHITE PLAINS,AP Literature and Comp,12th Grade,10,109,119,145,78,3.373,461
+WHITE PLAINS,AP Physics C: Electricity and Magnetism,12th Grade,0,0,0,0,0,,0
+WHITE PLAINS,AP Physics C: Mechanics,12th Grade,19,66,28,49,10,2.797,172
+WHITE PLAINS,AP Psychology,11th Grade,0,16,8,16,8,3.333,48
+WHITE PLAINS,AP Psychology,12th Grade,170,39,50,129,50,2.658,438
+WHITE PLAINS,AP Spanish Language and Culture,10th Grade,0,0,0,0,0,,0
+WHITE PLAINS,AP Spanish Language and Culture,11th Grade,0,29,78,219,268,4.222,594
+WHITE PLAINS,AP Spanish Language and Culture,12th Grade,0,0,0,55,18,4.247,73
+WHITE PLAINS,AP Spanish Literature and Culture,11th Grade,0,0,0,0,0,,0
+WHITE PLAINS,AP Spanish Literature and Culture,12th Grade,0,0,20,58,7,3.847,85
+WHITE PLAINS,AP Statistics,10th Grade,0,0,0,0,0,,0
+WHITE PLAINS,AP Statistics,11th Grade,8,0,15,24,0,3.17,47
+WHITE PLAINS,AP Statistics,12th Grade,109,108,99,66,9,2.381,391
+WHITE PLAINS,AP Studio Art Drawing,12th Grade,0,0,24,44,0,3.647,68
+WHITE PLAINS,AP US History,11th Grade,10,240,489,549,80,3.328,1368
+WHITE PLAINS,AP US History,12th Grade,0,0,0,0,0,,0
+WHITE PLAINS,AP World History,10th Grade,10,290,270,689,160,3.493,1419
+WHITE PLAINS,AP World History,11th Grade,0,0,0,0,0,,0
+YONKERS,AP Biology,11th Grade,0,0,27,26,26,3.987,79
+YONKERS,AP Biology,12th Grade,40,76,20,0,0,1.853,136
+YONKERS,AP Calculus AB,11th Grade,0,55,18,9,34,3.19,116
+YONKERS,AP Calculus AB,12th Grade,10,28,48,9,40,3.304,135
+YONKERS,AP Calculus BC,12th Grade,0,0,0,0,0,,0
+YONKERS,AP Chemistry,10th Grade,0,29,69,78,79,3.812,255
+YONKERS,AP Chemistry,11th Grade,0,0,38,16,8,3.516,62
+YONKERS,AP Chemistry,12th Grade,0,0,0,0,0,,0
+YONKERS,AP Computer Science Principles,12th Grade,0,46,76,34,0,2.923,156
+YONKERS,AP Environmental Science,12th Grade,56,64,9,9,8,1.966,146
+YONKERS,AP Language and Comp,10th Grade,0,0,0,0,0,,0
+YONKERS,AP Language and Comp,11th Grade,108,302,164,106,29,2.501,709
+YONKERS,AP Literature and Comp,11th Grade,18,84,89,19,0,2.519,210
+YONKERS,AP Physics 1,11th Grade,0,0,0,0,0,,0
+YONKERS,AP Physics 1,12th Grade,0,0,0,0,0,,0
+YONKERS,AP Psychology,12th Grade,515,40,56,38,0,1.41,649
+YONKERS,AP Spanish Language and Culture,10th Grade,8,38,27,46,0,2.933,119
+YONKERS,AP Spanish Language and Culture,11th Grade,0,19,79,69,27,3.536,194
+YONKERS,AP Spanish Language and Culture,12th Grade,10,69,97,102,59,3.389,337
+YONKERS,AP Spanish Language and Culture,9th Grade,0,0,0,0,0,,0
+YONKERS,AP Spanish Language and Culture,Not HS,0,0,0,0,0,,0
+YONKERS,AP Spanish Literature and Culture,12th Grade,0,40,58,30,0,2.922,128
+YONKERS,AP Statistics,11th Grade,0,0,43,41,8,3.62,92
+YONKERS,AP Statistics,12th Grade,16,9,18,17,8,2.882,68
+YONKERS,AP U.S. Government and Politics,11th Grade,29,47,36,29,8,2.597,149
+YONKERS,AP U.S. Government and Politics,12th Grade,0,0,0,0,0,,0
+YONKERS,AP US History,10th Grade,47,78,49,19,0,2.207,193
+YONKERS,AP US History,11th Grade,312,424,255,39,9,2.046,1039
+YONKERS,AP World History,10th Grade,234,511,260,523,296,3.075,1824
+YONKERS,AP World History,Not HS,0,0,0,0,0,,0
+YONKERS,IB Biology - HL,12th Grade,0,80,189,299,120,3.667,688
+YONKERS,IB Business and Management - SL,11th Grade,0,99,199,170,100,3.477,568
+YONKERS,IB Business and Management - SL,12th Grade,0,30,35,37,8,3.209,110
+YONKERS,IB History HL: History of the Americas,12th Grade,0,20,40,180,190,4.256,430
+YONKERS,IB Language A: Literature - English - HL,12th Grade,0,20,0,998,300,4.197,1318
+YONKERS,IB Language A: Literature - Spanish - HL,12th Grade,0,0,70,69,30,3.763,169
+YONKERS,IB Language Ab Initio - Italian - SL,12th Grade,0,0,33,55,10,3.765,98
+YONKERS,IB Language B - Italian - SL,12th Grade,0,0,19,106,99,4.357,224
+YONKERS,IB Mathematics: Analysis and approaches - HL,12th Grade,0,89,0,39,30,3.063,158
+YONKERS,IB Mathematics: Applications and interpretation - SL,12th Grade,50,229,368,270,80,3.101,997
+YONKERS,IB Philosophy - SL,11th Grade,0,0,0,49,104,4.68,153
+YONKERS,IB Philosophy - SL,12th Grade,0,0,0,53,17,4.243,70
+YONKERS,IB Physics - HL,12th Grade,29,107,100,30,0,2.492,266
+YONKERS,IB Psychology - SL,11th Grade,0,0,39,170,289,4.502,498
+YONKERS,IB Psychology - SL,12th Grade,0,7,16,23,0,3.348,46
+YONKERS,IB Social Anthropology - SL,11th Grade,0,10,110,329,330,4.257,779
+YONKERS,IB Social Anthropology - SL,12th Grade,9,9,47,49,68,3.868,182
+YONKERS,"IB Sports, Exercise, and Health Science - SL",12th Grade,0,10,147,199,149,3.964,505
+YONKERS,IB Visual Arts - SL,12th Grade,0,20,69,66,19,3.483,174
+YONKERS,IB World Religions - SL,11th Grade,0,0,38,68,78,4.217,184
+YONKERS,IB World Religions - SL,12th Grade,0,0,79,170,80,4.003,329
+YORKTOWN,AP Biology,11th Grade,0,9,10,34,58,4.27,111
+YORKTOWN,AP Biology,12th Grade,0,10,89,108,115,4.019,322
+YORKTOWN,AP Calculus AB,11th Grade,0,0,0,0,0,,0
+YORKTOWN,AP Calculus AB,12th Grade,0,0,10,29,154,4.746,193
+YORKTOWN,AP Calculus BC,11th Grade,0,0,0,0,0,,0
+YORKTOWN,AP Calculus BC,12th Grade,0,0,0,0,97,5.0,97
+YORKTOWN,AP Chemistry,10th Grade,0,0,0,0,0,,0
+YORKTOWN,AP Chemistry,11th Grade,0,9,69,106,19,3.665,203
+YORKTOWN,AP Chemistry,12th Grade,0,9,37,59,0,3.476,105
+YORKTOWN,AP Chinese Language and Culture,10th Grade,0,0,0,0,0,,0
+YORKTOWN,AP Computer Science A,10th Grade,0,0,0,0,0,,0
+YORKTOWN,AP Computer Science A,11th Grade,0,8,9,9,44,4.271,70
+YORKTOWN,AP Computer Science A,12th Grade,0,9,28,9,19,3.585,65
+YORKTOWN,AP Computer Science Principles,11th Grade,0,0,0,0,0,,0
+YORKTOWN,AP Environmental Science,10th Grade,0,0,0,0,0,,0
+YORKTOWN,AP Environmental Science,11th Grade,10,88,95,28,0,2.638,221
+YORKTOWN,AP Environmental Science,12th Grade,69,98,50,69,0,2.416,286
+YORKTOWN,AP European History,11th Grade,0,0,9,43,9,4.0,61
+YORKTOWN,AP European History,12th Grade,0,10,59,84,87,4.033,240
+YORKTOWN,AP German Language and Culture,10th Grade,0,0,0,0,0,,0
+YORKTOWN,AP Human Geography,11th Grade,0,0,0,0,0,,0
+YORKTOWN,AP Italian Language and Culture,12th Grade,0,0,10,79,38,4.22,127
+YORKTOWN,AP Language and Comp,11th Grade,0,9,68,158,179,4.225,414
+YORKTOWN,AP Literature and Comp,12th Grade,0,0,20,140,89,4.277,249
+YORKTOWN,AP Macroeconomics,10th Grade,0,0,26,9,18,3.849,53
+YORKTOWN,AP Macroeconomics,11th Grade,0,0,0,0,0,,0
+YORKTOWN,AP Macroeconomics,12th Grade,0,0,24,8,8,3.6,40
+YORKTOWN,AP Macroeconomics,9th Grade,0,0,0,0,0,,0
+YORKTOWN,AP Microeconomics,11th Grade,0,0,8,39,8,4.0,55
+YORKTOWN,AP Music Theory,12th Grade,0,0,0,17,35,4.673,52
+YORKTOWN,AP Physics 1,11th Grade,0,0,0,0,0,,0
+YORKTOWN,AP Physics C: Mechanics,12th Grade,0,0,10,50,66,4.444,126
+YORKTOWN,AP Precalculus,11th Grade,0,0,0,0,0,,0
+YORKTOWN,AP Psychology,10th Grade,0,0,0,0,0,,0
+YORKTOWN,AP Psychology,11th Grade,0,0,0,0,0,,0
+YORKTOWN,AP Psychology,12th Grade,49,69,88,89,108,3.342,403
+YORKTOWN,AP Spanish Language and Culture,11th Grade,0,0,0,0,0,,0
+YORKTOWN,AP Spanish Language and Culture,12th Grade,0,10,57,40,36,3.713,143
+YORKTOWN,AP Statistics,11th Grade,0,0,0,0,0,,0
+YORKTOWN,AP Statistics,12th Grade,0,0,0,8,32,4.8,40
+YORKTOWN,AP Studio Art 2d Design,12th Grade,0,0,0,0,0,,0
+YORKTOWN,AP U.S. Government and Politics,11th Grade,0,10,10,27,45,4.163,92
+YORKTOWN,AP U.S. Government and Politics,12th Grade,0,0,9,0,86,4.811,95
+YORKTOWN,AP US History,11th Grade,0,0,8,176,148,4.422,332
+YORKTOWN,AP World History,11th Grade,0,0,0,0,0,,0

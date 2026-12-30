@@ -19,7 +19,7 @@ The first version was a Python (Dash) app on a rented server, built in January 2
 | `data/raw/` | Small extracts of the public source files, Westchester rows only. `data/raw/README.md` says where each came from. |
 | `data/processed/` | What the build produces: one row per district, every link, and the data the page reads. |
 | `tests/` | Checks that recompute the numbers a second way from `data/raw`. |
-| `archive/2026-01/` | The January 2026 project, unchanged. |
+| `archive/2026-01/` | The January 2026 project, unchanged, with its own README. |
 
 ## Rebuild the dashboard
 
